@@ -60,7 +60,30 @@
 <li>No music, stock assets, third-party art or paid API outputs are included. Original code/assets are by DeepSeek specialist sessions/producer; fonts are OFL Fontsource; libraries are MIT/Apache-2.0.</li>
 </ul>
 <h2>4. After publication verification</h2>
-<p><em>(filled by producer after push)</em></p>
+<p><strong>Verified 17 December 2026 after first publication push (<code>c417aa7</code>):</strong></p>
+<ul>
+<li>GitHub HEADs for benchmark-02, 03, 04, 05 are <strong>identical</strong> before/after:<ul>
+<li><code>benchmark-02-creative-studio-v2</code> <code>489240158c1a3e379c6bc78e47b12cd4d7a064ff</code></li>
+<li><code>benchmark-03-creative-studio-v3</code> <code>3c5af0cfe6cdaf42cf74fdbe700e649c91b866d6</code></li>
+<li><code>benchmark-04-beyond-the-expected</code> <code>4105b4bda2f53c77bc3033289f459ba58ee0983f</code></li>
+<li><code>benchmark-05-the-art-of-restraint</code> <code>798f552b42de4410e3720515b010a74e259ed4df</code></li>
+</ul>
+</li>
+<li>Remote tree digests (sorted path+blob SHA-256) are identical before/after:<ul>
+<li>B02 <code>f49853029394785fbba60b318f4f3655a94168c417fb5bc196d13a3ca0992673</code> (174 blobs)</li>
+<li>B03 <code>33450c0256cf01a491c3bef1dd615eb03744300cf4f53cb6a2df55eda5565609</code> (282 blobs)</li>
+<li>B04 <code>7b9875ef3aa665bcb04561b51940bb5a3b8db688602f2c3f1657e07abffec</code> (247 blobs)</li>
+<li>B05 <code>4909555b1f50529a768521d80268d34c0c265c27c10c6866a632cb384371ab62</code> (248 blobs)</li>
+</ul>
+</li>
+<li>All four live showcase roots returned <strong>HTTP 200</strong> after publication. <code>HEADS_SAME</code> and <code>TREES_SAME</code> diffs passed.</li>
+<li>Publication audit (<code>scripts/audit_publish.py repo --fix-personal-paths</code>): <strong>PASS</strong> — 488 files, 341.7 MB, 0 secret/token/personal-path/email findings, 0 files over 95 MB. Raw audit at <code>evidence/audit/publish-audit.json</code>.</li>
+<li>Link audit: 759 local references across HTML files, <strong>0 broken</strong>.</li>
+<li>Public-page QA on the static repo served locally with Range support: 12 desktop pages (showcase, Stage C &amp; A websites/concepts, Stage C &amp; A games, ORLA campaign, evidence hub, reports index/report/critics/adoption) and 6 mobile pages: <strong>200 OK, 0 console/page errors, 0 failed local responses, 0 broken images, 0 horizontal overflow</strong>, one <code>h1</code> each. Raw: <code>evidence/showcase-qa.json</code>. Video <code>preload=metadata</code> requests may show benign <code>ERR_ABORTED</code> in headless Chrome; no 4xx/5xx responses occurred.</li>
+<li>Frozen stages: nine <code>FREEZE.json</code> manifests (website/game/motion × A/B/C) copied to <code>evidence/freezes/</code>; Stage A/B directories were never written by later stages. Stage C motion manifest was refreshed once after evidence previews were regenerated from the Stage C finals, recorded in the motion report.</li>
+<li>Publication-only path fixes: game font URLs made relative (<code>../assets/fonts/…</code>) so CSS resolves under <code>/game/</code>; loading-overlay wordmark changed from a second <code>h1</code> to <code>p</code>. No gameplay/layout/visual change; frozen workspace stages remain frozen.</li>
+<li>New remote: <code>https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio</code>; live site: <code>https://yasarshehzad.github.io/benchmark-06-autonomous-creative-studio/</code> (GitHub Pages, HTTPS enforced).</li>
+</ul>
 </article>
 <aside class="report-aside">
 <p><b>Section</b>Report</p>

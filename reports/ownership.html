@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Benchmark 06 — ownership and file boundaries — Benchmark 06</title>
+<meta name="description" content="Benchmark 06 — ownership and file boundaries — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Benchmark 06 — ownership and file boundaries</h1>
+<p>The producer (DeepSeek V4.1 Flash 1214, <code>opencode-go/deepseek-v4.1-flash</code>) owns orchestration, briefs, integration, verification, preservation, usage accounting, showcase and reports. It does not accept unverified claims from specialists.</p>
+<table>
+<thead>
+<tr>
+<th>Session / role</th>
+<th>Model (pinned/verified)</th>
+<th>Exclusive write scope</th>
+<th>Read scope</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Producer / executive producer</strong></td>
+<td><code>opencode-go/deepseek-v4.1-flash</code></td>
+<td><code>infra/</code>, <code>scripts/</code>, <code>research/</code>, <code>briefs/</code>, <code>docs/</code>, <code>evidence/compare/</code>, <code>repo/</code>, <code>adoption/</code>, <code>preservation/</code>, <code>logs/</code></td>
+<td>Everything</td>
+<td>Active throughout</td>
+</tr>
+<tr>
+<td><strong>Premium creative director</strong></td>
+<td>Claude Opus, resolved <code>claude-opus-5-5</code> (existing Claude Code subscription session; logged in <code>logs/agents/*.meta.json</code>)</td>
+<td>Stage B: direction docs <code>docs/directions/</code>; Stage C: only designated <code>projects/&lt;project&gt;/stage-c/</code> control files</td>
+<td>Briefs, Stage A/B artifacts, images, reports</td>
+<td>Stage B + Stage C calls only</td>
+</tr>
+<tr>
+<td><code>WEB-A</code> — website designer + creative technologist</td>
+<td>DeepSeek V4.1 Flash 1214</td>
+<td><code>projects/website/stage-a/</code></td>
+<td>Shared deps, previous lessons</td>
+<td>Stage A</td>
+</tr>
+<tr>
+<td><code>WEB-B</code> — website designer + implementation specialist</td>
+<td>DeepSeek</td>
+<td><code>projects/website/stage-b/</code>, then <code>stage-c/</code> build controls</td>
+<td><code>stage-a/</code>, Opus directions</td>
+<td>Stage B / C</td>
+</tr>
+<tr>
+<td><code>ARCHVIZ-B</code> — architectural visualisation specialist (if needed)</td>
+<td>DeepSeek</td>
+<td><code>projects/website/stage-b/imagery/</code></td>
+<td><code>stage-b</code> scene</td>
+<td>Stage B</td>
+</tr>
+<tr>
+<td><code>GAME-A</code> — game director + prototyper</td>
+<td>DeepSeek</td>
+<td><code>projects/game/stage-a/</code></td>
+<td>Shared deps, lessons</td>
+<td>Stage A</td>
+</tr>
+<tr>
+<td><code>GAME-B-env</code> — environment artist (Forma)</td>
+<td>DeepSeek</td>
+<td><code>projects/game/stage-b/forma/</code>, <code>blender/terrain/*</code></td>
+<td>Stage A, direction</td>
+<td>Stage B</td>
+</tr>
+<tr>
+<td><code>GAME-B-char</code> — character modelling + rigging (Blender)</td>
+<td>DeepSeek</td>
+<td><code>projects/game/stage-b/blender/characters/</code></td>
+<td>Stage A, direction</td>
+<td>Stage B</td>
+</tr>
+<tr>
+<td><code>GAME-B-gameplay</code> — gameplay + animation engineer</td>
+<td>DeepSeek</td>
+<td><code>projects/game/stage-b/prototype/</code></td>
+<td>Stage B assets, direction</td>
+<td>Stage B / C</td>
+</tr>
+<tr>
+<td><code>MOTION-A</code> — motion director + 3D product designer</td>
+<td>DeepSeek</td>
+<td><code>projects/motion/stage-a/</code></td>
+<td>Shared deps, lessons</td>
+<td>Stage A</td>
+</tr>
+<tr>
+<td><code>MOTION-B</code> — motion designer + cinematic rendering specialist</td>
+<td>DeepSeek</td>
+<td><code>projects/motion/stage-b/</code></td>
+<td>Stage A, direction</td>
+<td>Stage B / C</td>
+</tr>
+<tr>
+<td><code>SOUND-B</code> — non-musical sound designer (optional specialist)</td>
+<td>DeepSeek</td>
+<td><code>projects/motion/stage-b/sound/</code></td>
+<td>Cue sheet</td>
+<td>Stage B</td>
+</tr>
+<tr>
+<td><code>CRITIC-*</code> — independent-context blind critics</td>
+<td>DeepSeek V4.1 Flash 1214 (same-model, disclosed)</td>
+<td><code>evidence/critics/results/CRITIC-ID.{json,md}</code></td>
+<td>Neutral pack folder only</td>
+<td>After Stage C freeze</td>
+</tr>
+<tr>
+<td><code>QA-PERF</code> — QA + performance specialist (producer-run or agent)</td>
+<td>DeepSeek</td>
+<td><code>evidence/qa/</code>, <code>evidence/perf/</code></td>
+<td>Built outputs</td>
+<td>Final QA</td>
+</tr>
+<tr>
+<td>Owner</td>
+<td>Human</td>
+<td>Acceptance decision</td>
+<td>Published showcase</td>
+<td>Final gate</td>
+</tr>
+</tbody></table>
+<p><strong>Boundary rules</strong></p>
+<ul>
+<li>Frozen stage directories are read-only to later stages and to the producer (except explicit incident note + re-freeze).</li>
+<li>Agents may write only inside their exclusive scope, plus their own allowed result files for critics. They do not run git, do not change <code>package.json</code>, do not install packages, do not write to <code>repo/</code>.</li>
+<li>Earlier benchmarks (<code>benchmark-02-…</code> through <code>benchmark-05-…</code>, workspaces and GitHub repos) are never modified. Baselines are recorded in <code>preservation/</code>.</li>
+<li>Server ports: website Stage A 8101, game Stage A 8102, motion Stage A 8103; Stage B uses 8111/8112/8113; showcase/QA 8806. Each session kills only its own server.</li>
+<li>GPU queue (<code>infra/gpu_queue.sh</code>) serialises heavy Chromium frame capture, Blender renders, perf sampling and encodes across sessions.</li>
+</ul>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Studio document</p>
+<p><b>Source</b><code>docs/OWNERSHIP.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

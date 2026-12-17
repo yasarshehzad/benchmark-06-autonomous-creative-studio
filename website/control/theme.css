@@ -1,0 +1,76 @@
+/* Deep End — Stage C theme controls.
+   Every colour token, the type scale, and the hero sun disc placement live here.
+   Linked after assets/styles.css, so editing this file restyles the built site at runtime. */
+
+:root {
+  /* colour */
+  --paper: #f7ebd3;
+  --paper-soft: #fff5e2;
+  --coral: #f45d41;
+  --coral-deep: #d94b31;
+  --ink: #0a2629;
+  --ink-soft: #123b3f;
+  --ink-deep: #061b1d;
+  --teal: #1c9a9b;
+  --teal-deep: #14797c;
+  --teal-light: #6bc7c2;
+  --butter: #ffc24d;
+  --cream: #fff3dd;
+  --cream-soft: #fbe9ce;
+  --ink-85: rgba(10, 38, 41, 0.85);
+  --ink-72: rgba(10, 38, 41, 0.72);
+  --ink-60: rgba(10, 38, 41, 0.62);
+  --cream-85: rgba(255, 243, 221, 0.86);
+  --cream-70: rgba(255, 243, 221, 0.72);
+  --line-light: rgba(10, 38, 41, 0.2);
+  --line-dark: rgba(255, 243, 221, 0.18);
+  --shadow-ink: rgba(6, 27, 29, 0.26);
+  --focus: #ffc24d;
+
+  /* type families */
+  --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-body: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+
+  /* type scale */
+  --text-hero: clamp(66px, 9.2vw, 148px);
+  --text-lockup: clamp(112px, 15.2vw, 238px);
+  --text-h2: clamp(40px, 5.2vw, 84px);
+  --text-pull: clamp(32px, 3.6vw, 56px);
+  --text-h3: clamp(24px, 2vw, 31px);
+  --text-lede: clamp(18px, 1.35vw, 21px);
+  --text-basin-heading: clamp(34px, 3.9vw, 60px);
+  --text-quote: clamp(18px, 1.5vw, 22px);
+  --text-body: 17px;
+  --text-body-mobile: 16px;
+  --text-small: 15px;
+  --text-min: 14px;
+
+  /* layout */
+  --wrap: 1440px;
+  --pad-x: clamp(20px, 4.4vw, 64px);
+  --header-h: 76px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* hero sun disc: whole butter disc, upper right, overlapping the arch by about 30% */
+  --hero-sun-size: clamp(190px, 19vw, 292px);
+  --hero-sun-top: clamp(18px, 2.4vw, 40px);
+  --hero-sun-right: clamp(360px, 38vw, 566px);
+  --hero-sun-mobile-size: clamp(112px, 30vw, 140px);
+  --hero-sun-mobile-top: 14px;
+  --hero-sun-mobile-right: 22px;
+}
+
+@media (max-width: 960px) {
+  :root {
+    --header-h: 64px;
+    --text-body: 16px;
+    --text-hero: clamp(62px, 17vw, 124px);
+    --text-lockup: clamp(104px, 26vw, 204px);
+    --text-h2: clamp(38px, 9.6vw, 68px);
+    --text-pull: clamp(30px, 7.6vw, 46px);
+  }
+}

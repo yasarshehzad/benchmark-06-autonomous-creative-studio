@@ -1,0 +1,118 @@
+# FENLIGHT - Crooked stilt cottage (environment kit)
+# Front faces -Y; floor sits 1.6 m above waterline on timber stilts.
+
+# --- stilts and cross braces ---------------------------------------------------
+_st = box(0.26, 0.26, 2.1) | move(2.25,1.85,0.75)
+_st2 = box(0.26, 0.26, 2.1) | move(-2.25,1.85,0.75)
+_st3 = box(0.26, 0.26, 2.1) | move(2.25,-1.85,0.75)
+_st4 = box(0.26, 0.26, 2.1) | move(-2.25,-1.85,0.75)
+_st5 = box(0.24, 0.24, 2.1) | move(0.75,-2.5,0.75)
+_st6 = box(0.24, 0.24, 2.1) | move(-0.75,-2.5,0.75)
+_brace1 = box(0.14, 3.9, 0.14) | rot(0,24,0) | move(2.25,0,0.95)
+_brace2 = box(0.14, 3.9, 0.14) | rot(0,-24,0) | move(-2.25,0,0.95)
+_brace3 = box(3.9, 0.14, 0.14) | rot(-24,0,0) | move(0,1.85,0.95)
+stilts = _st | add(_st2) | add(_st3) | add(_st4) | add(_st5) | add(_st6) | add(_brace1) | add(_brace2) | add(_brace3) | mat("cottage_timber", color=(0.20,0.13,0.09), roughness=0.86) | group("cottage/stilts")
+
+# --- deck & porch ----------------------------------------------------------------
+_deck = box(5.7, 4.7, 0.22) | bevel("all", 0.04, 1) | move(0,0,1.66)
+_porch = box(5.7, 1.6, 0.20) | bevel("all", 0.04, 1) | move(0,-3.0,1.62)
+_step1 = box(2.1, 0.5, 0.18) | move(1.1,-4.0,1.38)
+_step2 = box(2.1, 0.5, 0.18) | move(1.1,-4.42,1.10)
+_rail = box(0.12, 0.12, 0.95) | move(2.7,-2.5,2.2)
+_rail2 = box(0.12, 0.12, 0.95) | move(2.7,-3.5,2.2)
+_rail3 = box(0.12, 0.12, 0.95) | move(0.2,-3.65,2.2)
+_rail4 = box(0.12, 0.12, 0.95) | move(0.2,-2.7,2.2)
+_rail5 = box(0.10, 0.10, 0.95) | move(-2.7,-2.5,2.2)
+_rail6 = box(0.10, 0.10, 0.95) | move(-2.7,-3.5,2.2)
+_top1 = box(0.10, 1.15, 0.10) | move(2.7,-3.0,2.65)
+_top2 = box(2.9, 0.10, 0.10) | move(-1.25,-3.65,2.65)
+_top3 = box(0.10, 1.15, 0.10) | move(-2.7,-3.0,2.65)
+_bal = box(0.07, 0.07, 0.78)
+inst(_bal, at=[(2.7,-2.75,2.24),(2.7,-3.0,2.24),(2.7,-3.25,2.24),(-2.5,-3.65,2.24),(-2.25,-3.65,2.24),(-2.0,-3.65,2.24),(-1.75,-3.65,2.24),(-1.5,-3.65,2.24),(-1.25,-3.65,2.24),(-1.0,-3.65,2.24),(-0.75,-3.65,2.24),(-0.5,-3.65,2.24),(-0.25,-3.65,2.24),(0.0,-3.65,2.24)], group="cottage/balusters")
+deck = _deck | add(_porch) | add(_step1) | add(_step2) | add(_rail) | add(_rail2) | add(_rail3) | add(_rail4) | add(_rail5) | add(_rail6) | add(_top1) | add(_top2) | add(_top3) | mat("cottage_plank", color=(0.36,0.26,0.17), roughness=0.85) | group("cottage/deck")
+
+# --- walls & timber frame ---------------------------------------------------------
+_wall = box(4.5, 3.7, 2.85) | bevel("vertical", 0.05, 1) | move(0,0,3.18)
+_gable = extrude2d([(-2.25,0),(2.25,0),(0,1.95)], 0, 3.7) | rot(90,0,0) | move(0,1.85,4.56)
+walls = _wall | add(_gable) | mat("cottage_plaster", color=(0.56,0.60,0.48), roughness=0.92) | group("cottage/walls")
+
+_post = box(0.26, 0.34, 2.9) | move(2.16,-1.86,3.18)
+_post2 = box(0.26, 0.34, 2.9) | move(-2.16,-1.86,3.18)
+_beam_b = box(4.7, 0.36, 0.28) | move(0,-1.86,1.92)
+_beam_t = box(4.7, 0.36, 0.28) | move(0,-1.86,4.36)
+_beam_m = box(4.4, 0.22, 0.18) | move(0,-1.90,3.30)
+_side_beam1 = box(0.34, 0.26, 2.9) | move(2.18,1.84,3.18)
+_side_beam2 = box(0.34, 0.26, 2.9) | move(-2.18,1.84,3.18)
+_side_t = box(0.34, 3.9, 0.26) | move(2.18,0,4.36)
+_side_t2 = box(0.34, 3.9, 0.26) | move(-2.18,0,4.36)
+_side_b = box(0.34, 3.9, 0.26) | move(2.18,0,1.95)
+_side_b2 = box(0.34, 3.9, 0.26) | move(-2.18,0,1.95)
+_porchpost = box(0.18, 0.18, 1.35) | move(2.55,-3.6,2.48)
+_porchpost2 = box(0.18, 0.18, 1.35) | move(-2.55,-3.6,2.48)
+frame = _post | add(_post2) | add(_beam_b) | add(_beam_t) | add(_beam_m) | add(_side_beam1) | add(_side_beam2) | add(_side_t) | add(_side_t2) | add(_side_b) | add(_side_b2) | add(_porchpost) | add(_porchpost2) | mat("cottage_timber", color=(0.20,0.13,0.09), roughness=0.86) | group("cottage/frame")
+
+# --- steep clay-shingle roof -------------------------------------------------------
+_roofL = box(3.2, 4.75, 0.20) | rot(0,-40,0) | move(-1.61,0,5.41)
+_roofR = box(3.2, 4.75, 0.20) | rot(0,40,0) | move(1.61,0,5.41)
+_ridge = cyl(0.21, 5.0, segs=10) | rot(90,0,0) | move(0,0,6.44) | smooth(40)
+_trimf = box(3.3, 0.26, 0.18) | rot(0,-40,0) | move(-1.68,-2.42,5.41)
+_trimf2 = box(3.3, 0.26, 0.18) | rot(0,40,0) | move(1.68,-2.42,5.41)
+_trimf3 = box(3.3, 0.26, 0.18) | rot(0,-40,0) | move(-1.68,2.42,5.41)
+_trimf4 = box(3.3, 0.26, 0.18) | rot(0,40,0) | move(1.68,2.42,5.41)
+roof = _roofL | add(_roofR) | add(_ridge) | add(_trimf) | add(_trimf2) | add(_trimf3) | add(_trimf4) | mat("cottage_clay", color=(0.64,0.27,0.16), roughness=0.8) | group("cottage/roof")
+
+# crooked chimney
+_chim = box(0.62, 0.62, 2.5) | rot(0,6,0) | move(1.28,1.0,5.55) | bevel("all", 0.04, 1)
+_chimtrim = box(0.8, 0.8, 0.22) | move(1.42,1.0,6.82)
+_chimtop = box(0.5, 0.5, 0.35) | move(1.47,1.0,7.05)
+chimney = _chim | add(_chimtrim) | add(_chimtop) | mat("cottage_stone", color=(0.34,0.38,0.38), roughness=0.9) | group("cottage/chimney")
+
+# --- glowing windows & shutters -----------------------------------------------------
+_win_frame = box(0.98, 0.14, 1.25) | bevel("all", 0.03, 1) | move(-1.05,-1.84,3.25)
+_win_glow = box(0.74, 0.10, 1.0) | move(-1.05,-1.92,3.25)
+_mull = box(0.07, 0.14, 1.0) | move(-1.05,-1.97,3.25)
+_mullb = box(0.74, 0.14, 0.07) | move(-1.05,-1.97,3.25)
+_shut = box(0.38, 0.10, 1.16) | move(-1.68,-1.86,3.25)
+_shut2 = box(0.38, 0.10, 1.16) | move(-0.42,-1.86,3.25)
+_attic_glow = cyl(0.42, 0.12, segs=20) | rot(90,0,0) | move(0,-1.86,5.25)
+_attic_ring = torus(0.48, 0.09, segs=20) | rot(90,0,0) | move(0,-1.9,5.25)
+windows = _win_frame | add(_shut) | add(_shut2) | add(_attic_ring) | add(_mull) | add(_mullb) | mat("cottage_trim", color=(0.11,0.28,0.28), roughness=0.8) | group("cottage/window_frames")
+glow = _win_glow | add(_attic_glow) | mat("glow_warm", color=(1.0,0.68,0.34), emissive=(1.0,0.5,0.16), roughness=0.3) | group("cottage/windows_glow")
+
+# --- teal door on the right side of the porch ---------------------------------------
+_door = box(0.95, 0.12, 1.85) | bevel("top_rim", 0.03, 1) | move(1.05,-1.87,2.72)
+_door_arch = cyl(0.475, 0.12, segs=18) | rot(90,0,0) | move(1.05,-1.87,3.64)
+_doorframe = box(1.2, 0.16, 0.18) | move(1.05,-1.86,3.86)
+_doorframe2 = box(1.16, 0.16, 0.16) | move(1.05,-1.86,1.86)
+_knob = sphere(0.08, segs=10)
+_k_gold = torus(0.11, 0.03, segs=12) | rot(90,0,0)
+door = _door | add(_door_arch) | add(_doorframe) | add(_doorframe2) | mat("cottage_door", color=(0.10,0.34,0.33), roughness=0.72) | group("cottage/door")
+inst(_knob, at=[(1.38,-1.98,2.62)], group="cottage/knob")
+inst(_k_gold, at=[(1.05,-1.99,3.22),(1.05,-1.99,2.35)], group="cottage/door_rings")
+
+# --- porch awning, lantern, barrel & net float -------------------------------------
+_awning = box(5.5, 1.45, 0.14) | rot(-14,0,0) | move(0,-2.85,3.62)
+_awning_rim = box(5.6, 0.14, 0.2) | move(0,-3.52,3.43)
+_awningpost = box(0.16, 0.16, 1.75) | move(2.6,-3.5,2.64)
+_awningpost2 = box(0.16, 0.16, 1.75) | move(-2.6,-3.5,2.64)
+awning = _awning | add(_awning_rim) | add(_awningpost) | add(_awningpost2) | mat("cottage_clay", color=(0.64,0.27,0.16), roughness=0.8) | group("cottage/awning")
+
+_lamp_arm = box(0.07, 0.6, 0.07) | move(-1.95,-2.05,3.0)
+_lamp_cap = cone(0.2, 0.08, 0.18, segs=8) | move(-1.95,-2.3,2.86) | smooth(20)
+_lamp_gl = sphere(0.15, segs=12)
+porch_lamp = _lamp_arm | add(_lamp_cap) | mat("cottage_timber", color=(0.20,0.13,0.09), roughness=0.86)
+inst(_lamp_gl, at=[(-1.95,-2.3,2.62)], group="cottage/porch_lamp_glow")
+_porch_lamp_post = porch_lamp | group("cottage/porch_lamp")
+
+_barrel = cyl(0.38, 0.85, segs=14) | bevel("top_rim", 0.04, 1) | move(-2.15,-2.45,2.2)
+_barrel_hoop = torus(0.39, 0.035, segs=14) | move(-2.15,-2.45,2.48)
+_barrel_hoop2 = torus(0.39, 0.035, segs=14) | move(-2.15,-2.45,1.98)
+_crate = box(0.75, 0.7, 0.62) | bevel("all", 0.03, 1) | move(1.95,-2.45,2.1)
+_crate2 = box(0.55, 0.55, 0.45) | rot(0,12,8) | move(1.8,-2.45,2.64)
+props = _barrel | add(_barrel_hoop) | add(_barrel_hoop2) | add(_crate) | add(_crate2) | mat("cottage_plank", color=(0.36,0.26,0.17), roughness=0.85) | group("cottage/porch_props")
+
+# roof moss tufts
+_m1 = sphere(1.0, segs=12) | scale(1.1, 0.7, 0.12) | move(-1.7,1.5,5.32)
+_m2 = sphere(1.0, segs=12) | scale(0.9, 0.8, 0.11) | move(1.9,-1.2,5.22)
+_m3 = sphere(1.0, segs=12) | scale(1.3, 0.7, 0.13) | move(-2.15,-2.2,1.82)
+moss = _m1 | add(_m2) | add(_m3) | smooth(50) | mat("moss", color=(0.14,0.32,0.20), roughness=0.98) | group("cottage/moss")

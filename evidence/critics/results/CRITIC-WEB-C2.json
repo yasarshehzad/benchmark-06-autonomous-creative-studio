@@ -1,0 +1,56 @@
+{
+  "project": "website",
+  "criteria": ["visual_craftsmanship","art_direction_originality","preservation_consistency","simplicity_restraint","motion_interaction","technical_performance"],
+  "weights": {"visual_craftsmanship":0.30,"art_direction_originality":0.20,"preservation_consistency":0.20,"simplicity_restraint":0.15,"motion_interaction":0.10,"technical_performance":0.05},
+  "candidates": {
+    "K": {
+      "scores": {"visual_craftsmanship": 89, "art_direction_originality": 92, "preservation_consistency": 88, "simplicity_restraint": 90, "motion_interaction": null, "technical_performance": null},
+      "weighted_mean": 89.65,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Distinctive editorial identity: oversized grotesk paired with italic serif, coral/cream/navy palette, arch-masked 3D lido panel and custom illustrated map.",
+        "Clean, fully resolved fallback and tidy mobile hero/basin layouts with no clipping or overflow in any presented view.",
+        "Restrained page: compact artwork cards, minimal 3D controls and copy that mostly earns its place."
+      ],
+      "weaknesses": [
+        "Daylight 3D basin is pale and flat-shaded next to M's richer scene; the clay spill reads as jagged low-poly shards in close-up.",
+        "Mobile basin framing is weak: blank pavement dominates while the building and pool are cropped at the right edge.",
+        "Hero sentence 'Every winter... This winter...' is slightly more repetitive than P's tightened copy, and the yellow disc partly hides the DEEP END sign."
+      ]
+    },
+    "M": {
+      "scores": {"visual_craftsmanship": 85, "art_direction_originality": 91, "preservation_consistency": 77, "simplicity_restraint": 78, "motion_interaction": null, "technical_performance": null},
+      "weighted_mean": 83.29,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Most atmospheric 3D world: sunset lighting, mosaic-tiled pool, floats, umbrellas and ocean horizon; named work tabs and captions make the basin feel authored.",
+        "Confident hero and cohesive warm palette across colour-blocked artwork cards, teal visit section and custom map.",
+        "Desktop 3D views are the best-composed, most detailed images in the pack."
+      ],
+      "weaknesses": [
+        "Mobile basin overlay text clips mid-word at the right edge ('Drag t...') and falls below the fold; a dark pill is cut off under the header.",
+        "Zoom/drag test is spoiled by a huge pale slab occluding the lower-right, and the fallback capture cuts off 'The lido, in two dimensions.' so message and CTA are unseen.",
+        "Less restrained: marquee ticker repeats names/facts, 'See it in the basin' repeats on all four cards, and the 3D overlay stacks title, description, drag hint, tabs and controls; '10–6' conflicts with '10:00–18:00'."
+      ]
+    },
+    "P": {
+      "scores": {"visual_craftsmanship": 89, "art_direction_originality": 92, "preservation_consistency": 88, "simplicity_restraint": 91, "motion_interaction": null, "technical_performance": null},
+      "weighted_mean": 89.82,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Same ownable DeepEnd identity as K: poster-scale type, coral field, yellow disc, arch-cropped 3D lido and illustrated map all speak one language.",
+        "Cleanest copy of the three: the single-sentence hero paragraph has no repetition, and the page stays tightly edited.",
+        "Fallback ('The lido, in two dimensions.') and mobile hero/basin are fully resolved, with no clipping or overflow in any presented view."
+      ],
+      "weaknesses": [
+        "Daylight 3D scene is pale and simpler than M's; the clay spill looks like low-poly shards in close-up.",
+        "Mobile basin framing shows mostly pavement with the right side of the scene cropped.",
+        "Yellow disc overlaps and hides part of the DEEP END sign, inline basin gives no clue which work is which, and the candidate is nearly indistinguishable from K."
+      ]
+    }
+  },
+  "ranking": ["P","K","M"],
+  "best": "P",
+  "recommendation": "Ship P: it is the cleanest, most consistent realization of the DeepEnd identity, with crisp typography, a well-resolved fallback and no clipping in any presented view. Its paler 3D scene and weak mobile basin framing are the main things still lacking, and it is nearly indistinguishable from K, so the top ranking rests on P's tighter hero copy. M has the more atmospheric 3D world and bolder cards, but clipped mobile overlay text, an occluding zoom state and a cut-off fallback make it less trustworthy across views. I would only choose M if its 3D richness outweighed those finish defects.",
+  "confidence": "medium"
+}

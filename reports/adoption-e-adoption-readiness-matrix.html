@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E · Adoption readiness matrix — Benchmark 06</title>
+<meta name="description" content="E · Adoption readiness matrix — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>E · Adoption readiness matrix</h1>
+<p><strong>Scale:</strong> Production-ready · Ready with constraints · Experimental · Rejected · Awaiting owner acceptance.
+<strong>Rule:</strong> a technique enters &quot;production-ready&quot; only when reproduced in a real project with evidence and no unresolved blocking limitation. Visual/creative acceptance always remains with the owner; scores and technical passes are not acceptance. <code>B06</code> = this benchmark; prior evidence references <code>ai-development-playbook</code>, <code>game-development-framework</code>, <code>3d-asset-production</code>, <code>video-motion-production</code>, <code>design-system-library</code>.</p>
+<h2>Shared creative production system</h2>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Classification</th>
+<th>Evidence</th>
+<th>Known limitations / conditions</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Hybrid Stage A/B/C protocol with verified Opus direction</strong></td>
+<td><strong>Production-ready</strong> (workflow) / creative outcome awaiting owner</td>
+<td>B06: 3 projects, frozen stages, verified <code>claude-opus-5-5</code> sessions, Stage C edits, matched sheets, blind critics</td>
+<td>Adds capture/freeze overhead; requires subscription access; Opus cannot watch video in CLI — use frame sheets + motion notes; direction quality varies by brief</td>
+</tr>
+<tr>
+<td><strong>DeepSeek V4.1 Flash 1214 as primary production model</strong> (concepts, code, assets, motion, QA, critics)</td>
+<td><strong>Production-ready with constraints</strong></td>
+<td>B06 ~85–90% production; prior B02–B05; explicit pin in logs</td>
+<td>Still fills empty space with microtext unless counted/forbidden; needs art direction for websites; code-built organic realism limited; never silently substitute</td>
+</tr>
+<tr>
+<td><strong>Frozen stages + SHA-256 manifests (<code>freeze_stage.py</code>)</strong></td>
+<td><strong>Production-ready</strong></td>
+<td>B06 <code>FREEZE.json</code> for all stages; B05 preservation</td>
+<td>Does not prevent edits by itself — enforce with prompt boundaries + review</td>
+</tr>
+<tr>
+<td><strong>Session-ID resume + unique agent IDs + GPU FIFO queue</strong></td>
+<td><strong>Production-ready</strong></td>
+<td>B06 <code>run_agent.sh</code>, <code>gpu_queue.sh</code>; B05 resume of 3 builders</td>
+<td>Manual port registry; no hard process-level filesystem sandbox; one heavy job at a time still needs discipline</td>
+</tr>
+<tr>
+<td><strong>Counted text inventory gate</strong> (<code>text_inventory.mjs</code>)</td>
+<td><strong>Production-ready</strong></td>
+<td>B05 MARGINE 128→38, HUD 63→11; B06 website/HUD/film gates</td>
+<td>Automatic DOM count misses canvas/WebGL text and images; films need timeline text schedule + frame check</td>
+</tr>
+<tr>
+<td><strong>Native-aspect matched comparison sheets</strong> (<code>compare_sheet.py</code>)</td>
+<td><strong>Production-ready</strong></td>
+<td>B05 audit; B06 A/B/C, blind packs</td>
+<td>Label placement must stay outside cells; different aspect ratios compare content, not sharpness</td>
+</tr>
+<tr>
+<td><strong>Same-model fresh blind critics (2 per project, disclosed)</strong></td>
+<td><strong>Ready with constraints</strong></td>
+<td>B02–B05; B06 packs + spreads</td>
+<td>Not independent human experts; stills cannot judge motion/audio/interaction; noisy on originality; never fish for scores</td>
+</tr>
+<tr>
+<td><strong>Usage ledger separating subscription vs incremental spend</strong></td>
+<td><strong>Production-ready</strong></td>
+<td>B05, B06 <code>logs/usage/agent-usage.json</code></td>
+<td>Producer-session tokens excluded unless logged; Opus list cost ≠ cash spent; subscription fees not allocated per project</td>
+</tr>
+<tr>
+<td><strong>Preservation baseline (remote heads + tree digests + HTTP checks)</strong></td>
+<td><strong>Production-ready</strong></td>
+<td>B05 12,822-file hashes; B06 head/tree/URL baselines</td>
+<td>Proves git-tracked content unchanged, not local uncommitted workspace changes unless hashed separately</td>
+</tr>
+</tbody></table>
+<h2>Website</h2>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Classification</th>
+<th>Evidence</th>
+<th>Known limitations / conditions</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>3-concept prototypes → select → premium art direction → production</strong></td>
+<td><strong>Ready with constraints</strong> (pilot on B06)</td>
+<td>B06 HALDE 3 concepts, Opus direction, A/B/C matched evidence</td>
+<td>Time cost of 3 concepts; concept quality still varies; needs decisive selection criteria</td>
+</tr>
+<tr>
+<td><strong>Live Three.js architectural gallery with curated camera views + drag</strong></td>
+<td><strong>Ready with constraints</strong></td>
+<td>B06 HALDE; B05 CALA; desktop measured</td>
+<td>Mobile physical-device testing pending; WebGL fallbacks required; scene build is project-specific</td>
+</tr>
+<tr>
+<td><strong>Real scene captures as original site imagery</strong></td>
+<td><strong>Production-ready</strong></td>
+<td>B06 HALDE imagery from own Three.js scene; B03/B05 architectural renders</td>
+<td>Need consistent camera/light manifest; still not photoreal unless Blender/Cycles-level work</td>
+</tr>
+<tr>
+<td><strong>Stage C Opus edits to designated CSS/copy controls</strong></td>
+<td><strong>Experimental → Ready with constraints</strong></td>
+<td>B06 website Stage C</td>
+<td>Depends on controls being clean; rebuild/capture + revert gate required; no routine coding by Opus</td>
+</tr>
+<tr>
+<td><strong>Editorial-monograph default (beige paper + serif + small labels)</strong></td>
+<td><strong>Rejected as default for new brands</strong></td>
+<td>B05 MARGINE familiar-template critique</td>
+<td>Can still be chosen deliberately if brand/brief demands it; do not let it be the unchallenged default</td>
+</tr>
+</tbody></table>
+<h2>Games / 3D assets</h2>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Classification</th>
+<th>Evidence</th>
+<th>Known limitations / conditions</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Forma 0.4.6 environment kit for stylised architecture/props</strong></td>
+<td><strong>Production-ready</strong> (in pipeline)</td>
+<td>B06 12+ <code>.forma</code> assets with previews; B03 34 GLBs/8,409 parts; Lantern Lane 55 modules</td>
+<td>Polyhedral look; needs lighting/materials/bevel discipline; not for organic characters; Salam City policy pin remains 0.4.2 unless owner approves</td>
+</tr>
+<tr>
+<td><strong>Scripted Blender stylised character → rig → clips → GLB + round-trip</strong></td>
+<td><strong>Ready with constraints</strong></td>
+<td>B06 playable + supporting characters with Idle/Walk/talk clips; B02 Milo 24.3k tris/5 clips; 3d-asset-production M4–M6A</td>
+<td>Procedural faces/hands still risk mannequin/clay look; foot slide/knee weighting needs QA; expressive acting limited vs hand animation</td>
+</tr>
+<tr>
+<td><strong>Compact third-person loop with collectibles + central mechanism + supporting NPC</strong></td>
+<td><strong>Ready with constraints</strong></td>
+<td>B06 FENLIGHT Stage A/B/C; automated checks + recording</td>
+<td>Must resist adding zones/features; collision analytic; physical phone performance untested</td>
+</tr>
+<tr>
+<td><strong>Batched/merged static Forma geometry + limited lights + coarse-pointer lite profile</strong></td>
+<td><strong>Production-ready</strong></td>
+<td>B05 CALA 60.1 fps at 1.14M tris/359 calls vs V4 36.1; B06 perf evidence</td>
+<td>Headless M4 Pro ≠ phone; measure each scene; heavy postprocessing off for coarse profile</td>
+</tr>
+<tr>
+<td><strong>Procedural WebAudio non-musical ambience/foley</strong></td>
+<td><strong>Ready with constraints</strong></td>
+<td>B05/B06 AUBE sound; B06 FENLIGHT audio</td>
+<td>No music policy; mix/loudness needs measurement; synthetic bells/creatures can read gamey</td>
+</tr>
+<tr>
+<td><strong>Procedural terrain diorama + code-primitive props at distance</strong></td>
+<td><strong>Rejected as substitute for authored ground/props</strong></td>
+<td>B04 CALA regression (36 fps; flat paving, primitive props)</td>
+<td>Use authored ground/path ribbons, textured materials, Forma props; keep hero close to camera</td>
+</tr>
+</tbody></table>
+<h2>Motion / commercial</h2>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Classification</th>
+<th>Evidence</th>
+<th>Known limitations / conditions</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Deterministic Three.js timeline + Playwright Metal frame capture + ffmpeg H.264/AAC</strong></td>
+<td><strong>Production-ready</strong></td>
+<td>B05 AUBE (4.7–18.7 s capture for 168–468 frames 1080p); B06 SORREL multiple cuts/prototypes</td>
+<td>Needs warm-up, per-frame resume, art direction; no native motion blur unless post; 1080p masters can be large</td>
+</tr>
+<tr>
+<td><strong>3 animated campaign prototypes before final direction</strong></td>
+<td><strong>Ready with constraints</strong></td>
+<td>B06 SORREL prototypes + motion critique</td>
+<td>Adds render/time cost; still evaluation by frames/kinematics without a human viewer; keep prototypes short</td>
+</tr>
+<tr>
+<td><strong>Canonical scripted product factory shared across cuts/key visuals</strong></td>
+<td><strong>Production-ready</strong></td>
+<td>B06 SORREL canonical bottle model; B04/V4–V5 AUBE <code>createMinuit()</code></td>
+<td>No true fluid simulation; complex organic packaging/label warping limited; GLB interop only if authored in Blender</td>
+</tr>
+<tr>
+<td><strong>Typography-free master + ≤3 branded text moments</strong></td>
+<td><strong>Production-ready</strong></td>
+<td>B05 AUBE 0 vs 3; B06 SORREL</td>
+<td>Text must still be checked per frame (canvas/HTML); low text cannot rescue weak material/story; brand readability at phone size needs check</td>
+</tr>
+<tr>
+<td><strong>Local procedural non-musical sound design + EBU R128 probe</strong></td>
+<td><strong>Ready with constraints</strong></td>
+<td>B05 AUBE −16.6 LUFS; B06 SORREL cue-based sound</td>
+<td>No human listener yet; synthetic foley quality depends on craft; no music policy</td>
+</tr>
+<tr>
+<td><strong>Vertical 10–15 s + 6 s cutdowns from same canonical product/timeline</strong></td>
+<td><strong>Ready with constraints</strong></td>
+<td>B06 SORREL vertical + cutdown</td>
+<td>Vertical must be recomposed (not cropped); cutdown is a separate edit; webpage wrapper still needed</td>
+</tr>
+<tr>
+<td><strong>Blender EEVEE/Cycles for hero product stills/film</strong></td>
+<td><strong>Experimental</strong> (for our pipeline)</td>
+<td>Prior Physika EEVEE pilot + B06 optional product GLB; not a B06 primary dependency unless evidenced</td>
+<td>Renderer/material export caveats; Cycles Metal kernel warm-up; avoided for final B06 film if Three.js proves sufficient</td>
+</tr>
+<tr>
+<td><strong>HyperFrames / Remotion for 3D product film with live WebGL product</strong></td>
+<td><strong>Ready with constraints</strong> — keep for 2D/UI/caption films; not forced into 3D product film</td>
+<td>video-motion-production <code>code-based-motion</code>: HyperFrames default; B06 used single Three.js timeline because product lighting/camera needed direct control</td>
+<td>Don&#39;t run two engines for one effect; use HyperFrames for app/UI promos/captions; integrate WebGL as captured layer if needed</td>
+</tr>
+<tr>
+<td><strong>AI image/video generation for hero product/person footage</strong></td>
+<td><strong>Awaiting paid/tool approval</strong></td>
+<td>Existing video repo keeps paid generation approval-gated</td>
+<td>No spend in B06; rights/provenance and product consistency risks</td>
+</tr>
+</tbody></table>
+<h2>Rejected / not adopted in B06</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Decision</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>More benchmark iterations of MARGINE / CALA LUME / AUBE</td>
+<td><strong>Rejected</strong></td>
+<td>Experimental phase closed; owner wants production adoption; previous works preserved untouched</td>
+</tr>
+<tr>
+<td>Better Design Pro trial purchase</td>
+<td><strong>Not adopted</strong></td>
+<td>Quota exhausted; tool error offered a Pro trial link; no purchase/subscription made; used own real-browser captures + design rules</td>
+</tr>
+<tr>
+<td>Large island/world expansion for game</td>
+<td><strong>Rejected</strong></td>
+<td>B04 regression showed scope reduces craft/fps; FENLIGHT kept compact</td>
+</tr>
+<tr>
+<td>Decorative micro-labels, fake specs/coords, corner captions</td>
+<td><strong>Rejected</strong></td>
+<td>Owner feedback B02–B05; text counts enforce removal</td>
+</tr>
+<tr>
+<td>Forcing every tool (Blender + Remotion + HyperFrames + GSAP + OpenMotion) into one project</td>
+<td><strong>Rejected</strong></td>
+<td>Use tools by strength; B06 used Three.js, Playwright, ffmpeg, Forma, Blender where justified</td>
+</tr>
+<tr>
+<td>Paid stock/music/assets/cloud render/API</td>
+<td><strong>Not used</strong></td>
+<td>$0 incremental policy; subscriptions only</td>
+</tr>
+<tr>
+<td>Modifying production apps, previous benchmarks, or <code>The First Time</code></td>
+<td><strong>Prohibited / untouched</strong></td>
+<td>Owner rules and competition freeze</td>
+</tr>
+</tbody></table>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Adoption package</p>
+<p><b>Source</b><code>adoption/E-adoption-readiness-matrix.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

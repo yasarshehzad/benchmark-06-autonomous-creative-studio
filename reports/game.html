@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project B — Fenlight · Autonomous game studio — Benchmark 06</title>
+<meta name="description" content="Project B — Fenlight · Autonomous game studio — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Project B — Fenlight · Autonomous game studio</h1>
+<p><strong>Stage A:</strong> <code>projects/game/stage-a/</code> (DeepSeek independent; frozen) · <strong>Stage B:</strong> <code>projects/game/stage-b/</code> (Opus direction + DeepSeek environment/character/gameplay builders; frozen) · <strong>Stage C:</strong> <code>projects/game/stage-c/</code> (Opus control edits + fresh QA/captures; frozen).
+<strong>Live build:</strong> <a href="../game/index.html">Stage C game</a> · <a href="../game/stage-a/prototype/index.html">Stage A prototype</a> (same files, unpushed production).
+<strong>Direction:</strong> <a href="direction-game-stage-b.html">Opus Stage B direction</a> · <strong>Refinement:</strong> <a href="game-stage-c-refinement.html">Stage C notes</a> · <strong>Critics:</strong> <a href="critics.html">Blind critics</a> · <strong>Source:</strong> <code>source/game/{forma,blender}</code>, <code>source/game/REPORT-env.md</code>, <code>REPORT-characters.md</code>.</p>
+<hr>
+<h2>1. Result</h2>
+<p><strong>FENLIGHT — The Drowned Belfry:</strong> a compact third-person fable on a night marsh of five moss islets circling a half-sunken belfry. Wick, a small lamplighter in a lantern-bud hat and coral raincoat, and Old Pell, a stilt-legged lantern heron, gather three lost lights — Ember, Moth and Moss — from shrine islets and ring the belfry bell; the fen wakes in aurora, rising embers and lantern pools.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Stage A — DeepSeek independent</th>
+<th>Stage B — Opus direction + DeepSeek builders</th>
+<th>Stage C — Opus control edits</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>World</strong></td>
+<td>17 Forma assets (53,576 tris); 5 islets; belfry, cottage, pier, shrines, moonwell, props, foliage</td>
+<td>Same assets; static merge → 116 meshes; near-black water, moon disc/halo/streak, local light columns, no screen wash</td>
+<td>Same build; lighting/copy controls re-tuned</td>
+</tr>
+<tr>
+<td><strong>Characters</strong></td>
+<td>Wick 45.1k tris/12 joints/3 clips; Pell 65.4k tris/14 joints/2 clips; rigid parts</td>
+<td>Wick 16.5k/17 joints/4 clips (blended weights, blink, ears free, tapered coat, LiftLantern); Pell 17.9k/17 joints/3 clips (S-curve neck, jaw, blink, Point)</td>
+<td>Unchanged (GLBs already integrated in Stage B)</td>
+</tr>
+<tr>
+<td><strong>HUD/copy</strong></td>
+<td>Eyebrow, kicker, key legend, Mote jargon, stats block, harder-to-read titles</td>
+<td>Sentence case; functional objective, 3 candle pips, contextual prompts, inline speaker, 3-icon HUD; 0 uppercase micro-labels</td>
+<td>Pell progress lines match mechanic; completion card one line</td>
+</tr>
+<tr>
+<td><strong>Measured</strong></td>
+<td>60 fps · 1,246 calls · ~507k tris desktop; 1,097 calls · 492k tris mobile emulation</td>
+<td>60 fps · 275 calls · 383k tris desktop gameplay; mobile 59.3–60 fps, 178–218 calls, 337–359k tris DPR2</td>
+<td>60 fps desktop, 275 calls / 383k tris; mobile explore 59.3 fps / 217 calls / 359k tris; mobile cinematic ~50 fps</td>
+</tr>
+<tr>
+<td><strong>QA</strong></td>
+<td>Playable loop, touch joystick, completion; QA used <code>setLight</code> for two stations</td>
+<td>Loop re-verified; wash test 0° hue change; beats measured; 0 errors; 47.2 s recording</td>
+<td>Clean desktop + mobile QA; 0 errors; fresh captures; card/typography fixes confirmed</td>
+</tr>
+<tr>
+<td><strong>Blind weighted mean</strong></td>
+<td><strong>80.62</strong> (86.29 / 74.94)</td>
+<td><strong>85.56</strong> (84.29 / 86.82)</td>
+<td><strong>86.53</strong> (85.65 / 87.41)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>2. Stage A — independent production</h2>
+<p><strong>Three premises explored.</strong> <em>Kilncrown</em> (soot-and-copper mountain kiln town), <em>Salt Meridian</em> (terraced salt-works and skiff) and <strong>Fenlight — The Drowned Belfry</strong>. Fenlight was chosen for a cool marsh palette distinct from CALA LUME, a compact marsh footprint and a clear three-beat loop.</p>
+<p><strong>Delivered.</strong> 17 Forma <code>.forma</code>/<code>.glb</code> assets with previews (belfry, stilt cottage, arrival pier, boardwalk, ash shrine, moth armillary, moonwell, 5 islet meshes, lantern post, lantern willow, glowcaps, skiff, reeds); Blender-scripted Wick and Old Pell; Three.js game with sky/water/firefly shaders, bloom/ACES, WebAudio ambience/foley, seven point lights, fallback, touch joystick and full loop. QA verified real WASD movement (6.46 m test), collision, Pell talk, all pickups, bell cinematic, completion and touch joystick drag. It ran at 60 fps but with <strong>1,246 draw calls</strong> and ~507k tris, and the Stage A report itself listed its weaknesses: pale teal water, bright willow pods, pink screen wash after pickup, oversized glowcaps, white “snow” sparks, generic uppercase HUD, rigid bead-like character parts and a close camera that hid the tower.</p>
+<hr>
+<h2>3. Opus Stage B direction</h2>
+<p>Opus verdict: the world and premise are worth keeping; it did not feel premium because water was too bright, bloom landed on the wrong objects, pickup feedback looked like a filter, and the ending read as weather. Direction: <strong>a near-black mirror marsh under one big moon, where only the three lights, lanterns and Wick&#39;s coat are saturated.</strong> Its single strongest opportunity was “darkness discipline.”</p>
+<p><strong>Keep:</strong> concept, names, loop, all 17 Forma assets, Wick/Pell design language, three sockets, Fraunces + Hanken Grotesk, fallback, QA hooks.</p>
+<p><strong>Cut:</strong> “A FIVE-MINUTE MARSH FABLE”, HUD kicker, “THE BELL HAS SPOKEN”, “OLD PELL” eyebrow, “LIGHTS GATHERED 3/3” block, “Mote” jargon, persistent key-hint bar, pink wash, snow sparks, oversized Reedmere glowcaps, rigid character rings, excess bloom. Scope guard: no new islets, NPCs, photo mode, save or best-time.</p>
+<p><strong>Art direction:</strong> sky <code>#08121f → #173840</code>; near-black water <code>#05141a</code>; moon <code>#eef3df</code>; stone <code>#56656a</code>; timber <code>#4b2f24</code>; clay <code>#a84e39</code>; window <code>#ffcf7a</code>; Wick coat <code>#ff7457</code>, hat <code>#f0a548</code>, scarf <code>#2fa39a</code>; Pell plumage <code>#3d5a8c</code>, neck <code>#ebe3cf</code>; lantern warm <code>#ffb25c</code>; ember <code>#ff6236</code>, moth <code>#8cd0ff</code>, moss <code>#ffe07a</code>; waking aurora <code>#5fe0b0 → #7a8cff</code>. Moon key, hemisphere fill, warm rim from behind the belfry, 1024 shadow map, fog <code>#0d2229</code>, bloom threshold 0.85 / strength 0.30, +15% ambient within 6 m of Wick.</p>
+<p><strong>Specific craft calls:</strong> water shader with two non-integer noise octaves (no tiling lattice); material overrides by Forma material name; local additive light columns fading within 25 m; 72 rising warm embers replacing snow; title camera low over water with moon upper-centre and belfry on the right; gameplay camera FOV 50, distance 7 (later measured at 15.4 m to meet Wick&#39;s 12–16% frame height), pitch 18°, look-ahead 1.2 m; belfry vista within 14 m; merged static geometry, shadows limited; Wick/Pell fixes and clips; exact HUD strings; non-musical audio cues; <code>tuning.json</code> / <code>theme.css</code> / <code>copy.json</code> exposed for Stage C.</p>
+<hr>
+<h2>4. Stage B — environment, characters, gameplay</h2>
+<p><strong>Environment/lighting/perf/gameplay (GAME-B-env + resume).</strong></p>
+<ul>
+<li>Static merge by asset kind + material: 19 GLBs → 116 static meshes; shadows only belfry/cottages/Wick, 1024² map; custom water/sky/aurora/moon, local light columns, material overrides for ~50 names, 72 ember helix, 450 fireflies.</li>
+<li>HUD/copy replaced as directed; all strings/dynamic values read at runtime from <code>copy.json</code>, <code>tuning.json</code>, <code>theme.css</code> (<code>?tune=1</code> hot reload; no visible debug UI).</li>
+<li>Choreography measured: Ember lift +0.26 s, hitstop 0.06 s, wisp arrival +1.91 s; bell strike at 1.52 s, first pool +0.53 s, last pool +2.98 s, wake full by 4.5 s, card +6.52 s. After-Ember wash test: Δhue 0.0–0.5° in sampled sky/water, no pink tint. During <code>Ring the bell</code>, prompt “Ring the belfry bell”, 3 pips, then “The fen is awake.” card.</li>
+<li><strong>Performance (Stage B, headless Chrome/Metal):</strong> desktop gameplay 60.0 fps, 275 calls, 383,094 tris (from 1,246 calls / 507k); after pickup 60 fps/184 calls; mobile DPR2 explore 60 fps/217 calls/359k, gameplay 59–60 fps/178 calls/337k. <strong>Missed:</strong> tris target 300k desktop / 220k mobile; mobile cinematic 50 fps in QA; title sample 54 fps during first second of shader warm-up. Ambient reed sway/skiff bob/lantern pendulum dropped. QA used <code>setLight</code> for Moth/Moss to shorten travel; all real interactions/animations still ran.</li>
+</ul>
+<p><strong>Characters (GAME-B-char + resume).</strong> Blender 5.2.5 scripted rebuild from <code>charlib.py</code>; outputs in <code>source/game/blender/</code>.</p>
+<ul>
+<li><strong>Wick:</strong> 16,508 tris, 8,482 verts, 17 joints, 23 materials; one lofted tapered raincoat + capelet (no stacked rings); hat brim 1.28× head width, tilted back 8°, leaf ears at x ±0.93; 745 verts with blended weights on coat/shoulders/legs/scarf; blink every 3 s via eyelid bones; Walk 33 frames with foot plant, 2.9 cm hip bob, 6° lean, staff ferrule lands every second step; Idle 145 frames; Interact 37 frames; <strong>LiftLantern</strong> 30 frames (lantern rises +0.63 m).</li>
+<li><strong>Old Pell:</strong> 17,864 tris, 9,168 verts, 17 joints, 22 materials; neck is one lofted 27-ring S-curve skinned across spine→neck1→neck2→head; lower mandible + <code>jaw</code> bone opens 0.44 rad in Talk; blink every 3 s; wings, sash, satchel, stilt legs, pole, mint lantern; <strong>Point</strong> 37 frames thrusts the pole toward the light.</li>
+<li>QA re-imported each GLB, verified action names/ranges, pose contact heights (stance foot z 0.0000–0.0007 m; lifted staff clearance 4.6–7.4 cm). Previews and clip sheets in <code>game/characters/</code>.</li>
+</ul>
+<p><strong>Recording.</strong> <code>fenlight-stageb-gameplay.mp4</code>: 1440×900, 24 fps, 47.17 s, H.264, 21.6 MB, no audio track. Real-time CDP screencast: title hold → Enter → real W walk across the bridge → cut (teleport) → Old Pell prompt/talk with Point → cut → Ember prompt and real E pickup (LiftLantern, hitstop, wisp, socket, pip) → Moth/Moss granted by QA hook (their lifts/wisps play) → belfry steps “Ring the bell” → full cinematic → Wander → walk into the waking fen.</p>
+<hr>
+<h2>5. Stage C — Opus direct refinements</h2>
+<p>Opus edited only <code>stage-c/prototype/{tuning.json, copy.json, theme.css}</code> (six changes, full text in <a href="game-stage-c-refinement.html">REFINEMENT</a>):</p>
+<ol>
+<li>Willow pod glow 0.55/0.50 → <strong>0.35/0.32</strong> so lanterns and the three lights dominate.</li>
+<li>Water pool strength 0.62 → <strong>0.42</strong> so foreground pools stop reading as spotlights.</li>
+<li>Moon intensity 1.95 → <strong>1.75</strong>; moon halo 0.25 → <strong>0.18</strong> (title roof speculars, cleaner halo).</li>
+<li>Pre-waking aurora base 0.14 → <strong>0.07</strong> (hold the reward for the bell).</li>
+<li>Beacon lit glow 2.4 → <strong>1.85</strong> (lantern room no longer clips at waking).</li>
+<li>Pell&#39;s post-pickup lines corrected to match the wisp mechanic (“One light is home in the belfry…”, “All three are home! Climb the belfry steps…”); completion title size <code>clamp(40px,4.2vw,54px)</code>, card width 580 px so “The fen is awake.” stays on one line on desktop.</li>
+</ol>
+<p><strong>Stage C QA (fresh runs):</strong> desktop gameplay 60.0 fps, 275 calls, 383,094 tris; after pickup 60.0 fps/184 calls/339k; waking 59.5 fps/246 calls/376k; mobile explore 59.3 fps/217 calls/359k (DPR 2); mobile cinematic 50 fps/235 calls. <code>qa_mobile.json</code> errors <code>[]</code>; desktop log had warnings only (QA canvas readback + intentional fallback warning), no errors. Marquee/prompt strings greps all 0. Sit-down test: B→C sheet shows cleaner moon halo, dimmer pods, slightly darker foreground water; completion card single line; C QA confirms state machine still reaches <code>mode: explore</code>, <code>done: true</code>, wake 1.</p>
+<hr>
+<h2>6. Blind critics (same-model, fresh, neutral labels)</h2>
+<p>Pack: three candidates, four boards each (title, gameplay/four states, waking + character models, mobile). In the hidden mapping T=Stage A, W=Stage B, V=Stage C. Motion/interaction and technical performance marked unassessed (85% coverage). Full text: <a href="critics.html">Blind critics</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th align="right">C1</th>
+<th align="right">C2</th>
+<th align="right">Mean</th>
+<th align="right">Spread</th>
+<th>Craft / Direction / Consistency / Restraint means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A</strong></td>
+<td align="right">86.29</td>
+<td align="right">74.94</td>
+<td align="right"><strong>80.62</strong></td>
+<td align="right">11.35</td>
+<td>81.0 / 86.5 / 76.5 / 77.5</td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td align="right">84.29</td>
+<td align="right">86.82</td>
+<td align="right"><strong>85.56</strong></td>
+<td align="right">2.53</td>
+<td>85.0 / 86.0 / 86.0 / 85.5</td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td align="right">85.65</td>
+<td align="right">87.41</td>
+<td align="right"><strong>86.53</strong></td>
+<td align="right">1.76</td>
+<td>86.0 / 86.0 / 87.5 / 87.0</td>
+</tr>
+</tbody></table>
+<p><strong>Reading.</strong> Both critics agreed C &gt; B, but they split on Stage A: C1 ranked A first (praising its richer atmosphere and genuine ground-level third-person framing), while C2 ranked A last (clipped mobile FENLIGHT wordmark, blown-out green bloom, red wash, softer in-world models, flat-backdrop character renders). C1 still found C&#39;s lifted moon clarity and C&#39;s single-line card improvements; C2 saw C as the cleanest and most consistent. Their shared criticisms of B/C: distant, elevated gameplay camera makes Wick/Pell tiny; white specular slash across the belfry roof in title captures; “Talk to Old Pell” prompt remains under the open dialogue; dimmed HUD headline duplicates the completion headline; aurora ribbons read flat; stage-portrait renders have no ground contact.</p>
+<hr>
+<h2>7. Limitations &amp; next gates</h2>
+<ol>
+<li><strong>Camera/staging.</strong> Wick is 12–15% of frame height only at 15.4 m with FOV 50; both critics explicitly noted the lack of a true ground-level third-person shot. A real fix is a lower follow camera near the hub + staged ground-level vista trigger, not a control value.</li>
+<li><strong>Triangle budget &amp; cinematic frame rate.</strong> 359–383k tris desktop/mobile vs 300k/220k targets; mobile cinematic 50 fps at DPR 2; no LODs or physical-device test (Chromium emulation 390×844 DPR 2 only).</li>
+<li><strong>Visual artifacts.</strong> White roof specular streak in title/hero; some background specular highlights/aurora remain; Stage C&#39;s rain/pool balance is improved but still stylised; no ambient foliage/sway/pendulum motion.</li>
+<li><strong>Character animation.</strong> Blender bones and weights work, but blink is eyelid-dome scaling, no facial blendshapes; interaction clips are scripted, feet contact is solved for authored poses; no motion-capture-level act; Pell casts no shadow.</li>
+<li><strong>QA shortcuts.</strong> Two lights granted via QA hook in scripted tests; title perf sampled during warm-up; no human full five-minute run; recording has no audio track; QA desktop script captures warnings as strings in <code>errors</code> array (only Canvas2D readback warnings plus the intentional fallback message).</li>
+<li><strong>Gameplay scope.</strong> One compact loop, one supporting NPC, no save/progression beyond session, one shrine each; the final &quot;waking explore&quot; has limited new interaction.</li>
+<li><strong>Human acceptance.</strong> No human has yet played from title to completion at natural pace or listened to the audio mix. Owner playtest is the decisive gate.</li>
+</ol>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/game.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

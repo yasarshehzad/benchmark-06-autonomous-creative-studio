@@ -1,0 +1,351 @@
+{
+  "mobile": {
+    "title": {
+      "coarse": true,
+      "wordmark": [
+        21,
+        571,
+        291,
+        636
+      ],
+      "tagline": [
+        24,
+        650,
+        296,
+        675
+      ],
+      "cta": [
+        24,
+        697,
+        205,
+        749
+      ],
+      "foot": [
+        24,
+        763,
+        125,
+        781
+      ],
+      "vw": 390,
+      "vh": 844,
+      "dpr": 2,
+      "fits": true,
+      "upperMicroLabels": 0
+    },
+    "touchUI": {
+      "touchDisplay": "block",
+      "joystick": [
+        124,
+        124
+      ],
+      "interact": [
+        78,
+        78
+      ],
+      "hintsDisplay": "none",
+      "fr": {
+        "wickFraction": 0.143,
+        "wickNDC": [
+          0,
+          -0.15
+        ],
+        "finialNDC": [
+          0,
+          1.63
+        ],
+        "moonNDC": [
+          0.24,
+          2.3
+        ],
+        "moonInFrame": false,
+        "fov": 50,
+        "camPos": [
+          0,
+          8.26,
+          27.17
+        ],
+        "pitchDeg": 24,
+        "distance": 15.4,
+        "vista": 0
+      }
+    },
+    "joystickMove": {
+      "from": {
+        "x": 0,
+        "z": 13.1,
+        "heading": 3.14
+      },
+      "to": {
+        "x": 0,
+        "z": 7.23,
+        "heading": 3.14
+      },
+      "moved": 5.87
+    },
+    "pellPrompt": {
+      "prompt": "Talk to Old Pell",
+      "verbLabel": "Talk",
+      "btnHasVerb": true,
+      "promptVisible": true
+    },
+    "pellSpeech": {
+      "speech": "Old PellThree lights are lost: an ember in the reeds, a moth at the ri",
+      "visible": true,
+      "speechBox": [
+        16,
+        512,
+        374,
+        641
+      ],
+      "wickApproxBox": [
+        236,
+        359
+      ],
+      "overlapsWick": false,
+      "pellAnim": "Idle"
+    },
+    "emberPrompt": {
+      "prompt": "Take the ember",
+      "verbLabel": "Take",
+      "btnHasVerb": true
+    },
+    "afterEmber": {
+      "count": 1,
+      "objective": "Find the three lost lights",
+      "anim": "Idle"
+    },
+    "bellPrompt": {
+      "prompt": "Ring the bell",
+      "verbLabel": "Ring"
+    },
+    "completion": {
+      "time": "You woke it in 0:23.",
+      "title": "The fen is awake.",
+      "copy": "Every lantern in the marsh remembers its light.",
+      "primary": "Wander the fen",
+      "secondary": "Play again",
+      "statsBlocks": 0,
+      "cardBox": [
+        10,
+        516,
+        380,
+        834
+      ],
+      "vw": 390,
+      "vh": 844,
+      "done": true,
+      "objective": "The fen is awake",
+      "hudVisible": false
+    },
+    "exploreAfter": {
+      "mode": "explore",
+      "wake": 1
+    }
+  },
+  "fallback": {
+    "visible": true,
+    "title": "The fen cannot draw here.",
+    "copy": "This fable needs WebGL, which is switched off or unavailable in this browser. Tu",
+    "loadingHidden": true,
+    "titleHidden": true
+  },
+  "tune": {
+    "mode": "title",
+    "visibleDebugUI": 0,
+    "hotReloadPolling": true,
+    "themeBustRequests": 0,
+    "errors": []
+  },
+  "errors": [],
+  "warnings": [
+    "[fallback] Fenlight fallback: forced by ?fallback=1"
+  ],
+  "perfMobileGameplay": {
+    "fpsAvg": 59,
+    "maxFrameMs": 33.4,
+    "slowFrames": 0,
+    "frames": 357,
+    "calls": 178,
+    "triangles": 336670,
+    "geometries": 176,
+    "textures": 20,
+    "pixelRatio": 2,
+    "programs": 27
+  },
+  "perfMobileExplore": {
+    "fpsAvg": 60,
+    "maxFrameMs": 16.8,
+    "slowFrames": 0,
+    "frames": 230,
+    "calls": 218,
+    "triangles": 358896,
+    "geometries": 180,
+    "textures": 20,
+    "pixelRatio": 2,
+    "programs": 36
+  },
+  "runtimeConfig": {
+    "copyWordmark": "Fenlight",
+    "tuningExposure": 1.5,
+    "themeToken": "#ffb25c",
+    "objective": "Find the three lost lights"
+  },
+  "titleLum": {
+    "skyHorizonLeft": {
+      "rgb": [
+        12,
+        26,
+        32
+      ],
+      "lum": 0.092,
+      "hue": 197.9,
+      "maxL": 0.2,
+      "brightPx": 0,
+      "warmPx": 0
+    },
+    "waterLeftJustBelowHorizon": {
+      "rgb": [
+        10,
+        24,
+        30
+      ],
+      "lum": 0.083,
+      "hue": 200,
+      "maxL": 0.17,
+      "brightPx": 0,
+      "warmPx": 0
+    },
+    "waterLeftMid": {
+      "rgb": [
+        4,
+        15,
+        21
+      ],
+      "lum": 0.05,
+      "hue": 201.9,
+      "maxL": 0.06,
+      "brightPx": 0,
+      "warmPx": 0
+    },
+    "skyZenith": {
+      "rgb": [
+        14,
+        25,
+        29
+      ],
+      "lum": 0.09,
+      "hue": 198.8,
+      "maxL": 0.28,
+      "brightPx": 0,
+      "warmPx": 0
+    },
+    "moonDisc": {
+      "rgb": [
+        194,
+        195,
+        196
+      ],
+      "lum": 0.765,
+      "hue": 183.5,
+      "maxL": 0.85,
+      "brightPx": 7979,
+      "warmPx": 0
+    }
+  },
+  "gameplayLum": {
+    "skyTop": {
+      "rgb": [
+        37,
+        75,
+        83
+      ],
+      "lum": 0.265,
+      "hue": 189.9,
+      "maxL": 0.94,
+      "brightPx": 908,
+      "warmPx": 215
+    },
+    "horizonBand": {
+      "rgb": [
+        2,
+        22,
+        30
+      ],
+      "lum": 0.072,
+      "hue": 196.7,
+      "maxL": 0.08,
+      "brightPx": 0,
+      "warmPx": 0
+    },
+    "openWaterRight": {
+      "rgb": [
+        14,
+        32,
+        38
+      ],
+      "lum": 0.112,
+      "hue": 194.9,
+      "maxL": 0.74,
+      "brightPx": 14,
+      "warmPx": 0
+    },
+    "openWaterLeft": {
+      "rgb": [
+        30,
+        30,
+        29
+      ],
+      "lum": 0.118,
+      "hue": 68.8,
+      "maxL": 0.83,
+      "brightPx": 400,
+      "warmPx": 458
+    },
+    "centre": {
+      "rgb": [
+        55,
+        43,
+        28
+      ],
+      "lum": 0.175,
+      "hue": 33.5,
+      "maxL": 1,
+      "brightPx": 10021,
+      "warmPx": 5943
+    }
+  },
+  "copyGrep": {
+    "Mote": {
+      "hits": 0,
+      "where": []
+    },
+    "Carry the lights home": {
+      "hits": 0,
+      "where": []
+    },
+    "FIVE-MINUTE": {
+      "hits": 0,
+      "where": []
+    },
+    "BELL HAS SPOKEN": {
+      "hits": 0,
+      "where": []
+    },
+    "LIGHTS GATHERED": {
+      "hits": 0,
+      "where": []
+    },
+    "The bell has spoken": {
+      "hits": 0,
+      "where": []
+    },
+    "text-transform: uppercase": {
+      "hits": 0,
+      "where": []
+    },
+    "eyebrow": {
+      "hits": 0,
+      "where": []
+    }
+  }
+}

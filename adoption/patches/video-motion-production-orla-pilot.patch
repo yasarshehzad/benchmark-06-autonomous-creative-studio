@@ -1,0 +1,28 @@
+From 1d51bceadb073615c342dcb00792878d07230d44 Mon Sep 17 00:00:00 2001
+From: Benchmark 06 <benchmark06@local>
+Date: Thu, 17 Dec 2026 19:15:15 +0000
+Subject: [PATCH] Record ORLA product-film pipeline pilot (Benchmark 06)
+
+---
+ research/2026-12-17-b06-orla-product-film-pipeline.md | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+ create mode 100644 research/2026-12-17-b06-orla-product-film-pipeline.md
+
+diff --git a/research/2026-12-17-b06-orla-product-film-pipeline.md b/research/2026-12-17-b06-orla-product-film-pipeline.md
+new file mode 100644
+index 0000000..2bc41ef
+--- /dev/null
++++ b/research/2026-12-17-b06-orla-product-film-pipeline.md
+@@ -0,0 +1,9 @@
++# ORLA Aperitivo — product film from one canonical 3D model and runtime controls (Benchmark 06 pilot)
++
++Source: [https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio](https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio) · evidence: `reports/motion.html`, `reports/adoption-d-motion-production-workflow.html`. Pilot; human viewing/listening still required.
++
++- **Deliverables at spec:** 28.5 s hero typography-free + branded (1920×1080, 24 fps, 684 frames, H.264/AAC 48 kHz, −16.5 LUFS / −1.5 dBTP, 49.2/49.3 MB), 14 s vertical (1080×1920), 6 s cutdown (1920×1080, 144 frames), 4 key visuals at 3000 px, 3 Stage A prototypes, local non-musical sound, all source/controls.
++- **Pipeline:** deterministic Three.js `renderAt(t)` → Playwright Chrome ANGLE Metal JPEG frames (resumable) → ffmpeg H.264 High/CRF16/+faststart + AAC; 4×720p + 4×1080p in 6 min 4 s; Stage C full re-render in 4 min 24 s. Three runtime JSON controls (theme, copy, timeline) let the director edit palette/glow/bloom/copy/timing with no code change.
++- **What moved the quality:** blue-hour world (ink→dusk→amber horizon) replacing one-hue orange; refractive liquid with thickness/absorption + injected `uGlow` rim; solid cap inlay; shoulder-pivot pour in air with wobbling stream, ripples and bubbles; slice with transmissive flesh; restrained bloom/grain; text budgets 0/2/2/1 verified from frames.
++- **Blind still critics (same-model, 85% coverage, corrected pack):** Stage A 73.85 → B 84.27 → C 84.61 (both rank A last; C3 B>C by 0.24, C4 C>B by 0.94). Residual: warm-share over target (0.39 at 22.5 s vs <0.15), hero mean frame-change 1.68/1.77 below 2.0–3.5, synthetic ripple rings/flat hovering slice/Flutes seams.
++- **Rule:** use one canonical product model and one deterministic timeline for free/branded/vertical/cutdown; keep the free master genuinely text-free; never trust auto-generated preview sheets without inspecting them; a human must watch with sound before client release.
+-- 
+2.54.0 (Apple Git-157)
+

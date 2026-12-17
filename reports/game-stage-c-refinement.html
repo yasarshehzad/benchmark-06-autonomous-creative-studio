@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FENLIGHT: Stage C refinement pass — Benchmark 06</title>
+<meta name="description" content="FENLIGHT: Stage C refinement pass — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>FENLIGHT: Stage C refinement pass</h1>
+<p><strong>Who:</strong> Premium Creative Director (Claude Opus 5.5)
+<strong>Files edited:</strong> <code>prototype/tuning.json</code>, <code>prototype/copy.json</code>, <code>prototype/theme.css</code>. No code, assets or other files were touched.
+<strong>Judged from:</strong> the Stage B evidence images (<code>01</code>, <code>02</code>, <code>04</code>, <code>07</code>, <code>10</code>, <code>11</code>, <code>12</code>, <code>14</code>, <code>m01</code>, <code>m05</code>, <code>m08</code>), the four Blender previews, and the Stage A key-states sheet.</p>
+<p><strong>Overall verdict:</strong> the jump from Stage A to Stage B is large and on-brief:</p>
+<ul>
+<li>The water is dark with no tiling.</li>
+<li>There is no pink wash after a pickup.</li>
+<li>The completion embers rise; they don&#39;t fall like snow.</li>
+<li>The microlabels and the stats block are gone.</li>
+</ul>
+<p>What remains are brightness-hierarchy leftovers, so the edits below make values darker, not add anything.</p>
+<h2>Edits</h2>
+<h3>1. Willow pods stop competing with the three lights</h3>
+<ul>
+<li><strong>File:</strong> <code>tuning.json</code></li>
+<li><strong>Keys:</strong> <code>glow.values.glow_willowpod</code> 0.55 → <strong>0.35</strong>; <code>glow.values.glow_willowteal</code> 0.5 → <strong>0.32</strong></li>
+<li><strong>Why:</strong> in <code>02_start_pell_speech</code> and <code>07_after_ember_outside_reedmere</code>, the lime and teal pods are still the largest saturated shapes in the frame, and they sit in the foreground right next to Wick. §1 and §3 of my direction asked that only the lights, the lanterns and Wick&#39;s coat be saturated.</li>
+<li><strong>Expected effect:</strong> the pods read as dim olive and teal fruit rather than lamps. The ember/moth/moss beams and the lantern heads become the brightest accents. Pods still stay visible, because albedo and bloom are unchanged.</li>
+</ul>
+<h3>2. Lantern ground pools on the water toned down</h3>
+<ul>
+<li><strong>File:</strong> <code>tuning.json</code></li>
+<li><strong>Key:</strong> <code>lighting.water.poolStrength</code> 0.62 → <strong>0.42</strong></li>
+<li><strong>Why:</strong> in <code>04_ember_lift</code> and <code>07</code>, the additive warm pools make large cream-white patches on the water at the bottom of the frame, under the skiff and the islet rim. They are brighter than the lanterns that cast them and look like a spotlight or fog bank. This breaks the &quot;water darker than horizon&quot; rule in gameplay frames.</li>
+<li><strong>Expected effect:</strong> the pools become a warm sheen that sits under its lantern. The foreground water returns to near-black mirror, and the frame bottom stops pulling the eye away from Wick.</li>
+</ul>
+<h3>3. Moon key and halo tightened</h3>
+<ul>
+<li><strong>File:</strong> <code>tuning.json</code></li>
+<li><strong>Keys:</strong> <code>lighting.moon.intensity</code> 1.95 → <strong>1.75</strong>; <code>lighting.sky.moonHaloAlpha</code> 0.25 → <strong>0.18</strong></li>
+<li><strong>Why:</strong><ul>
+<li>The belfry roof edges show white specular streaks in <code>01</code>, <code>10</code> and <code>14</code>. They are the brightest pixels after the lantern room, so the belfry clips where §3 asked it not to.</li>
+<li>On mobile (<code>m01</code>), the halo floods about 40% of the sky into grey-teal mist.</li>
+<li>Exposure (1.5), hemi (0.85) and rim (1.15) stay as built, so the belfry facade keeps its readability. Only the cool key drops, by about 10%.</li>
+</ul>
+</li>
+<li><strong>Expected effect:</strong><ul>
+<li>The roof glints drop below clipping.</li>
+<li>The moon disc stays crisp, with a tighter halo, and the sky around it is darker.</li>
+<li>The title gains contrast between the moon and the black sky.</li>
+<li>The warm rim on the belfry reads more clearly against the cooler surround.</li>
+</ul>
+</li>
+</ul>
+<h3>4. Pre-waking aurora is held back for the payoff</h3>
+<ul>
+<li><strong>File:</strong> <code>tuning.json</code></li>
+<li><strong>Key:</strong> <code>lighting.sky.auroraBase</code> 0.14 → <strong>0.07</strong></li>
+<li><strong>Why:</strong> in <code>01_title_hero</code>, a grey-teal aurora smear already crosses the whole title sky behind the moon. That spends the waking reward before play starts, and it is the &quot;grey smear&quot; §1 called out. The waking ribbons are driven by the waking ramp, so lowering the base widens the before/after delta.</li>
+<li><strong>Expected effect:</strong><ul>
+<li>The title and pre-bell skies become a cleaner zenith-to-horizon gradient with only a faint trace of aurora.</li>
+<li>In <code>11</code> and <code>14</code>, the aurora arrives at the bell as a visibly new event.</li>
+</ul>
+</li>
+<li><strong>Risk:</strong> if <code>auroraBase</code> also scales the waking peak, the waking ribbons dim slightly. Check <code>11_bell_plus5</code> and revert to 0.1 if the bands lose definition.</li>
+</ul>
+<h3>5. Belfry lantern room no longer clips at waking</h3>
+<ul>
+<li><strong>File:</strong> <code>tuning.json</code></li>
+<li><strong>Key:</strong> <code>glow.lit.glow_beacon</code> 2.4 → <strong>1.85</strong></li>
+<li><strong>Why:</strong> in <code>10</code>, <code>11</code> and <code>14</code>, the lantern room is a flat, blown yellow-white square. It is multiplied again by <code>glow.waking</code> 1.4, giving about 3.4 effective. That loses the window bars and reads as a light-box. §3 required the lantern room to stop clipping.</li>
+<li><strong>Expected effect:</strong> the room shows a gold glow with its mullions visible, and it is still the brightest object on the island at waking (about 2.6 effective, still above the bloom threshold). The three socket lights below it now read as separate colours rather than being swamped.</li>
+</ul>
+<h3>6a. Pell&#39;s progress lines match the mechanic</h3>
+<ul>
+<li><strong>File:</strong> <code>copy.json</code></li>
+<li><strong>Changes:</strong><ul>
+<li><code>speech.one</code>: &quot;One light hums in your lantern…&quot; → <strong>&quot;One light is home in the belfry. Two still wander the marsh — look for the coloured beams beyond the boardwalks.&quot;</strong></li>
+<li><code>speech.two</code>: &quot;Two lights carried, one still out there. You are nearly home, little wick.&quot; → <strong>&quot;Two lights home, one still out there. You are nearly done, little wick.&quot;</strong></li>
+<li><code>speech.all</code>: &quot;All three! Now carry them to the belfry steps and wake the old bell…&quot; → <strong>&quot;All three are home! Climb the belfry steps and wake the old bell. Ring it true, little wick.&quot;</strong></li>
+</ul>
+</li>
+<li><strong>Why:</strong> the wisps fly to the belfry sockets on their own. §3 cut &quot;Carry the lights home&quot; as misleading, but Pell&#39;s lines still said &quot;carry&quot; and &quot;in your lantern&quot;. The <code>welcome</code> line (&quot;Bring them home&quot;) is left as it is: it states the goal and doesn&#39;t describe the mechanic.</li>
+<li><strong>Expected effect:</strong> the dialogue matches what the player just saw (the wisp arriving at the socket), and the 3/3 line points at the next action: climb the steps and ring.</li>
+</ul>
+<h3>6b. Completion title sits on one line on desktop</h3>
+<ul>
+<li><strong>File:</strong> <code>theme.css</code></li>
+<li><strong>Keys:</strong> <code>--complete-title-size</code> <code>clamp(40px, 4.8vw, 60px)</code> → <strong><code>clamp(40px, 4.2vw, 54px)</code></strong>; <code>--card-width</code> 520px → <strong>580px</strong></li>
+<li><strong>Why:</strong> in <code>12_completion_card</code>, &quot;The fen is awake.&quot; breaks into &quot;The fen is / awake.&quot;, which leaves a heavy, unbalanced headline.</li>
+<li><strong>Mobile is unaffected:</strong><ul>
+<li><code>style.css</code> uses <code>width: min(var(--card-width), calc(100vw - 32px))</code>, so the card still fits the 390 px screen.</li>
+<li>At 390 px the clamp still resolves to 40 px, so <code>m08</code> stays as captured, already on one line.</li>
+</ul>
+</li>
+<li><strong>Expected effect:</strong> at 1440 the card is 580 px wide, with 500 px inner after 40 px padding each side. The title at 54 px Fraunces 650 fits on one line, which gives a calmer card that sits better under the belfry finial.</li>
+</ul>
+<p>The edits come to six refinements. Edit 6 is one copy/typography fix to the completion and dialogue text, split into a and b because it touches two files.</p>
+<h2>Deliberately left alone</h2>
+<ul>
+<li><strong><code>exposure</code> 1.5, <code>hemi</code> 0.85, <code>rim</code> 1.15:</strong> the belfry and cottages read well in <code>10</code>, <code>11</code> and <code>14</code> with no crushed wood. Lowering them toward the literal §4 numbers would bring back the Stage A near-black belfry. The darkening is done by cutting the specific hot spots (pods, pools, beacon, moon specular) instead.</li>
+<li><strong>Bloom (0.85 / 0.30 / 0.45):</strong> this is correct once the emitters are lowered. Changing bloom as well would double-count the fix.</li>
+<li><strong>Camera <code>distance</code> 15.4, <code>pitchDefault</code> 18 and the vista values:</strong> Wick measures 12–16% of frame height, and the vista keeps the finial and sockets in frame (<code>14</code>). Nothing in the images calls for a change.</li>
+<li><strong>Title camera pose:</strong><ul>
+<li>Desktop (<code>01</code>) meets every §7.1 test.</li>
+<li>On mobile (<code>m01</code>) the belfry is almost off-frame to the right. It is one shared pose, and any move would break the desktop composition. Fixing it needs a coarse-pointer title pose in code, which is out of scope for this pass. It is flagged for a future pass.</li>
+</ul>
+</li>
+<li><strong>Timings (pickup 1.2 / 0.08 / 1.6, bell 1.5 / 2 / 2.5 / 3 / 6.5):</strong> these were measured within spec by the builder and read well in the video marks.</li>
+<li><strong>Title copy, objectives, prompts, completion strings:</strong> these are exactly the strings from my direction.</li>
+<li><strong>Characters:</strong> these are GLB/Blender work and out of scope. Wick&#39;s eyes are visible from the 3/4-behind view, and Pell&#39;s neck is now one smooth curve with a light neck.</li>
+</ul>
+<h2>Checks for the producer&#39;s Stage C capture</h2>
+<ol>
+<li><code>01</code>: no white streaks on the belfry roof, a tighter moon halo, only a faint aurora trace.</li>
+<li><code>02</code> / <code>07</code>: the pods are no longer the brightest foreground shapes, and the foreground water has no cream patches.</li>
+<li><code>11</code> / <code>14</code>: the lantern room shows its mullions and no flat white square, and the aurora bands are still defined (if not, set <code>auroraBase</code> to 0.1).</li>
+<li><code>12</code>: &quot;The fen is awake.&quot; on one line. <code>m08</code> unchanged.</li>
+<li>Talk to Pell after each pickup: the new lines render, with no &quot;carry&quot; or &quot;lantern&quot; wording.</li>
+</ol>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/game-stage-c-refinement.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

@@ -1,0 +1,252 @@
+<!doctype html>
+<!--
+  CONCEPT 2 — STATIC
+  Direction: "Broadcast Test-Card Brutalism" — a gallery that only opens at night in a decommissioned telephone exchange.
+  Identity: invented (Static, Cutler Exchange, Hollis Wharf; exhibition Dead Air; fictional artist Nia Sable and guests).
+  Type: Hanken Grotesk 900/700 (broadcast headlines) + Instrument Sans (body). No serif.
+  Palette: near-black #080A0A, signal green #C8FF3D, transmission red #FF4423, signal white #F2EFE4.
+  Composition: green status ribbon; asymmetric black hero with giant "OPEN / LATE."; bright test-card panel with rings and live clock.
+  Interaction: drag the "Tune the signal" dial to switch between three transmissions; rings, waveform and panel copy respond.
+  Deliberately the opposite of Concept 1: hard-edged, electronic, monochrome + signal colour, no architecture render, pure SVG/CSS.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23082a2e'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ffc857'/%3E%3C/svg%3E" />
+<title>Static — Dead Air (Concept 2: Broadcast Brutalism)</title>
+<meta name="description" content="Concept 2, Static: a nocturnal gallery in a decommissioned telephone exchange. Broadcast test-card art direction." />
+<style>
+@font-face{font-family:"Hanken Grotesk";src:url("../_fonts/HankenGrotesk-latin-var.woff2") format("woff2-variations");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("../_fonts/InstrumentSans-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("../_fonts/InstrumentSans-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("../_fonts/InstrumentSans-600.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{--black:#080a0a;--ink:#101313;--white:#f2efe4;--green:#c8ff3d;--red:#ff4423;--dim:#8b928b;--disp:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;--body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;--line:rgba(242,239,228,.2)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--white);font-family:var(--body);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}svg,img{display:block;max-width:100%}h1,h2,h3,p,figure{margin:0}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;box-shadow:0 0 0 6px var(--black);border-radius:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--green);color:var(--black);padding:10px 16px;font-weight:600;z-index:99}.skip:focus{left:8px}
+.wrap{max-width:1440px;margin:0 auto;width:100%}
+.ribbon{background:var(--green);color:var(--black);font-family:var(--disp);font-weight:800;font-size:12.5px;letter-spacing:.11em;text-transform:uppercase;line-height:1;padding:11px clamp(16px,3vw,44px);display:flex;justify-content:space-between;gap:18px;white-space:nowrap;overflow:hidden}
+.ribbon span:nth-child(2){color:var(--black);opacity:.7}
+header{display:flex;align-items:center;gap:28px;padding:20px clamp(16px,3vw,44px);border-bottom:1px solid var(--line)}
+.logo{display:inline-flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:900;letter-spacing:-.045em;font-size:29px;line-height:1}
+.logo i{width:13px;height:13px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(255,68,35,.6);animation:pulse 2.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(255,68,35,0)}100%{box-shadow:0 0 0 0 rgba(255,68,35,0)}}
+nav{margin-left:auto;display:flex;gap:clamp(16px,2.3vw,36px);font-size:15px;font-weight:500;letter-spacing:.01em;color:#c9cdc5}
+nav a{padding:6px 0;border-bottom:1.5px solid transparent;transition:color .2s,border-color .2s}nav a:hover{color:var(--green);border-color:var(--green)}
+.hours{font-family:var(--disp);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:9px 12px;border:1.5px solid var(--green);color:var(--green);border-radius:3px;white-space:nowrap}
+.hero{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);min-height:calc(100svh - 118px);position:relative}
+.left{padding:clamp(32px,4.4vw,68px) clamp(18px,3vw,44px) clamp(24px,3vw,44px) clamp(18px,4vw,64px);display:flex;flex-direction:column;justify-content:space-between;gap:34px;min-width:0;position:relative}
+.left::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(242,239,228,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(242,239,228,.045) 1px,transparent 1px);background-size:64px 64px;pointer-events:none;mask-image:linear-gradient(to bottom,transparent,#000 30%,#000 75%,transparent)}
+.headline{position:relative;z-index:1}
+h1{font-family:var(--disp);font-weight:900;font-size:clamp(88px,14.5vw,228px);line-height:.76;letter-spacing:-.075em;text-transform:uppercase;margin-left:-.04em}
+h1 span{display:block}h1 .late{color:var(--green)}
+.kicker{display:inline-block;margin-bottom:22px;font-family:var(--disp);font-weight:800;font-size:13px;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+.lede{position:relative;z-index:1;max-width:46ch;font-size:clamp(18px,1.5vw,22px);line-height:1.42;color:#c7cbc3;font-weight:500}
+.lede strong{color:var(--white);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 20px;border-radius:3px;background:var(--green);color:var(--black);border:1.5px solid var(--green);font-family:var(--disp);font-weight:800;font-size:15px;letter-spacing:.02em;line-height:1;transition:background .2s,color .2s,transform .2s}
+.btn:hover{background:var(--white);border-color:var(--white);transform:translateY(-2px)}
+.btn.line{background:transparent;color:var(--white);border-color:rgba(242,239,228,.45)}.btn.line:hover{background:var(--white);color:var(--black);border-color:var(--white)}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:square}
+.meta{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-top:1px solid var(--line);padding-top:16px}
+.meta dt{font-family:var(--disp);font-weight:800;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.meta dd{margin:5px 0 0;font-size:15px;font-weight:500;line-height:1.35;color:var(--white)}
+.right{position:relative;display:flex;align-items:stretch;justify-content:center;padding:clamp(16px,2.4vw,36px) clamp(16px,3vw,44px) clamp(16px,2.4vw,36px) 0;min-width:0}
+.card{position:relative;flex:1;max-width:640px;min-height:560px;background:var(--green);color:var(--black);border-radius:4px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 40px 80px -40px rgba(0,0,0,.9)}
+.card::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(8,10,10,.055) 0 1px,transparent 1px 4px);pointer-events:none;z-index:2}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 20px;border-bottom:2px solid var(--black);font-family:var(--disp);font-weight:800;font-size:12.5px;letter-spacing:.11em;text-transform:uppercase;position:relative;z-index:3}
+.card-top span:last-child{font-variant-numeric:tabular-nums}
+.testcard{position:relative;flex:1;min-height:330px;overflow:hidden;display:grid;place-items:center}
+.rings{position:absolute;inset:0;display:grid;place-items:center}
+.rings svg{width:min(74%,460px);height:auto;overflow:visible}
+.spin{transform-origin:210px 210px;animation:spin var(--spin,26s) linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sweep{transform-origin:210px 210px;animation:spin 8s linear infinite}
+.wave{position:absolute;left:0;right:0;bottom:0;height:78px;border-top:2px solid var(--black);background:var(--black);display:flex;align-items:center;overflow:hidden}
+.wave svg{width:200%;height:56px;animation:slide 5s linear infinite}
+.wave path{fill:none;stroke:var(--green);stroke-width:2.4;stroke-linejoin:round}
+@keyframes slide{to{transform:translateX(-50%)}}
+.onair{position:absolute;top:18px;left:20px;z-index:3;display:inline-flex;align-items:center;gap:8px;font-family:var(--disp);font-weight:900;font-size:13px;letter-spacing:.12em;text-transform:uppercase;background:var(--black);color:var(--white);padding:8px 11px;border-radius:2px}
+.onair i{width:8px;height:8px;border-radius:50%;background:var(--red);animation:blink 1.1s steps(2) infinite}
+@keyframes blink{50%{opacity:.15}}
+.clock{position:absolute;top:14px;right:16px;z-index:3;font-family:var(--disp);font-weight:900;font-size:clamp(30px,3.2vw,48px);letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums;background:var(--green);padding:4px 8px;border:2px solid var(--black)}
+.tuner{position:relative;z-index:3;border-top:2px solid var(--black);background:var(--white);color:var(--black);padding:16px 20px 17px}
+.tuner-row{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}
+.tuner-label{font-family:var(--disp);font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.channel-name{font-family:var(--disp);font-weight:900;font-size:24px;letter-spacing:-.035em;line-height:1;text-align:right}
+.channel-meta{font-size:13.5px;font-weight:500;color:#4f544f;margin-top:4px;text-align:right}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:30px;margin:14px 0 0;background:transparent;cursor:pointer;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:6px;background:linear-gradient(90deg,var(--red) 0 33%,var(--black) 33% 66%,#8a8f88 66% 100%);border-radius:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:50%;background:var(--black);border:4px solid var(--green);box-shadow:0 0 0 2px var(--black)}
+input[type=range]::-moz-range-track{height:6px;background:var(--black)}input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--black);border:4px solid var(--green)}
+.ticks{display:flex;justify-content:space-between;font-family:var(--disp);font-weight:800;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#555a54;margin-top:2px}
+.channel-desc{font-size:14.5px;line-height:1.42;color:#2c302c;margin-top:10px;min-height:41px}
+.desc-enter{animation:descIn .35s ease both}@keyframes descIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+.program{background:var(--white);color:var(--black);padding:clamp(60px,7vw,104px) clamp(18px,4vw,64px)}
+.program-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 40px;flex-wrap:wrap;margin-bottom:clamp(28px,3.4vw,48px)}
+.program h2{font-family:var(--disp);font-weight:900;font-size:clamp(46px,6.4vw,104px);line-height:.82;letter-spacing:-.065em;text-transform:uppercase}
+.program-head p{max-width:38ch;font-size:17.5px;line-height:1.45;font-weight:500;color:#333833;margin-bottom:6px}
+.shows{border-top:2px solid var(--black)}
+.show{display:grid;grid-template-columns:130px minmax(0,1.05fr) minmax(0,1.1fr) auto;gap:22px 28px;align-items:center;padding:24px 8px;border-bottom:2px solid var(--black);cursor:pointer;transition:background .2s,color .2s,padding .25s;position:relative}
+.show:hover,.show.active{background:var(--green);padding-left:18px;padding-right:18px}
+.show-ch{font-family:var(--disp);font-weight:900;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.show h3{font-family:var(--disp);font-weight:900;font-size:clamp(28px,3.2vw,48px);line-height:.9;letter-spacing:-.05em;text-transform:uppercase}
+.show .artist{font-size:15px;font-weight:600;margin-top:6px}
+.show p{font-size:16px;line-height:1.45;color:#333833;max-width:44ch}.show:hover p,.show.active p{color:#141814}
+.show .tag{font-family:var(--disp);font-weight:800;font-size:12px;letter-spacing:.11em;text-transform:uppercase;border:1.5px solid currentColor;padding:8px 10px;white-space:nowrap}
+.note{background:var(--black);padding:clamp(50px,6vw,88px) clamp(18px,4vw,64px)}
+.note-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,80px);align-items:end}
+.note h2{font-family:var(--disp);font-weight:900;font-size:clamp(38px,4.8vw,76px);line-height:.9;letter-spacing:-.055em;text-transform:uppercase}
+.note h2 em{font-style:normal;color:var(--green)}
+.note p{font-size:18px;line-height:1.52;color:#c3c8c0;max-width:44ch}.note p+p{margin-top:12px}.note .btn{margin-top:24px}
+.visitline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 28px;border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-family:var(--disp);font-weight:700;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;color:#bfc4bc}
+.visitline b{color:var(--green)}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding:22px clamp(18px,4vw,64px);background:var(--green);color:var(--black);font-family:var(--disp);font-weight:800;font-size:13px;letter-spacing:.04em}footer a{border-bottom:2px solid var(--black)}
+@media(max-width:1000px){.hero{grid-template-columns:1fr}.right{padding:0 clamp(18px,4vw,44px) clamp(24px,4vw,44px)}.card{max-width:none;min-height:0}.left{padding-bottom:30px}.show{grid-template-columns:100px 1fr auto}.show p{grid-column:2/4}.show .tag{grid-row:1;grid-column:3}.note-grid{grid-template-columns:1fr}}
+@media(max-width:700px){nav,.hours{display:none}.ribbon span:nth-child(2){display:none}header{padding-top:16px;padding-bottom:16px}.logo{font-size:26px}
+  h1{font-size:clamp(86px,26vw,150px)}.meta{grid-template-columns:1fr 1fr}.meta div:last-child{display:none}.card-top{font-size:11px;padding:14px 16px}.clock{font-size:32px;top:14px;right:16px}.onair{left:16px;top:14px}
+  .tuner{padding:16px}.channel-name{font-size:21px}.program{padding-top:56px}.show{grid-template-columns:1fr auto;gap:8px 14px;padding:20px 4px}.show-ch{grid-column:1}.show .tag{grid-column:2;grid-row:1}.show h3,.show .artist,.show p{grid-column:1/3}.tuner-row{flex-direction:column;gap:6px;align-items:flex-start}.channel-name,.channel-meta{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}html{scroll-behavior:auto}.wave svg,.spin,.sweep{animation:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" aria-label="Static opening hours"><span>Static / Cutler Exchange / Hollis Wharf</span><span>Open Thursday–Saturday · 22:00–05:00 · 17 Oct — 19 Dec 2026</span><span>After dark only</span></div>
+<header>
+  <a class="logo" href="#top" aria-label="Static — top"><i aria-hidden="true"></i>STATIC</a>
+  <nav aria-label="Primary"><a href="#program">Programme</a><a href="#program">Transmissions</a><a href="#visit">Getting in</a></nav>
+  <span class="hours">Doors 22:00</span>
+</header>
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="title">
+    <div class="left">
+      <div class="headline">
+        <span class="kicker">Dead Air — winter season</span>
+        <h1 id="title"><span>Open</span><span class="late">Late.</span></h1>
+        <p class="lede" style="margin-top:28px"><strong>A gallery that opens when the city goes quiet.</strong> For twelve nights this winter, the disused Cutler Telephone Exchange hands its switch rooms to sound, light and moving image — and stays awake until the last night bus.</p>
+        <div class="actions">
+          <a class="btn" href="#program">See the transmissions <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+          <a class="btn line" href="#visit">Plan a night</a>
+        </div>
+      </div>
+      <dl class="meta">
+        <div><dt>First transmission</dt><dd>Dead Air — Nia Sable</dd></div>
+        <div><dt>Doors</dt><dd>Thu–Sat, 22:00–05:00</dd></div>
+        <div><dt>Entry</dt><dd>Free before midnight · £6 after</dd></div>
+      </dl>
+    </div>
+    <div class="right">
+      <div class="card" aria-label="Interactive transmission tuner">
+        <div class="card-top"><span>Cutler Exchange · Channel</span><span id="channel-code">CH A — 22:00</span></div>
+        <div class="testcard">
+          <div class="rings" aria-hidden="true">
+            <svg viewBox="0 0 420 420" id="ringsSvg">
+              <circle cx="210" cy="210" r="200" fill="none" stroke="#080a0a" stroke-width="2"/>
+              <circle cx="210" cy="210" r="162" fill="none" stroke="#080a0a" stroke-width="1.5" stroke-dasharray="4 9"/>
+              <circle cx="210" cy="210" r="118" fill="none" stroke="#080a0a" stroke-width="7"/>
+              <circle cx="210" cy="210" r="72" fill="#080a0a"/>
+              <circle cx="210" cy="210" r="24" fill="#ff4423"/>
+              <path d="M210 0v420M0 210h420" stroke="#080a0a" stroke-width="1.5"/>
+              <path d="M0 0h96v96H0zM324 0h96v96h-96zM0 324h96v96H0zM324 324h96v96h-96z" fill="#080a0a"/>
+              <g class="sweep"><path d="M210 210L210 10A200 200 0 0 1 351 51Z" fill="#080a0a" opacity=".14"/><circle cx="210" cy="210" r="200" fill="none" stroke="#080a0a" stroke-width="2"/></g>
+              <g class="spin"><circle cx="210" cy="210" r="138" fill="none" stroke="#080a0a" stroke-width="3" stroke-dasharray="2 22" stroke-linecap="round"/></g>
+            </svg>
+          </div>
+          <span class="onair"><i aria-hidden="true"></i>On air</span>
+          <span class="clock" id="clock" aria-label="Local time">22:00:00</span>
+          <div class="wave" aria-hidden="true">
+            <svg viewBox="0 0 1440 56" preserveAspectRatio="none" id="waveSvg"><path id="wavePath" d="M0 28 Q 30 4 60 28 T 120 28 T 180 28 T 240 28 T 300 28 T 360 28 T 420 28 T 480 28 T 540 28 T 600 28 T 660 28 T 720 28 T 780 28 T 840 28 T 900 28 T 960 28 T 1020 28 T 1080 28 T 1140 28 T 1200 28 T 1260 28 T 1320 28 T 1380 28 T 1440 28"/></svg>
+          </div>
+        </div>
+        <div class="tuner">
+          <div class="tuner-row">
+            <div><div class="tuner-label" id="tunerLabel">Tune the signal</div><div class="channel-desc" id="channelDesc" aria-live="polite">A room of dead lines, humming at the frequency of a held breath.</div></div>
+            <div><div class="channel-name" id="channelName">Dead Air</div><div class="channel-meta" id="channelMeta">Nia Sable · Sound · 22:00–02:00</div></div>
+          </div>
+          <input type="range" id="tuner" min="0" max="2" step="1" value="0" aria-labelledby="tunerLabel" aria-valuetext="Dead Air by Nia Sable" />
+          <div class="ticks" aria-hidden="true"><span>Dead Air</span><span>Held Note</span><span>Wrong Number</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="program" id="program" aria-labelledby="program-title">
+    <div class="wrap">
+      <div class="program-head">
+        <h2 id="program-title">Three<br />transmissions.</h2>
+        <p>One building, three signals. Each work takes over a different floor of the old exchange and runs on its own clock. Move between them as often as you like; your ticket is good until the doors close at five.</p>
+      </div>
+      <div class="shows" id="shows">
+        <article class="show active" data-ch="0" tabindex="0" role="button" aria-label="Dead Air by Nia Sable — preview transmission">
+          <span class="show-ch">Channel A</span>
+          <div><h3>Dead Air</h3><p class="artist">Nia Sable</p></div>
+          <p>Forty abandoned switchboard lines, each carrying the room tone of a place that has hung up. Walk between the racks and listen to a conversation that never quite starts.</p>
+          <span class="tag">Sound · 22:00–02:00</span>
+        </article>
+        <article class="show" data-ch="1" tabindex="0" role="button" aria-label="Held Note by Ivo Tarn — preview transmission">
+          <span class="show-ch">Channel B</span>
+          <div><h3>Held Note</h3><p class="artist">Ivo Tarn</p></div>
+          <p>A single chord played on two hundred reeds and held for the length of the night. Step into the relay room and the air itself seems to lean towards you.</p>
+          <span class="tag">Light &amp; sound · 23:30–05:00</span>
+        </article>
+        <article class="show" data-ch="2" tabindex="0" role="button" aria-label="Wrong Number by The Night Desk — preview transmission">
+          <span class="show-ch">Channel C</span>
+          <div><h3>Wrong Number</h3><p class="artist">The Night Desk</p></div>
+          <p>Sixteen telephones ring in an empty corridor. Answer one and a stranger reads you the weather for a city you have never visited.</p>
+          <span class="tag">Live performance · Fri &amp; Sat, 00:00</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="note" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="note-grid">
+        <h2 id="visit-title">Come after<br /><em>dark.</em></h2>
+        <div>
+          <p>Static is at Cutler Exchange, 4 Marrow Lane, Hollis Wharf. Doors open at ten and close at five, Thursday to Saturday, from 17 October to 19 December 2026. Last entry is at half past four.</p>
+          <p>Entry is free before midnight and £6 after; no one is turned away for lack of funds. The building is step-free from Marrow Lane, with a quiet room and ear defenders at the desk.</p>
+          <a class="btn" href="#top">Back to the signal <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V4M5 9l5-5 5 5"/></svg></a>
+        </div>
+      </div>
+      <div class="visitline"><span>Cutler Exchange, 4 Marrow Lane, Hollis Wharf</span><span><b>Open tonight</b> — 22:00 until 05:00</span><span>Concept 2 of 3 — not selected</span></div>
+    </div>
+  </section>
+</main>
+<footer><span>STATIC — a fictional gallery for the small hours.</span><span><a href="../concept-3/index.html">Next concept: Storey →</a></span></footer>
+<script>
+(function(){
+  var channels=[
+    {code:'CH A — 22:00',name:'Dead Air',meta:'Nia Sable · Sound · 22:00–02:00',desc:'A room of dead lines, humming at the frequency of a held breath.',spin:'38s',freq:30,amp:24},
+    {code:'CH B — 23:30',name:'Held Note',meta:'Ivo Tarn · Light & sound · 23:30–05:00',desc:'One chord, held all night, until the walls start to lean in.',spin:'16s',freq:12,amp:20},
+    {code:'CH C — 00:00',name:'Wrong Number',meta:'The Night Desk · Live · Fri & Sat 00:00',desc:'Sixteen ringing phones and a stranger with the weather from somewhere else.',spin:'7s',freq:48,amp:26}
+  ];
+  var tuner=document.getElementById('tuner'),nameEl=document.getElementById('channelName'),metaEl=document.getElementById('channelMeta'),descEl=document.getElementById('channelDesc'),codeEl=document.getElementById('channel-code'),rings=document.getElementById('ringsSvg'),wavePath=document.getElementById('wavePath'),shows=document.querySelectorAll('.show');
+  function wave(freq,amp){var d='M0 28';for(var x=0;x<=720;x+=12){var y=28+Math.sin(x/720*Math.PI*2*freq)*amp*0.5+Math.sin(x/720*Math.PI*2*freq*2.03+1)*amp*0.22;d+=' L'+x+' '+y.toFixed(1);}return d+' L720 28 L1440 28';}
+  function setCh(i){
+    i=Math.max(0,Math.min(2,i));var c=channels[i];tuner.value=i;
+    nameEl.textContent=c.name;metaEl.textContent=c.meta;codeEl.textContent=c.code;
+    descEl.textContent=c.desc;descEl.classList.remove('desc-enter');void descEl.offsetWidth;descEl.classList.add('desc-enter');
+    tuner.setAttribute('aria-valuetext',c.name+' by '+c.meta.split(' · ')[0]);
+    rings.style.setProperty('--spin',c.spin);
+    wavePath.setAttribute('d',wave(c.freq,c.amp));
+    shows.forEach(function(s){s.classList.toggle('active',Number(s.dataset.ch)===i);});
+  }
+  tuner.addEventListener('input',function(){setCh(Number(tuner.value));});
+  shows.forEach(function(s){
+    function go(){setCh(Number(s.dataset.ch));}
+    s.addEventListener('click',go);
+    s.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});
+  });
+  setCh(0);
+  var clock=document.getElementById('clock');
+  function tick(){var d=new Date(),p=function(n){return String(n).padStart(2,'0');};clock.textContent=p(d.getHours())+':'+p(d.getMinutes())+':'+p(d.getSeconds());}
+  tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>

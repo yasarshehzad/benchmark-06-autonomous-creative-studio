@@ -1,0 +1,99 @@
+{
+  "_comment": "ORLA Stage C live control — copy. Every overlay line, its on/off time (seconds, film time) and position. x,y are fractions of frame width/height; size is a fraction of min(W,H) in px. Fetched at runtime from ../control/copy.json.",
+  "hero": {
+    "lines": [
+      {
+        "id": "tagline_packshot",
+        "text": "The last light, poured.",
+        "on": 23.6,
+        "off": 25.8,
+        "fadeIn": 0.32,
+        "fadeOut": 0.28,
+        "family": "serif",
+        "style": "italic",
+        "weight": 430,
+        "color": "#F2E5CF",
+        "tracking": -0.012,
+        "pos16x9": { "x": 0.6, "y": 0.19, "size": 0.064, "align": "left" },
+        "pos9x16": { "x": 0.5, "y": 0.32, "size": 0.060, "align": "center" }
+      }
+    ],
+    "endcard": {
+      "on": 26.0,
+      "off": 28.5,
+      "wordmark": "ORLA",
+      "descriptor": "APERITIVO",
+      "mark": true,
+      "rule": true,
+      "bgTop": "#17305A",
+      "bgMid": "#13284A",
+      "bgBottom": "#0A1628",
+      "fg": "#F2E5CF",
+      "accent": "#FF5A1F",
+      "wordSize": 0.34,
+      "wordY": 0.575
+    }
+  },
+  "vertical": {
+    "lines": [
+      {
+        "id": "signoff",
+        "text": "Bitter, beautifully.",
+        "on": 10.4,
+        "off": 12.4,
+        "fadeIn": 0.3,
+        "fadeOut": 0.25,
+        "family": "serif",
+        "style": "italic",
+        "weight": 430,
+        "color": "#F2E5CF",
+        "tracking": -0.01,
+        "pos16x9": { "x": 0.5, "y": 0.32, "size": 0.060, "align": "center" },
+        "pos9x16": { "x": 0.5, "y": 0.305, "size": 0.060, "align": "center" }
+      }
+    ],
+    "endcard": {
+      "on": 12.6,
+      "off": 14.0,
+      "wordmark": "ORLA",
+      "descriptor": "APERITIVO",
+      "mark": true,
+      "rule": true,
+      "transparent": true,
+      "fg": "#F2E5CF",
+      "accent": "#FF5A1F",
+      "wordSize": 0.30,
+      "wordY": 0.36,
+      "overlay": true
+    }
+  },
+  "cut6": {
+    "card": {
+      "on": 4.4,
+      "off": 6.0,
+      "wordmark": "ORLA",
+      "tagline": "Bitter, beautifully.",
+      "bg": "#F2E5CF",
+      "fg": "#13284A",
+      "accent": "#FF5A1F"
+    }
+  },
+  "keyvisuals": {
+    "bluehour": {
+      "wordmark": "ORLA",
+      "wordmarkPos16x9": { "x": 0.075, "y": 0.13, "size": 0.115, "align": "left" },
+      "wordmarkPos4x5": { "x": 0.085, "y": 0.10, "size": 0.115, "align": "left" },
+      "tagline": "The last light, poured.",
+      "taglinePos16x9": { "x": 0.075, "y": 0.215, "size": 0.036, "align": "left" },
+      "taglinePos4x5": { "x": 0.085, "y": 0.165, "size": 0.046, "align": "left" }
+    },
+    "flutes": {
+      "wordmark": "ORLA",
+      "pos4x5": { "x": 0.085, "y": 0.935, "size": 0.042, "align": "left" }
+    },
+    "eclipse": {
+      "wordmark": "ORLA",
+      "tagline": "Bitter, beautifully."
+    }
+  }
+}

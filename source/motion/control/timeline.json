@@ -1,0 +1,781 @@
+{
+  "_comment": "ORLA Stage C live control \u2014 timeline. Shot in/out, camera keyframes (absolute film time), slow-motion factor/window, hold lengths. Fetched at runtime from ../control/timeline.json.",
+  "fps": 24,
+  "hero": {
+    "duration": 28.5,
+    "shots": [
+      {
+        "id": "s1_flutes",
+        "in": 0.0,
+        "out": 2.5,
+        "ease": "inOutSine",
+        "hold": 0.0
+      },
+      {
+        "id": "s2_reveal",
+        "in": 2.5,
+        "out": 6.0,
+        "ease": "inOutCubic",
+        "hold": 0.3
+      },
+      {
+        "id": "s3_cap",
+        "in": 6.0,
+        "out": 8.5,
+        "ease": "inCubic",
+        "hold": 0.4
+      },
+      {
+        "id": "s4_pour",
+        "in": 8.5,
+        "out": 13.5,
+        "ease": "inOutCubic",
+        "hold": 0.35
+      },
+      {
+        "id": "s5_inside",
+        "in": 13.5,
+        "out": 16.5,
+        "ease": "inOutSine",
+        "hold": 0.35
+      },
+      {
+        "id": "s6_eclipse",
+        "in": 16.5,
+        "out": 19.5,
+        "ease": "inOutCubic",
+        "hold": 0.45
+      },
+      {
+        "id": "s7_handoff",
+        "in": 19.5,
+        "out": 23.0,
+        "ease": "inOutSine",
+        "hold": 0.0
+      },
+      {
+        "id": "s8_packshot",
+        "in": 23.0,
+        "out": 26.0,
+        "ease": "inOutSine",
+        "hold": 0.0
+      },
+      {
+        "id": "s9_endcard",
+        "in": 26.0,
+        "out": 28.5,
+        "ease": "outExpo",
+        "hold": 0.8,
+        "brandedOnly": true
+      }
+    ],
+    "slowmo": {
+      "shot": "s6_eclipse",
+      "factor": 0.5,
+      "start": 16.9,
+      "end": 17.4
+    },
+    "freeMaster": {
+      "holdShot": "s8_packshot",
+      "to": 28.5
+    },
+    "cameras": {
+      "s1_flutes": [
+        {
+          "t": 0.0,
+          "pos": [
+            0.82,
+            1.6,
+            1.52
+          ],
+          "target": [
+            0.02,
+            1.56,
+            0.0
+          ],
+          "fov": 30
+        },
+        {
+          "t": 2.5,
+          "pos": [
+            0.64,
+            1.52,
+            1.06
+          ],
+          "target": [
+            0.02,
+            1.55,
+            0.0
+          ],
+          "fov": 30
+        }
+      ],
+      "s2_reveal": [
+        {
+          "t": 2.5,
+          "pos": [
+            -2.35,
+            0.8,
+            4.25
+          ],
+          "target": [
+            0.06,
+            1.14,
+            0.0
+          ],
+          "fov": 34
+        },
+        {
+          "t": 6.0,
+          "pos": [
+            -0.24,
+            1.12,
+            4.45
+          ],
+          "target": [
+            0.04,
+            1.12,
+            0.0
+          ],
+          "fov": 34
+        }
+      ],
+      "s3_cap": [
+        {
+          "t": 6.0,
+          "pos": [
+            0.4,
+            2.76,
+            1.08
+          ],
+          "target": [
+            0.0,
+            2.11,
+            0.0
+          ],
+          "fov": 26
+        },
+        {
+          "t": 8.5,
+          "pos": [
+            0.34,
+            2.62,
+            1.0
+          ],
+          "target": [
+            0.0,
+            2.14,
+            0.0
+          ],
+          "fov": 26
+        }
+      ],
+      "s4_pour": [
+        {
+          "t": 8.5,
+          "pos": [
+            0.46,
+            0.5,
+            4.1
+          ],
+          "target": [
+            0.42,
+            1.14,
+            0.0
+          ],
+          "fov": 36
+        },
+        {
+          "t": 13.5,
+          "pos": [
+            0.54,
+            0.54,
+            3.9
+          ],
+          "target": [
+            0.5,
+            1.16,
+            0.0
+          ],
+          "fov": 36
+        }
+      ],
+      "s5_inside": [
+        {
+          "t": 13.5,
+          "pos": [
+            1.0,
+            1.16,
+            1.22
+          ],
+          "target": [
+            0.68,
+            0.82,
+            0.0
+          ],
+          "fov": 30
+        },
+        {
+          "t": 16.5,
+          "pos": [
+            0.92,
+            1.12,
+            1.04
+          ],
+          "target": [
+            0.66,
+            0.84,
+            0.0
+          ],
+          "fov": 30
+        }
+      ],
+      "s6_eclipse": [
+        {
+          "t": 16.5,
+          "pos": [
+            0.62,
+            1.2,
+            3.42
+          ],
+          "target": [
+            0.62,
+            1.265,
+            0.0
+          ],
+          "fov": 30
+        },
+        {
+          "t": 19.5,
+          "pos": [
+            0.62,
+            1.22,
+            3.36
+          ],
+          "target": [
+            0.62,
+            1.255,
+            0.0
+          ],
+          "fov": 30
+        }
+      ],
+      "s7_handoff": [
+        {
+          "t": 19.5,
+          "pos": [
+            0.62,
+            1.22,
+            3.36
+          ],
+          "target": [
+            0.62,
+            1.255,
+            0.0
+          ],
+          "fov": 30
+        },
+        {
+          "t": 23.0,
+          "pos": [
+            0.62,
+            1.22,
+            3.36
+          ],
+          "target": [
+            0.62,
+            1.255,
+            0.0
+          ],
+          "fov": 30
+        }
+      ],
+      "s8_packshot": [
+        {
+          "t": 23.0,
+          "pos": [
+            0.3,
+            1.02,
+            5.2
+          ],
+          "target": [
+            0.24,
+            1.04,
+            0.0
+          ],
+          "fov": 30
+        },
+        {
+          "t": 28.5,
+          "pos": [
+            0.28,
+            1.0,
+            4.99
+          ],
+          "target": [
+            0.24,
+            1.04,
+            0.0
+          ],
+          "fov": 30
+        }
+      ]
+    },
+    "cap": {
+      "ratchetStart": 6.2,
+      "ratchetStep": 0.2,
+      "ratchetClicks": 5,
+      "ratchetRad": 0.12,
+      "liftStart": 7.6,
+      "liftEnd": 8.12,
+      "liftDist": 0.95
+    },
+    "pour": {
+      "enterStart": 8.5,
+      "enterEnd": 8.98,
+      "exitStart": 12.98,
+      "exitEnd": 13.45,
+      "streamIn": 8.98,
+      "streamHead": 0.23,
+      "streamOut": 12.92,
+      "streamTail": 0.15,
+      "level0": 0.18,
+      "level1": 0.7,
+      "fillStart": 9.26,
+      "fillEnd": 12.92
+    },
+    "slice": {
+      "fallStart": 16.55,
+      "land": 17.4,
+      "dropFrom": 3.05,
+      "bounceAmp": 0.035
+    },
+    "rotate": {
+      "s2_turn": [
+        -0.24,
+        0.04
+      ]
+    },
+    "packshot": {
+      "capOnFloor": [
+        -0.04,
+        0.0,
+        0.34
+      ],
+      "bottleX": -0.42,
+      "glassX": 0.62
+    }
+  },
+  "vertical": {
+    "duration": 14.0,
+    "beats": [
+      {
+        "id": "v1_cap",
+        "in": 0.0,
+        "out": 1.5
+      },
+      {
+        "id": "v2_pour",
+        "in": 1.5,
+        "out": 5.0
+      },
+      {
+        "id": "v3_eclipse",
+        "in": 5.0,
+        "out": 7.0
+      },
+      {
+        "id": "v4_handoff",
+        "in": 7.0,
+        "out": 10.0
+      },
+      {
+        "id": "v5_pack",
+        "in": 10.0,
+        "out": 14.0
+      }
+    ],
+    "slowmo": {
+      "beat": "v3_eclipse",
+      "factor": 0.5,
+      "start": 5.2,
+      "end": 5.7
+    },
+    "cameras": {
+      "v1_cap": [
+        {
+          "t": 0.0,
+          "pos": [
+            0.44,
+            2.64,
+            1.3
+          ],
+          "target": [
+            0.03,
+            2.05,
+            0.0
+          ],
+          "fov": 34
+        },
+        {
+          "t": 1.5,
+          "pos": [
+            0.38,
+            2.52,
+            1.16
+          ],
+          "target": [
+            0.03,
+            2.08,
+            0.0
+          ],
+          "fov": 34
+        }
+      ],
+      "v2_pour": [
+        {
+          "t": 1.5,
+          "pos": [
+            0.56,
+            1.41,
+            5.9
+          ],
+          "target": [
+            0.52,
+            1.41,
+            0.0
+          ],
+          "fov": 50
+        },
+        {
+          "t": 5.0,
+          "pos": [
+            0.6,
+            1.42,
+            5.72
+          ],
+          "target": [
+            0.54,
+            1.42,
+            0.0
+          ],
+          "fov": 50
+        }
+      ],
+      "v3_eclipse": [
+        {
+          "t": 5.0,
+          "pos": [
+            0.62,
+            1.06,
+            2.75
+          ],
+          "target": [
+            0.62,
+            1.34,
+            0.0
+          ],
+          "fov": 32
+        },
+        {
+          "t": 7.0,
+          "pos": [
+            0.62,
+            1.08,
+            2.66
+          ],
+          "target": [
+            0.62,
+            1.34,
+            0.0
+          ],
+          "fov": 32
+        }
+      ],
+      "v4_handoff": [
+        {
+          "t": 7.0,
+          "pos": [
+            0.62,
+            1.08,
+            2.66
+          ],
+          "target": [
+            0.62,
+            1.34,
+            0.0
+          ],
+          "fov": 32
+        },
+        {
+          "t": 10.0,
+          "pos": [
+            0.62,
+            1.08,
+            2.66
+          ],
+          "target": [
+            0.62,
+            1.34,
+            0.0
+          ],
+          "fov": 32
+        }
+      ],
+      "v5_pack": [
+        {
+          "t": 10.0,
+          "pos": [
+            0.1,
+            2.2,
+            10.3
+          ],
+          "target": [
+            0.1,
+            1.82,
+            0.0
+          ],
+          "fov": 36
+        },
+        {
+          "t": 14.0,
+          "pos": [
+            0.1,
+            2.16,
+            9.95
+          ],
+          "target": [
+            0.1,
+            1.82,
+            0.0
+          ],
+          "fov": 36
+        }
+      ]
+    },
+    "cap": {
+      "ratchetStart": 0.12,
+      "ratchetStep": 0.24,
+      "ratchetClicks": 3,
+      "ratchetRad": 0.2,
+      "liftStart": 0.86,
+      "liftEnd": 1.42,
+      "liftDist": 1.0
+    },
+    "pour": {
+      "enterStart": 1.56,
+      "enterEnd": 1.98,
+      "exitStart": 4.52,
+      "exitEnd": 4.95,
+      "streamIn": 1.98,
+      "streamHead": 0.23,
+      "streamOut": 4.46,
+      "streamTail": 0.15,
+      "level0": 0.18,
+      "level1": 0.7,
+      "fillStart": 2.24,
+      "fillEnd": 4.46
+    },
+    "slice": {
+      "fallStart": 4.85,
+      "land": 5.7,
+      "dropFrom": 3.0,
+      "bounceAmp": 0.035
+    },
+    "packshot": {
+      "capOnFloor": [
+        0.04,
+        0.0,
+        0.26
+      ],
+      "bottleX": -0.34,
+      "glassX": 0.66
+    }
+  },
+  "cut6": {
+    "duration": 6.0,
+    "beats": [
+      {
+        "id": "c1_cap",
+        "in": 0.0,
+        "out": 0.8
+      },
+      {
+        "id": "c2_pour",
+        "in": 0.8,
+        "out": 2.6
+      },
+      {
+        "id": "c3_eclipse",
+        "in": 2.6,
+        "out": 3.6
+      },
+      {
+        "id": "c4_sundip",
+        "in": 3.6,
+        "out": 4.4
+      },
+      {
+        "id": "c5_card",
+        "in": 4.4,
+        "out": 6.0
+      }
+    ],
+    "cameras": {
+      "c1_cap": [
+        {
+          "t": 0.0,
+          "pos": [
+            0.36,
+            2.86,
+            0.92
+          ],
+          "target": [
+            0.0,
+            2.16,
+            0.0
+          ],
+          "fov": 27
+        },
+        {
+          "t": 0.8,
+          "pos": [
+            0.34,
+            2.8,
+            0.86
+          ],
+          "target": [
+            0.0,
+            2.18,
+            0.0
+          ],
+          "fov": 27
+        }
+      ],
+      "c2_pour": [
+        {
+          "t": 0.8,
+          "pos": [
+            0.46,
+            0.52,
+            3.85
+          ],
+          "target": [
+            0.48,
+            1.12,
+            0.0
+          ],
+          "fov": 35
+        },
+        {
+          "t": 2.6,
+          "pos": [
+            0.5,
+            0.54,
+            3.7
+          ],
+          "target": [
+            0.5,
+            1.12,
+            0.0
+          ],
+          "fov": 35
+        }
+      ],
+      "c3_eclipse": [
+        {
+          "t": 2.6,
+          "pos": [
+            0.62,
+            1.02,
+            3.25
+          ],
+          "target": [
+            0.62,
+            1.1,
+            0.0
+          ],
+          "fov": 30
+        },
+        {
+          "t": 3.6,
+          "pos": [
+            0.62,
+            1.03,
+            3.18
+          ],
+          "target": [
+            0.62,
+            1.1,
+            0.0
+          ],
+          "fov": 30
+        }
+      ],
+      "c4_sundip": [
+        {
+          "t": 3.6,
+          "pos": [
+            0.62,
+            1.03,
+            3.18
+          ],
+          "target": [
+            0.62,
+            1.1,
+            0.0
+          ],
+          "fov": 30
+        },
+        {
+          "t": 4.4,
+          "pos": [
+            0.62,
+            1.05,
+            3.18
+          ],
+          "target": [
+            0.62,
+            1.08,
+            0.0
+          ],
+          "fov": 30
+        }
+      ]
+    },
+    "cap": {
+      "ratchetStart": 0.04,
+      "ratchetStep": 0.07,
+      "ratchetClicks": 3,
+      "ratchetRad": 0.12,
+      "liftStart": 0.3,
+      "liftEnd": 0.58,
+      "liftDist": 1.5
+    },
+    "pour": {
+      "enterStart": 0.74,
+      "enterEnd": 0.98,
+      "exitStart": 2.22,
+      "exitEnd": 2.6,
+      "streamIn": 0.98,
+      "streamHead": 0.18,
+      "streamOut": 2.2,
+      "streamTail": 0.12,
+      "level0": 0.34,
+      "level1": 0.7,
+      "fillStart": 1.06,
+      "fillEnd": 2.24
+    },
+    "slice": {
+      "fallStart": 2.64,
+      "land": 3.2,
+      "dropFrom": 2.95,
+      "bounceAmp": 0.03
+    },
+    "sundip": {
+      "start": 3.6,
+      "end": 4.4,
+      "dusk": 0.92
+    }
+  }
+}

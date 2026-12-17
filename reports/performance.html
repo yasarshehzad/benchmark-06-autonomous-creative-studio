@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Performance &amp; media measurements — Benchmark 06</title>
+<meta name="description" content="Performance &amp; media measurements — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Performance &amp; media measurements</h1>
+<p><strong>Machine:</strong> Apple MacBook Pro M4 Pro (20-core GPU, 24 GB unified memory), macOS, system Google Chrome headless with ANGLE Metal, Playwright-core 1.66. All WebGL numbers are headless desktop or Chromium coarse-pointer emulation, <strong>not physical phones</strong>. Raw JSON: <a href="../evidence/index.html">evidence hub</a>.</p>
+<h2>1. Deep End (website)</h2>
+<h3>1.1 Runtime and bundle</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th align="right">Stage A</th>
+<th align="right">Stage B</th>
+<th align="right">Stage C</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Desktop fps (1440×900, 3 s rAF after warm-up)</td>
+<td align="right">60.2</td>
+<td align="right">60.3</td>
+<td align="right"><strong>60.2</strong></td>
+<td>16.7–16.8 ms avg, p95 16.8 ms</td>
+</tr>
+<tr>
+<td>Draw calls (sampled)</td>
+<td align="right">619</td>
+<td align="right">128</td>
+<td align="right"><strong>126</strong></td>
+<td>−80% vs A; target ≤260 met</td>
+</tr>
+<tr>
+<td>Triangles (sampled)</td>
+<td align="right">142,711</td>
+<td align="right">236,436 (builder)</td>
+<td align="right"><strong>147,768</strong></td>
+<td>renderer.info sampled at different moments; target ≤200k met on C sample, B builder full-pass ~236k</td>
+</tr>
+<tr>
+<td>Initial JS</td>
+<td align="right">622 KB single bundle</td>
+<td align="right">14.0 KB raw / <strong>5.9 KB gzip</strong> + 168.2 KB gzip lido chunk</td>
+<td align="right">unchanged</td>
+<td>dynamic <code>import(&#39;./lido.js&#39;)</code>; lido chunk ≤190 KB gzip target met; initial ≤60 KB met</td>
+</tr>
+<tr>
+<td>Mobile sample 390×844</td>
+<td align="right">60 fps</td>
+<td align="right">60.2 fps, 126 calls</td>
+<td align="right">60.2 fps, 124 calls</td>
+<td>DPR 1 headless; target ≥40 fps at 4× CPU throttle reported by builder run (see QA JSON)</td>
+</tr>
+<tr>
+<td>Desktop page height</td>
+<td align="right">6,621 px</td>
+<td align="right">4,499 px</td>
+<td align="right"><strong>4,446 px</strong></td>
+<td>target &lt;4,800 met</td>
+</tr>
+<tr>
+<td>LCP (local headless, no network throttle)</td>
+<td align="right">172 ms</td>
+<td align="right">124 ms</td>
+<td align="right">176 ms</td>
+<td><code>EM.</code> display text; not a field metric</td>
+</tr>
+<tr>
+<td>Images</td>
+<td align="right">15 images, 3.2 MB</td>
+<td align="right">hero 56.8 KB WebP, fallback 58.6 KB, four work crops 16.9–28.6 KB, OG 127.9 KB</td>
+<td align="right">unchanged</td>
+<td>all local; no external requests</td>
+</tr>
+<tr>
+<td>Console / page / request errors</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right"><strong>0</strong></td>
+<td>across desktop, mobile, fallback, deep-link; no-JS tested</td>
+</tr>
+</tbody></table>
+<p><strong>Reading:</strong> The big win is architectural: lazy dynamic lido chunk plus merged geometry/instancing drops draw calls from 619 to ~126. Some triangle count variation comes from <code>renderer.info</code> reset timing and which view is sampled; raw files are linked rather than trimmed. The mobile label “60.2 fps” is headless emulation at DPR 1; real phone thermals and DPR 2–3 were <strong>not measured</strong>.</p>
+<h2>2. Fenlight (game)</h2>
+<h3>2.1 Runtime (headless Chrome, ANGLE Metal)</h3>
+<table>
+<thead>
+<tr>
+<th>View</th>
+<th align="right">FPS</th>
+<th>Frame p95 / slow frames</th>
+<th align="right">Draw calls</th>
+<th align="right">Triangles</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Stage A</strong> desktop gameplay</td>
+<td align="right">60.0</td>
+<td>max 16.8 ms, 0 slow</td>
+<td align="right">1,246</td>
+<td align="right">506,748</td>
+<td>Stage A report/QA</td>
+</tr>
+<tr>
+<td><strong>Stage B</strong> desktop gameplay</td>
+<td align="right">60.0</td>
+<td>max 16.8 ms, 0 slow</td>
+<td align="right">275</td>
+<td align="right">383,094</td>
+<td><code>qa-stage-b.json</code></td>
+</tr>
+<tr>
+<td><strong>Stage B</strong> desktop after pickup</td>
+<td align="right">60.0</td>
+<td>16.8 ms, 0 slow</td>
+<td align="right">184</td>
+<td align="right">339,188</td>
+<td><code>qa-stage-b.json</code></td>
+</tr>
+<tr>
+<td><strong>Stage B</strong> desktop waking</td>
+<td align="right">60.0</td>
+<td>16.8 ms, 0 slow</td>
+<td align="right">249</td>
+<td align="right">375,950</td>
+<td><code>qa-stage-b.json</code></td>
+</tr>
+<tr>
+<td><strong>Stage B</strong> mobile 390×844 DPR 2 gameplay</td>
+<td align="right">59.0</td>
+<td>33.4 ms max, 0 slow</td>
+<td align="right">178</td>
+<td align="right">336,670</td>
+<td><code>qa_mobile.json</code> (B)</td>
+</tr>
+<tr>
+<td><strong>Stage B</strong> mobile explore</td>
+<td align="right">60.0</td>
+<td>16.8 ms, 0 slow</td>
+<td align="right">218</td>
+<td align="right">358,896</td>
+<td><code>qa_mobile.json</code></td>
+</tr>
+<tr>
+<td><strong>Stage C</strong> desktop gameplay</td>
+<td align="right">60.0</td>
+<td>max 16.8 ms (one 50 ms outlier), 1 slow</td>
+<td align="right">275</td>
+<td align="right">383,094</td>
+<td><code>qa-stage-c-desktop.json</code></td>
+</tr>
+<tr>
+<td><strong>Stage C</strong> desktop after pickup</td>
+<td align="right">60.0</td>
+<td>max 16.8 ms, 0 slow</td>
+<td align="right">184</td>
+<td align="right">339,188</td>
+<td><code>qa-stage-c-desktop.json</code></td>
+</tr>
+<tr>
+<td><strong>Stage C</strong> desktop waking</td>
+<td align="right">59.5</td>
+<td>1 slow frame</td>
+<td align="right">246</td>
+<td align="right">375,688</td>
+<td><code>qa-stage-c-desktop.json</code></td>
+</tr>
+<tr>
+<td><strong>Stage C</strong> desktop idle</td>
+<td align="right">57.5</td>
+<td>2 slow frames</td>
+<td align="right">245</td>
+<td align="right">375,686</td>
+<td><code>qa-stage-c-desktop.json</code></td>
+</tr>
+<tr>
+<td><strong>Stage C</strong> mobile explore</td>
+<td align="right">59.3</td>
+<td>max 33.3 ms, 0 slow</td>
+<td align="right">217</td>
+<td align="right">358,756</td>
+<td><code>qa-stage-c-mobile.json</code></td>
+</tr>
+<tr>
+<td><strong>Stage C</strong> mobile cinematic</td>
+<td align="right">50.0</td>
+<td>22 slow frames</td>
+<td align="right">235</td>
+<td align="right">364,552</td>
+<td><code>qa-stage-c-mobile.json</code></td>
+</tr>
+</tbody></table>
+<p><strong>Merge/instancing:</strong> 19 GLBs → <strong>116 static meshes</strong> by asset-kind + material; repeated floats/shards/leaves/instanced via merged buffers or InstancedMesh; shadow map 1024²; shadows only belfry, cottages, Wick. <strong>Targets:</strong> draw calls ≤300 desktop, ≤220 mobile met; triangles ≤300k desktop / ≤220k mobile <strong>not met</strong> (~383k / 359k); mobile &gt;=55 fps met for gameplay/explore, missed in the 9 s cinematic (50 fps DPR 2). Title sample 54.1 fps (70 frames) includes shader warm-up and is not a steady-state claim.</p>
+<h3>2.2 Assets, media and recording</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Forma assets</td>
+<td>17 <code>.forma</code> + 17 <code>.glb</code> + 17 previews; <strong>53,576 tris total</strong>; largest <code>belfry</code> 10,504 tris; ~1.4 MB</td>
+</tr>
+<tr>
+<td>Character Wick</td>
+<td>16,508 tris, 8,482 verts, 17 joints, 23 materials, 4 clips (Idle 145 f / Walk 33 f / Interact 37 f / LiftLantern 30 f)</td>
+</tr>
+<tr>
+<td>Character Old Pell</td>
+<td>17,864 tris, 9,168 verts, 17 joints, 22 materials, 3 clips (Idle 145 f / Talk 49 f / Point 37 f)</td>
+</tr>
+<tr>
+<td>Bundle</td>
+<td><code>dist/main.js</code> 740,224 B minified + <code>main.css</code> 15,466 B (B)</td>
+</tr>
+<tr>
+<td>Recording</td>
+<td><code>fenlight-stageb-gameplay.mp4</code>: 1440×900, 24 fps, 47.167 s, 1132 frames, H.264 High, 21.6 MB, <strong>video only (no audio track)</strong></td>
+</tr>
+<tr>
+<td>Live loop timing (QA hooks)</td>
+<td>Ember lift +0.26 s, hitstop 0.06 s, wisp arrival +1.91 s; bell strike 1.52 s, first pool +0.53 s, last pool +2.98 s, card +6.52 s</td>
+</tr>
+</tbody></table>
+<h2>3. ORLA Aperitivo (motion)</h2>
+<h3>3.1 Finals and probes (Stage C re-rendered masters)</h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Resolution · fps</th>
+<th align="right">Frames</th>
+<th align="right">Duration</th>
+<th>Video</th>
+<th>Audio</th>
+<th>LUFS-I / true peak</th>
+<th align="right">Bytes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>orla-hero-typography-free-1080p.mp4</code></td>
+<td>1920×1080 · 24</td>
+<td align="right">684</td>
+<td align="right">28.500 s</td>
+<td>H.264 High, yuv420p, CRF 16</td>
+<td>AAC 189.8 kbps 48 kHz stereo</td>
+<td>−16.5 / −1.5 dBTP</td>
+<td align="right">49.22 MB</td>
+</tr>
+<tr>
+<td><code>orla-hero-branded-1080p.mp4</code></td>
+<td>1920×1080 · 24</td>
+<td align="right">684</td>
+<td align="right">28.500 s</td>
+<td>H.264 High, yuv420p, CRF 16</td>
+<td>AAC 189.8 kbps 48 kHz stereo</td>
+<td>−16.5 / −1.5 dBTP</td>
+<td align="right">49.31 MB</td>
+</tr>
+<tr>
+<td><code>orla-vertical-1080x1920.mp4</code></td>
+<td>1080×1920 · 24</td>
+<td align="right">336</td>
+<td align="right">14.000 s</td>
+<td>H.264 High, yuv420p, CRF 16</td>
+<td>AAC 186.5 kbps 48 kHz stereo</td>
+<td>−16.5 / −2.1 dBTP</td>
+<td align="right">27.87 MB</td>
+</tr>
+<tr>
+<td><code>orla-cutdown-6s-1080p.mp4</code></td>
+<td>1920×1080 · 24</td>
+<td align="right">144</td>
+<td align="right">6.000 s</td>
+<td>H.264 High, yuv420p, CRF 16</td>
+<td>AAC 178.2 kbps 48 kHz stereo</td>
+<td>−16.7 / −1.9 dBTP</td>
+<td align="right">12.02 MB</td>
+</tr>
+<tr>
+<td>Web hero branded / free</td>
+<td>1280×720 · 24</td>
+<td align="right">684</td>
+<td align="right">28.5 s</td>
+<td>H.264 CRF 18</td>
+<td>AAC 189.8 kbps</td>
+<td>−16.5 / −1.5</td>
+<td align="right">12.92 / 12.75 MB</td>
+</tr>
+<tr>
+<td>Web vertical / cutdown</td>
+<td>720×1280 / 1280×720</td>
+<td align="right">336 / 144</td>
+<td align="right">14.0 / 6.0 s</td>
+<td>H.264 CRF 18</td>
+<td>AAC</td>
+<td>−16.5/−2.1, −16.7/−1.9</td>
+<td align="right">6.86 / 3.02 MB</td>
+</tr>
+<tr>
+<td>Raw WAVs</td>
+<td>48 kHz 16-bit stereo</td>
+<td align="right">—</td>
+<td align="right">28.5 / 14.0 / 6.0 s</td>
+<td>—</td>
+<td>PCM</td>
+<td>−16.1 / −1.1; −16.0 / −4.7; −16.2 / −2.1</td>
+<td align="right">5.47 / 2.69 / 1.15 MB</td>
+</tr>
+</tbody></table>
+<p><strong>Render time (Stage B batch, M4 Pro):</strong> 4×720p + 4×1080p in <strong>6 min 4 s</strong> total; Stage C re-render (forced frames): <strong>4 min 24 s</strong> wall-clock including x264 slow. Key visuals each &lt;1 s capture after context boot. Sound synthesis ≈ 40–60 s for three beds.</p>
+<h3>3.2 Motion &amp; text metrics</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Stage B</th>
+<th>Stage C</th>
+<th>Target / note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Hero free mean luma Δ / peak</td>
+<td>1.676 / 78.65 @2.5 s</td>
+<td>1.676 / 78.65</td>
+<td>mean target 2.0–3.5 <strong>missed</strong>; held shots by design</td>
+</tr>
+<tr>
+<td>Hero branded mean Δ</td>
+<td>1.772</td>
+<td>1.772</td>
+<td>end-card cut 3.09/s at 27 s</td>
+</tr>
+<tr>
+<td>Hand-off 19.5–23.0 mean Δ</td>
+<td>0.598</td>
+<td>0.598</td>
+<td>target &lt;1.5 met</td>
+</tr>
+<tr>
+<td>Vertical / cutdown mean Δ</td>
+<td>2.000 / 3.523</td>
+<td>unchanged</td>
+<td>cutdown peak 140.4 at 4.42 s (cream card)</td>
+</tr>
+<tr>
+<td>Text windows (hero free / branded / vertical / cutdown)</td>
+<td>0 / 2 / 2 / 1</td>
+<td>0 / 2 / 2 / 1</td>
+<td>all verified</td>
+</tr>
+<tr>
+<td>Warm share s1–s8 (max)</td>
+<td>.262/.305/.444/.233/.644/.436/.405/.340</td>
+<td>.262/.305/.444/.233/.648/.428/.401/.340</td>
+<td>target ≤0.40: s3, s5, s6, s7 exceed; s7 0.401 marginal</td>
+</tr>
+<tr>
+<td>Frame 22.5 s warm share</td>
+<td>0.396 (strict 0.221)</td>
+<td>0.393 (strict 0.217)</td>
+<td>target &lt;0.15 <strong>not met</strong></td>
+</tr>
+<tr>
+<td>Loudness / peak</td>
+<td>−16.5 / −1.5 (hero)</td>
+<td>unchanged</td>
+<td>target −16 ±1 / ≤−1 dBTP met</td>
+</tr>
+<tr>
+<td>Sound sync</td>
+<td>hiss 0 ms, plop/tink −5 ms (−0.12 f)</td>
+<td>unchanged</td>
+<td>within ±1 frame; last 0.4 s silent</td>
+</tr>
+<tr>
+<td>Key-visual Eclipse alignment</td>
+<td>0.496% frame width</td>
+<td>recomputed same</td>
+<td>limit 2% met</td>
+</tr>
+</tbody></table>
+<p><strong>Warm-share method:</strong> approximate HSV threshold on sampled frames (<code>warm-share.json</code>); strict shares (S&gt;0.5) are lower (hand-off max 0.23). It is a rough proxy, not a colourist&#39;s gamut analysis. The liquid remains the brightest saturated region at 22.5 s.</p>
+<h2>4. What was not measured</h2>
+<ul>
+<li>Physical iPhone/Android/Safari/Firefox performance, thermals, touch feel or battery for Deep End/Fenlight; Chromium emulation only.</li>
+<li>Long auto-play thermal tests for any build; website network throttling beyond a single 4× CPU-throttle pass noted in QA JSON.</li>
+<li>A human listening/viewing test of ORLA motion, pacing and sound; no real-device decode test for 50 MB masters beyond ffprobe and local playback checks.</li>
+<li>Memory heaps, GPU timings, CrUX/field LCP, or Lighthouse scores. No claims are made for those.</li>
+</ul>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/performance.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

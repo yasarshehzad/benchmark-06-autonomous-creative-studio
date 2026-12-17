@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stage B direction: Deep End — Benchmark 06</title>
+<meta name="description" content="Stage B direction: Deep End — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Stage B direction: Deep End</h1>
+<h2>1. Verdict</h2>
+<p>Keep Deep End. The concept is right: a lido is a room, so the 3D scene has a reason to exist. The graphic layer is genuinely art-directed. The coral field, the &quot;The pool is <em>empty.</em>&quot; headline with its cream italic, the arch crop and the giant footer wordmark all have real poster confidence. What still reads as a clever AI prototype is the exhibition itself:</p>
+<ul>
+<li>The <em>Shallow Water</em> slabs look like pool noodles.</li>
+<li>The basin is a dark graph-paper grid.</li>
+<li>The sky goes nocturnal teal at the top.</li>
+<li>The Last Length view is distorted by a wide FOV.</li>
+<li>Zooming lets the camera pass through the coping (<code>proto-3d-drag-zoom.png</code>).</li>
+<li>The same render appears about seven times (hero, band, four cards, live scene), so the live basin has no surprise left by the time you reach it.</li>
+</ul>
+<p>The dates are also broken: the exhibition closed on 30 August 2026, but the copy still says &quot;this spring&quot;.</p>
+<h2>2. Keep</h2>
+<ul>
+<li>Hero composition: coral left field, the Bricolage 800 &quot;The pool&quot; over the cream Instrument Serif <em>empty.</em>, the arch-topped image on the right, and the bottom line &quot;Jubilee Lido, Marchwater · Wed–Sun&quot;.</li>
+<li>The DeepEnd wordmark (grotesque plus serif italic, coral dot). Keep the footer giant wordmark and &quot;A fictional gallery for a very real afternoon.&quot;</li>
+<li>The large &quot;Dry Spell&quot; display lockup on ink in the intro.</li>
+<li>The four invented works, artists and their one-line texts. Keep &quot;Oversized towels hang from the balconies like flags for a summer that has not arrived yet.&quot; exactly.</li>
+<li>The teal visit section, the illustrated Marchwater map card and &quot;Plan a slower afternoon.&quot;</li>
+<li>The scene&#39;s architecture: the pavilion with three arches, the DEEP END sign, the float garland, the diving tower, the colonnade and the glimpse of sea.</li>
+<li>Lazy init, pausing off-screen, <code>aria-pressed</code> tabs, the live description, the reduced-motion handling and <code>?fallback=1</code>.</li>
+</ul>
+<h2>3. Cut or simplify</h2>
+<ul>
+<li>The uppercase tracked marquee (&quot;TOBIAS FEN • JUBILEE LIDO, MARCHWATER • OPEN WEDNESDAY TO SUNDAY…&quot;): cut it entirely.</li>
+<li>The hero image caption &quot;<em>Dry Spell</em> installed in the basin&quot;: cut.</li>
+<li>The second sun: the hero render has its own red sun next to the cream disc. Remove the rendered one.</li>
+<li>The intro&#39;s tiny &quot;On view / Where / Artists&quot; table: cut.</li>
+<li>The wide exhibition band image and its pill caption &quot;The basin from the floor, looking toward…&quot;: cut.</li>
+<li>The persistent &quot;The lido, <em>up close.</em>&quot; heading over every view: cut. &quot;Drag to look around&quot; in the top right becomes the single hint rule in §4.</li>
+<li>The separate four-card Works section: merge it into the basin (see §4). This removes the repeated &quot;See it in the basin&quot; link four times.</li>
+<li>&quot;Explore Dry Spell&quot; button and the &quot;Works&quot; nav item: cut.</li>
+<li>Map microtext &quot;A small town with one long promenade&quot; and &quot;Facing the sea, weather permitting&quot;: cut. Keep &quot;12 min walk&quot;.</li>
+<li>&quot;No booking is taken here; the prototype ends at the basin&#39;s edge&quot;: cut. One fiction line goes in the footer only.</li>
+<li>The leaked overlay strip at the end of the basin section (slice 4, top): fix it.</li>
+<li>Scene props to remove: the stray teal sphere on the steps and the cartoon gradient sun ball in the sky.</li>
+<li>Out of scope: booking or ticketing, CMS, newsletter, audio, avatars, hotspot systems, new pages, and any change to Static or Storey.</li>
+</ul>
+<h2>4. Art direction</h2>
+<p><strong>Concept and signature moment.</strong> <em>A drained lido on a winter afternoon: the low sun drags the garland&#39;s long shadow across empty lanes.</em> Lidos really are drained in winter, so the exhibition becomes this winter&#39;s season. Keep the names.</p>
+<ul>
+<li><em><strong>Dry Spell</strong></em> runs <strong>21 November 2026 – 28 February 2027</strong>.</li>
+<li><strong>Hours:</strong> Wed–Sun 10:00–16:00.</li>
+<li><strong>Closures:</strong> 24–26 December and 31 December–1 January.</li>
+<li><strong>Lates:</strong> Fridays 29 January and 26 February, until 19:00.</li>
+<li><strong>Quiet hour:</strong> Sundays 10:00–11:00.</li>
+<li>Remove every reference to July or August lates.</li>
+</ul>
+<p><strong>Palette</strong></p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Hex</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ground/paper</td>
+<td><code>#F7EBD3</code></td>
+<td>~30%</td>
+</tr>
+<tr>
+<td>Primary field (coral)</td>
+<td><code>#F45D41</code></td>
+<td>~25%</td>
+</tr>
+<tr>
+<td>Ink</td>
+<td><code>#0A2629</code></td>
+<td>~25%, text and dark sections</td>
+</tr>
+<tr>
+<td>Pool accent (teal)</td>
+<td><code>#1C9A9B</code></td>
+<td>visit section only, ~12%</td>
+</tr>
+<tr>
+<td>Sun</td>
+<td><code>#FFC24D</code></td>
+<td>sun disc, active tab underline, ≤3%</td>
+</tr>
+<tr>
+<td>Lines</td>
+<td>ink at 20% on light, cream at 18% on dark</td>
+<td>–</td>
+</tr>
+</tbody></table>
+<p>Ink on coral must measure at least 4.5:1. Cream on coral is for display sizes of 96px and up only.</p>
+<p><strong>Typography and voice.</strong> Bricolage Grotesque 700/800 for display, Instrument Serif Italic for one accent word per heading, Instrument Sans 400/500 for text. Body text is at least 17px desktop and 16px mobile. No uppercase labels. No text below 14px anywhere, including the map.</p>
+<ul>
+<li><strong>Eyebrow:</strong> &quot;<em>Dry Spell</em> · 21 November 2026 – 28 February 2027&quot;</li>
+<li><strong>H1:</strong> &quot;The pool is <em>empty.</em>&quot;</li>
+<li><strong>Lede:</strong> &quot;The afternoon is still here. Every winter the Jubilee Lido is drained. This winter, four artists have filled it with new work made for its tiles, its echo and its low light.&quot;</li>
+<li><strong>CTAs:</strong> primary &quot;Step into the basin&quot;, secondary &quot;Plan a visit&quot;.</li>
+<li><strong>Nav:</strong> &quot;Dry Spell&quot;, &quot;The Basin&quot;, plus the button &quot;Plan a visit&quot;.</li>
+<li><strong>Intro:</strong> the pull line becomes &quot;<em>A pool is a machine for holding a single afternoon.</em>&quot;, attributed &quot;Ines Hartley, curator&quot;. It is followed by the existing &quot;For most of the year…&quot; paragraph, edited to &quot;This winter it holds something quieter.&quot;</li>
+<li><strong>Basin heading:</strong> &quot;Four works for an <em>empty pool.</em>&quot;</li>
+<li><strong>Visit:</strong> keep &quot;Plan a slower afternoon.&quot; and the four sentence-case h3 blocks (Opening hours, Tickets, Finding us, Access), with the dates above.</li>
+<li><strong>Words to delete everywhere:</strong> &quot;spring&quot;, &quot;this season&#39;s summer&quot;, &quot;prototype&quot;.</li>
+</ul>
+<p><strong>Layout</strong></p>
+<p>The page order becomes Hero → Intro → Basin (3D with the works integrated) → Visit → Footer. That is five bands instead of seven.</p>
+<ul>
+<li><strong>Hero:</strong> the cream disc becomes the butter sun <code>#FFC24D</code>, shown whole, upper right, overlapping the arch by about 30%. Re-render the hero still in winter light with the scene&#39;s own sun out of frame.</li>
+<li><strong>Intro:</strong> ink background, &quot;Dry Spell&quot; lockup on the left, pull line and paragraph on the right. No image.</li>
+<li><strong>Basin:</strong> a full-bleed canvas at 100svh minus the header. Under it is a four-column strip on paper, one item per work: title, artist, &quot;medium, 2026&quot;, two lines of text. Each item is a button that drives the camera, and these items replace the cards. The Basin overview is the default state, reached with a &quot;Whole basin&quot; text button.</li>
+<li><strong>Mobile:</strong> the hero stacks headline, lede and CTAs, then the arch image at 4:5. The canvas is 70svh. The works strip becomes a horizontal scroll-snap row of cards at 82% width directly under the canvas, with the description inside the card, not overlaid on the canvas. Nothing may be clipped at 390px.</li>
+</ul>
+<p><strong>Exhibition imagery and 3D scene (highest priority)</strong></p>
+<ul>
+<li><strong>Light:</strong> a 15:20 winter sun at about 9° altitude, low from the southwest behind the tower, so long raking shadows cross the basin floor and the garland shadow lands across the lanes. Use ACES tone mapping, exposure around 1.0, and PCFSoft shadows with the shadow camera fitted tightly to the basin, at 2048 on desktop.</li>
+<li><strong>Sky:</strong> a gradient from zenith <code>#C9DFE2</code> to horizon <code>#F4CDA0</code>, with a soft glow where the sun sits off-frame. No dark teal top.</li>
+<li><strong>Sea:</strong> colder <code>#3F7F86</code>, with a single glitter path toward the sun. Distance haze only beyond the sea wall.</li>
+<li><strong>Basin:</strong> pale painted pool render <code>#8CCBC6</code> with lane stripes <code>#1D5D69</code>. One 15cm teal tile frieze at the old waterline. A faint tidemark 30cm below the coping, a shallow puddle in the deep end (low roughness, reflecting the pavilion) and a few blown leaves. Retire the full-height dark mosaic.</li>
+<li><strong>Plaster:</strong> lime render <code>#EAD9B8</code>. Cut the noise by about 60% and add subtle vertical weathering streaks under the sills.</li>
+<li><strong><em>Shallow Water</em>:</strong> replace the bars with about 160 instanced, irregular fired-ceramic shards, 2–4cm thick and slightly curved. Glaze them celadon, cream and cobalt with a clearcoat and some roughness variation. They should form a tongue that thins as it goes down the steps and stops one tile short of the deep-end line.</li>
+<li><strong><em>The Last Length</em>:</strong> add a sag between posts and slight scale variation in the floats.</li>
+<li><strong><em>Heat Index</em>:</strong> thicker glass with transmission, and brass rims that pick up the sun.</li>
+<li><strong><em>Towel Song</em>:</strong> woven stripes, fringed ends, gravity sag and slower wind.</li>
+<li><strong>Winter props:</strong> parasols furled and loungers stacked.</li>
+<li><strong>Views</strong> (camera height 1.6m unless stated; FOV 38° desktop, 46° mobile; no tilted verticals):<ol>
+<li>Whole basin: from the deep-end corner.</li>
+<li><em>Shallow Water</em>: low over the steps, the spill leading diagonally.</li>
+<li><em>The Last Length</em>: from the basin floor looking up, garland and sign in the top third, garland shadow in the foreground.</li>
+<li><em>Heat Index</em>: three-quarter on the east wing, lenses catching the sun.</li>
+<li><em>Towel Song</em>: from the high board (6m) across the colonnade.</li>
+</ol>
+</li>
+</ul>
+<p><strong>3D interaction and loading</strong></p>
+<ul>
+<li>Camera moves take 1.2s on ease-in-out-cubic and snap under reduced motion.</li>
+<li>Clamp zoom to a minimum camera distance and add a collision sphere so the camera can never enter geometry.</li>
+<li>Loader: the existing hero still at full bleed, with a 2px butter progress line. No step labels.</li>
+<li>Helper text: one line only, shown on first interaction and faded out after the first drag: &quot;Drag to look around · arrow keys to move between works&quot; (touch: &quot;Swipe to look around&quot;).</li>
+<li>The work captions live in the strip, not over the canvas.</li>
+</ul>
+<p><strong>Overlay restraint.</strong> The only thing on the canvas is three icon buttons (zoom out, zoom in, reset), each with an aria-label. No scene labels, no floating text, no titles on the canvas.</p>
+<h2>5. Stage B build instructions</h2>
+<p><strong>(a) Craft and editing, no new features</strong></p>
+<ol>
+<li><strong>Copy and date pass.</strong><ul>
+<li><strong>Action:</strong> apply §3 and §4 copy and dates in <code>index.html</code>, moving all strings into <code>stage-c/copy.json</code>.</li>
+<li><strong>Why:</strong> the dates are currently incoherent.</li>
+<li><strong>Evidence:</strong> grep shows 0 hits for &quot;spring&quot;, &quot;August&quot;, &quot;prototype&quot; or &quot;installed in the basin&quot;. Before/after string diff.</li>
+</ul>
+</li>
+<li><strong>Restructure the page.</strong><ul>
+<li><strong>Action:</strong> remove the marquee, band image, intro table and works cards. Build the basin works strip in <code>app.js</code> and <code>styles.css</code>, and move to five views.</li>
+<li><strong>Why:</strong> cuts repetition and makes the 3D the works tour.</li>
+<li><strong>Evidence:</strong> desktop full page under 4,800px tall (Stage A: 6,621px). Exactly 5 view buttons, each with <code>aria-pressed</code>.</li>
+</ul>
+</li>
+<li><strong>Light and sky.</strong><ul>
+<li><strong>Action:</strong> winter sun, sky, sea and tone mapping in <code>lido.js</code>, with all constants in <code>stage-c/scene.json</code>.</li>
+<li><strong>Why:</strong> this is where the scene gains depth.</li>
+<li><strong>Evidence:</strong> Whole-basin still shows the garland shadow crossing at least 3 lanes, and the sky top is never darker than <code>#9FBFC4</code>.</li>
+</ul>
+</li>
+<li><strong>Basin and plaster materials.</strong><ul>
+<li><strong>Action:</strong> basin paint, tile frieze, tidemark, puddle and plaster in <code>textures.js</code>.</li>
+<li><strong>Evidence:</strong> before/after crops of the same pose.</li>
+</ul>
+</li>
+<li><strong>Shallow Water rebuild,</strong> plus the floats, lenses and towel fixes.<ul>
+<li><strong>Evidence:</strong> at least 3 macro stills. A reviewer must name &quot;ceramic shards&quot;, not &quot;pool noodles&quot;.</li>
+</ul>
+</li>
+<li><strong>Cameras.</strong><ul>
+<li><strong>Action:</strong> FOV, the five poses, zoom clamp and collision.</li>
+<li><strong>Evidence:</strong> five view stills at 1440×900 and 390×844, plus a max-zoom still in every view with no geometry slicing.</li>
+</ul>
+</li>
+<li><strong>Performance split.</strong><ul>
+<li><strong>Action:</strong> move the lido into a dynamic <code>import()</code> chunk. Merge static geometry. Share materials.</li>
+<li><strong>Budget:</strong><ul>
+<li>Initial JS ≤ 60 KB gzip.</li>
+<li>Lido chunk ≤ 190 KB gzip.</li>
+<li>Draw calls ≤ 260.</li>
+<li>Triangles ≤ 200k.</li>
+<li>Hero image ≤ 140 KB.</li>
+<li>Desktop at least 58 fps; mobile emulation with 4× CPU throttle at least 40 fps.</li>
+</ul>
+</li>
+<li><strong>Evidence:</strong> updated <code>qa-metrics.json</code>.</li>
+</ul>
+</li>
+<li><strong>Re-render all stills from the new scene:</strong> hero, fallback and the four strip images. The strip images are detail crops that must differ from the live views.</li>
+<li><strong>Fallback and mobile evidence.</strong><ul>
+<li><strong>Action:</strong> fix the QA helper so both fallback and mobile basin captures are framed at the section top.</li>
+<li><strong>Evidence:</strong> fallback still shows heading, image and works strip. Mobile basin still shows the whole canvas with nothing clipped.</li>
+</ul>
+</li>
+</ol>
+<p><strong>(b) Only if (a) passes</strong></p>
+<ol start="10">
+<li>Deep links <code>#basin/&lt;work&gt;</code> that survive reload and back navigation.</li>
+</ol>
+<p><strong>Scope guard.</strong> Stop after step 10. No audio, hotspots, booking or new sections.</p>
+<h2>6. Stage C controls</h2>
+<p>Expose these, read at runtime:</p>
+<ul>
+<li><strong><code>stage-c/theme.css</code>:</strong> all colour tokens, the type scale and the hero sun disc position and size.</li>
+<li><strong><code>stage-c/copy.json</code>:</strong> every visible string, including aria-labels, alt text and loader and hint copy.</li>
+<li><strong><code>stage-c/scene.json</code>:</strong><ul>
+<li>sun azimuth, altitude, colour and intensity</li>
+<li>exposure</li>
+<li>sky stops and fog colour/near/far</li>
+<li>basin, lane and plaster colours</li>
+<li>the five camera poses (position, target, FOV, separate desktop and mobile values)</li>
+<li>orbit limits and zoom minimum</li>
+</ul>
+</li>
+</ul>
+<p>In Stage C I will:</p>
+<ul>
+<li>rewrite the lede, intro paragraph and works strip copy</li>
+<li>tune sun altitude, exposure and the sky stops for the garland-shadow shot</li>
+<li>adjust the five camera poses and the hero sun disc placement</li>
+</ul>
+<h2>7. Acceptance tests</h2>
+<ol>
+<li><strong>Hero at 1440×900:</strong> one sun only, no image caption, primary CTA &quot;Step into the basin&quot;, dates read &quot;21 November 2026 – 28 February 2027&quot;.</li>
+<li><strong>Text audit:</strong> 0 uppercase micro-labels, 0 rendered text under 14px, 0 occurrences of &quot;spring&quot; or &quot;August&quot;.</li>
+<li><strong>Desktop page height</strong> under 4,800px. No marquee. The 3D section starts within the first three viewports.</li>
+<li><strong>Five view stills,</strong> each with straight verticals and FOV ≤ 40°.</li>
+<li><strong><em>Shallow Water</em> macro</strong> shows irregular shards that stop short of the deep-end line, and no sphere.</li>
+<li><strong>Whole-basin still</strong> has a garland shadow crossing the lanes, a pale sky and a visible deep-end puddle.</li>
+<li><strong>Max zoom in all five views:</strong> no near-plane or geometry slicing.</li>
+<li><strong>Mobile 390×844:</strong> <code>scrollWidth</code> 390, the canvas is unobstructed, the works strip snaps, and tapping a card changes the view.</li>
+<li><strong><code>?fallback=1</code> and JS disabled:</strong> heading, still and works strip are fully visible with no WebGL errors.</li>
+<li><strong>Performance:</strong> budgets from step 7 met. LCP under 1.2s with 4× CPU throttle and Fast 4G. Console errors 0 across desktop, mobile and fallback.</li>
+</ol>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Creative direction</p>
+<p><b>Source</b><code>docs/directions/website-stage-b.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

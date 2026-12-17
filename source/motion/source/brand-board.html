@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" />
+<title>ORLA — Stage A concept board</title>
+<style>
+@font-face { font-family:'Fraunces Variable'; font-style:normal; font-weight:100 900; src:url('./fonts/fraunces-latin-standard-normal.woff2') format('woff2-variations'); }
+@font-face { font-family:'Fraunces Variable'; font-style:italic; font-weight:100 900; src:url('./fonts/fraunces-latin-standard-italic.woff2') format('woff2-variations'); }
+@font-face { font-family:'Hanken Grotesk'; font-weight:100 900; src:url('./fonts/hanken-grotesk-latin-wght-normal.woff2') format('woff2-variations'); }
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; width:1600px; height:1000px; overflow:hidden; }
+body { background:#F2E5CF; color:#13284A; font-family:'Hanken Grotesk',sans-serif; padding:42px 54px 36px; position:relative; }
+body:after { content:''; position:fixed; inset:0; pointer-events:none; box-shadow:inset 0 0 150px rgba(110,58,31,.16); }
+.topline { display:flex; justify-content:space-between; align-items:center; font-weight:650; font-size:14px; letter-spacing:.34em; }
+.topline span:last-child { letter-spacing:.26em; opacity:.65; }
+.hero { display:grid; grid-template-columns: 1fr 540px; gap:42px; margin-top:26px; align-items:start; }
+.brand { position:relative; padding-top:6px; }
+.word { font-family:'Fraunces Variable',serif; font-weight:600; font-size:236px; line-height:.82; letter-spacing:.035em; margin-left:-8px; }
+.sun { position:absolute; right:48px; top:22px; width:190px; height:190px; border-radius:50%; background:radial-gradient(circle at 40% 32%, #FF7B2E, #FF521A 72%); box-shadow:0 0 0 14px #F2E5CF, 0 0 0 16px #13284A; }
+.sun:after { content:''; position:absolute; width:22px; height:22px; border-radius:50%; background:#13284A; right:40px; top:38px; }
+.tagline { font-family:'Fraunces Variable',serif; font-style:italic; font-weight:430; font-size:46px; margin:26px 0 18px 2px; letter-spacing:-.01em; }
+.lede { font-size:19px; line-height:1.5; max-width:660px; font-weight:500; margin-left:3px; }
+.lede b { font-weight:700; }
+.photo { position:relative; border:2px solid #13284A; height:334px; overflow:hidden; background:#13284A; }
+.photo img { width:100%; height:100%; object-fit:cover; display:block; }
+.photo .cap { position:absolute; left:0; bottom:0; background:#13284A; color:#F2E5CF; font-weight:600; font-size:13px; letter-spacing:.2em; padding:10px 14px 9px; }
+.mid { display:grid; grid-template-columns: 1.05fr 1fr 1.18fr; gap:24px; margin-top:30px; }
+.card { border-top:2px solid #13284A; padding-top:14px; }
+.card h3 { margin:0 0 13px; font-size:13px; letter-spacing:.28em; font-weight:700; }
+.palette { display:flex; gap:10px; }
+.sw { flex:1; height:70px; border:1.5px solid #13284A; position:relative; }
+.sw i { position:absolute; left:6px; bottom:5px; font-style:normal; font-size:10px; font-weight:700; letter-spacing:.06em; color:#F2E5CF; }
+.sw.dark i { color:#13284A; }
+.type-row { display:flex; align-items:baseline; gap:18px; margin-bottom:4px; }
+.type-row .a { font-family:'Fraunces Variable',serif; font-weight:600; font-size:62px; line-height:1; }
+.type-row .b { font-family:'Fraunces Variable',serif; font-style:italic; font-weight:430; font-size:36px; }
+.type-cap { font-size:13px; line-height:1.45; margin-top:8px; opacity:.82; font-weight:500; }
+ul { margin:0; padding:0 0 0 18px; font-size:15px; line-height:1.52; font-weight:500; }
+ul b { font-weight:700; }
+.dirs { display:grid; grid-template-columns: repeat(3, 1fr); gap:20px; margin-top:27px; }
+.dir { display:grid; grid-template-columns: 122px 1fr; align-items:center; border:1.5px solid rgba(19,40,74,.28); background:rgba(255,250,240,.26); }
+.dir img { width:122px; height:74px; object-fit:cover; display:block; filter:saturate(.95); }
+.dir .dt { padding:8px 12px 8px 14px; }
+.dir .dt b { display:block; font-size:15px; letter-spacing:.16em; font-weight:700; }
+.dir .dt span { display:block; font-family:'Fraunces Variable',serif; font-style:italic; font-size:23px; line-height:1.1; margin-top:2px; }
+.dir.chosen { border-color:#13284A; background:#13284A; color:#F2E5CF; }
+.dir.chosen .dt b:after { content:' · SELECTED'; color:#FF8A3E; font-size:11px; letter-spacing:.2em; }
+.foot { position:absolute; left:54px; right:54px; bottom:22px; display:flex; justify-content:space-between; font-size:12px; font-weight:650; letter-spacing:.22em; opacity:.72; }
+</style></head>
+<body>
+  <div class="topline"><span>ORLA · APERITIVO</span><span>STAGE A · BRAND &amp; PRODUCT CONCEPT BOARD</span></div>
+  <div class="hero">
+    <div class="brand">
+      <div class="word">ORLA</div>
+      <div class="sun"></div>
+      <div class="tagline">Bitter, beautifully.</div>
+      <div class="lede">A fictional sparkling botanical aperitivo built around the last light of day. <b>Bitter orange, rhubarb and sea salt</b> in a clear-glass bottle with pressed sunray flutes, an uncoated paper label and a brushed-gold cap. The brand mark is a sun at the rim of the horizon — the moment evening begins.</div>
+    </div>
+    <div>
+      <div class="photo"><img src="../evidence/product-closeups/hero-bottle-sun.jpg" /><div class="cap">CANONICAL PRODUCT · SUNDOWN LIGHT</div></div>
+    </div>
+  </div>
+  <div class="mid">
+    <div class="card">
+      <h3>PALETTE</h3>
+      <div class="palette">
+        <div class="sw" style="background:#13284A"><i>INK</i></div>
+        <div class="sw" style="background:#FF5A1F"><i>TANGERINE</i></div>
+        <div class="sw dark" style="background:#F2E5CF"><i>CREAM</i></div>
+        <div class="sw" style="background:#F5A23A"><i>AMBER</i></div>
+        <div class="sw" style="background:#07231D"><i>EMERALD</i></div>
+      </div>
+      <div class="type-cap" style="margin-top:12px">Dusk-warm inks for the film. Ultramarine and tangerine for graphic expressions. Deep emerald for the nocturnal macro world.</div>
+    </div>
+    <div class="card">
+      <h3>TYPOGRAPHY</h3>
+      <div class="type-row"><span class="a">ORLA</span><span class="b">last light</span></div>
+      <div class="type-cap">Fraunces Variable carries the wordmark, label and campaign lines. Hanken Grotesk handles tracked capitals and product information.</div>
+    </div>
+    <div class="card">
+      <h3>PRODUCT &amp; MATERIALS</h3>
+      <ul>
+        <li><b>Glass:</b> thick flint base, tall body, 32 pressed sunray flutes at the shoulder</li>
+        <li><b>Label:</b> cream uncoated paper, ink-blue wordmark, tangerine sun rising from the lower rim</li>
+        <li><b>Closure:</b> brushed-gold knurled cap; deep-ink enamel top</li>
+        <li><b>Liquid:</b> ruby-tangerine aperitivo with a warm backlit glow</li>
+      </ul>
+    </div>
+  </div>
+  <div class="dirs">
+    <div class="dir chosen"><img src="../evidence/product-closeups/hero-bottle-sun.jpg" /><div class="dt"><b>A · SUNDOWN SERVICE</b><span>The last light, poured.</span></div></div>
+    <div class="dir"><img src="../evidence/product-closeups/proto-b-label-orbit.jpg" /><div class="dt"><b>B · BITTER BLUE</b><span>Bitter, beautifully.</span></div></div>
+    <div class="dir"><img src="../evidence/product-closeups/proto-c-shoulder-macro.jpg" /><div class="dt"><b>C · SLOW BLOOM</b><span>Bottled at dusk.</span></div></div>
+  </div>
+  <div class="foot"><span>ORLA IS A FICTIONAL BRAND CREATED FOR THIS BENCHMARK</span><span>STAGE A · 2026</span></div>
+</body></html>

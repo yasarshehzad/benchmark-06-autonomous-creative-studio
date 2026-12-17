@@ -1,0 +1,242 @@
+{
+  "website": {
+    "a": {
+      "mean": 83.5,
+      "per_critic": [
+        {
+          "critic": "CRITIC-WEB-C1",
+          "label": "M",
+          "score": 83.71
+        },
+        {
+          "critic": "CRITIC-WEB-C2",
+          "label": "M",
+          "score": 83.29
+        }
+      ],
+      "criteria_means": {
+        "visual_craftsmanship": 85.5,
+        "art_direction_originality": 88.5,
+        "preservation_consistency": 78.5,
+        "simplicity_restraint": 79.5
+      },
+      "spread": 0.42,
+      "ranking_positions": [
+        0,
+        0
+      ]
+    },
+    "b": {
+      "mean": 88.59,
+      "per_critic": [
+        {
+          "critic": "CRITIC-WEB-C1",
+          "label": "K",
+          "score": 87.53
+        },
+        {
+          "critic": "CRITIC-WEB-C2",
+          "label": "K",
+          "score": 89.65
+        }
+      ],
+      "criteria_means": {
+        "visual_craftsmanship": 88,
+        "art_direction_originality": 88.5,
+        "preservation_consistency": 88.5,
+        "simplicity_restraint": 90
+      },
+      "spread": 2.12,
+      "ranking_positions": [
+        0,
+        0
+      ]
+    },
+    "c": {
+      "mean": 88.67,
+      "per_critic": [
+        {
+          "critic": "CRITIC-WEB-C1",
+          "label": "P",
+          "score": 87.53
+        },
+        {
+          "critic": "CRITIC-WEB-C2",
+          "label": "P",
+          "score": 89.82
+        }
+      ],
+      "criteria_means": {
+        "visual_craftsmanship": 88,
+        "art_direction_originality": 88.5,
+        "preservation_consistency": 88.5,
+        "simplicity_restraint": 90.5
+      },
+      "spread": 2.29,
+      "ranking_positions": [
+        0,
+        0
+      ]
+    }
+  },
+  "game": {
+    "a": {
+      "mean": 80.62,
+      "per_critic": [
+        {
+          "critic": "CRITIC-GAME-C1",
+          "label": "T",
+          "score": 86.29
+        },
+        {
+          "critic": "CRITIC-GAME-C2",
+          "label": "T",
+          "score": 74.94
+        }
+      ],
+      "criteria_means": {
+        "visual_craftsmanship": 81,
+        "art_direction_originality": 86.5,
+        "preservation_consistency": 76.5,
+        "simplicity_restraint": 77.5
+      },
+      "spread": 11.35,
+      "ranking_positions": [
+        0,
+        0
+      ]
+    },
+    "b": {
+      "mean": 85.56,
+      "per_critic": [
+        {
+          "critic": "CRITIC-GAME-C1",
+          "label": "W",
+          "score": 84.29
+        },
+        {
+          "critic": "CRITIC-GAME-C2",
+          "label": "W",
+          "score": 86.82
+        }
+      ],
+      "criteria_means": {
+        "visual_craftsmanship": 85,
+        "art_direction_originality": 86,
+        "preservation_consistency": 86,
+        "simplicity_restraint": 85.5
+      },
+      "spread": 2.53,
+      "ranking_positions": [
+        0,
+        0
+      ]
+    },
+    "c": {
+      "mean": 86.53,
+      "per_critic": [
+        {
+          "critic": "CRITIC-GAME-C1",
+          "label": "V",
+          "score": 85.65
+        },
+        {
+          "critic": "CRITIC-GAME-C2",
+          "label": "V",
+          "score": 87.41
+        }
+      ],
+      "criteria_means": {
+        "visual_craftsmanship": 86,
+        "art_direction_originality": 86,
+        "preservation_consistency": 87.5,
+        "simplicity_restraint": 87
+      },
+      "spread": 1.76,
+      "ranking_positions": [
+        0,
+        0
+      ]
+    }
+  },
+  "motion": {
+    "a": {
+      "mean": 73.85,
+      "per_critic": [
+        {
+          "critic": "CRITIC-MOTION-C3",
+          "label": "D",
+          "score": 78.47
+        },
+        {
+          "critic": "CRITIC-MOTION-C4",
+          "label": "D",
+          "score": 69.24
+        }
+      ],
+      "criteria_means": {
+        "visual_craftsmanship": 72.5,
+        "art_direction_originality": 82.5,
+        "preservation_consistency": 70.5,
+        "simplicity_restraint": 69.5
+      },
+      "spread": 9.23,
+      "ranking_positions": [
+        0,
+        0
+      ]
+    },
+    "b": {
+      "mean": 84.27,
+      "per_critic": [
+        {
+          "critic": "CRITIC-MOTION-C3",
+          "label": "F",
+          "score": 89.12
+        },
+        {
+          "critic": "CRITIC-MOTION-C4",
+          "label": "F",
+          "score": 79.41
+        }
+      ],
+      "criteria_means": {
+        "visual_craftsmanship": 84.5,
+        "art_direction_originality": 85.5,
+        "preservation_consistency": 82.5,
+        "simplicity_restraint": 84.5
+      },
+      "spread": 9.71,
+      "ranking_positions": [
+        0,
+        0
+      ]
+    },
+    "c": {
+      "mean": 84.61,
+      "per_critic": [
+        {
+          "critic": "CRITIC-MOTION-C3",
+          "label": "H",
+          "score": 88.88
+        },
+        {
+          "critic": "CRITIC-MOTION-C4",
+          "label": "H",
+          "score": 80.35
+        }
+      ],
+      "criteria_means": {
+        "visual_craftsmanship": 85,
+        "art_direction_originality": 85.5,
+        "preservation_consistency": 82.5,
+        "simplicity_restraint": 85.5
+      },
+      "spread": 8.53,
+      "ranking_positions": [
+        0,
+        0
+      ]
+    }
+  }
+}

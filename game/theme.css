@@ -1,0 +1,73 @@
+/* FENLIGHT — UI theme tokens (read at runtime; edit here, no rebuild needed).
+   Stage C: colours, type, spacing and radii live here. */
+:root {
+  /* Type */
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-ui: "Hanken Grotesk", system-ui, -apple-system, sans-serif;
+  --weight-display: 700;
+  --weight-ui: 600;
+  --wordmark-size: clamp(66px, 10.4vw, 152px);
+  --wordmark-tracking: -0.015em;
+  --tagline-size: clamp(18px, 1.7vw, 23px);
+  --hud-title-size: 20px;
+  --prompt-size: 15px;
+  --speech-size: 19px;
+  --btn-size: 16px;
+  --complete-title-size: clamp(40px, 4.2vw, 54px);
+  --complete-copy-size: 17px;
+  --complete-time-size: 18px;
+  --small-size: 14px;
+
+  /* Colour */
+  --ink: #04131a;
+  --ink-2: #08222b;
+  --text: #eaf3ec;
+  --text-soft: rgba(234, 243, 236, 0.82);
+  --text-dim: rgba(234, 243, 236, 0.64);
+  --wordmark: #f6f1df;
+  --amber: #ffb25c;
+  --amber-hi: #ffd08a;
+  --ember: #ff6236;
+  --moth: #8cd0ff;
+  --mosslight: #ffe07a;
+  --mint: #5fe0b0;
+  --coral: #ff7457;
+  --glass: rgba(5, 20, 27, 0.64);
+  --glass-strong: rgba(5, 19, 26, 0.92);
+  --hair: rgba(214, 242, 232, 0.16);
+  --hair-warm: rgba(255, 208, 146, 0.28);
+
+  /* CTA + controls */
+  --pill-bg: linear-gradient(135deg, #ffca80, #ff9f55 58%, #f07d48);
+  --pill-ink: #2a1508;
+  --pill-pad: 15px 26px;
+  --pill-radius: 999px;
+  --pill-glow: 0 14px 34px rgba(0, 6, 10, 0.45), 0 0 36px rgba(255, 165, 86, 0.3), inset 0 1px 0 rgba(255, 250, 236, 0.6);
+  --link-ink: var(--text-soft);
+
+  /* Panels */
+  --panel-radius: 18px;
+  --panel-pad: 12px 18px 12px 14px;
+  --panel-blur: 14px;
+  --speech-radius: 20px 20px 20px 8px;
+  --card-radius: 28px;
+  --card-pad: 38px 40px 36px;
+  --card-width: 580px;
+
+  /* Layout */
+  --hud-top: max(22px, env(safe-area-inset-top));
+  --hud-left: 24px;
+  --title-left: clamp(26px, 6vw, 96px);
+  --title-bottom: clamp(36px, 8vh, 88px);
+  --title-max: 560px;
+  --prompt-bottom: 14%;
+  --speech-bottom: 21%;
+  --touch-interact-size: 78px;
+  --touch-joystick-size: 124px;
+
+  /* Scrims */
+  --title-scrim:
+    linear-gradient(90deg, rgba(2, 9, 14, 0.86) 0%, rgba(2, 9, 14, 0.62) 26%, rgba(2, 9, 14, 0.16) 46%, rgba(2, 9, 14, 0) 60%),
+    linear-gradient(180deg, rgba(2, 9, 14, 0.28) 0%, rgba(2, 9, 14, 0) 22%, rgba(2, 9, 14, 0) 70%, rgba(2, 9, 14, 0.5) 100%);
+  --complete-scrim: radial-gradient(ellipse at 50% 42%, rgba(3, 16, 22, 0.28) 0%, rgba(2, 10, 15, 0.78) 100%);
+}

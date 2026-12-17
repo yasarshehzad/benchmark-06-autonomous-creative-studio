@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ORLA — Stage B motion player</title>
+<style>
+  @font-face {
+    font-family: 'Fraunces Variable';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: block;
+    src: url('./fonts/fraunces-latin-standard-normal.woff2') format('woff2-variations');
+  }
+  @font-face {
+    font-family: 'Fraunces Variable';
+    font-style: italic;
+    font-weight: 100 900;
+    font-display: block;
+    src: url('./fonts/fraunces-latin-standard-italic.woff2') format('woff2-variations');
+  }
+  @font-face {
+    font-family: 'Hanken Grotesk';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: block;
+    src: url('./fonts/hanken-grotesk-latin-wght-normal.woff2') format('woff2-variations');
+  }
+  html, body { margin: 0; background: #000; overflow: hidden; height: 100%; }
+  #out { display: block; background: #000; }
+  body.preview { display: flex; align-items: center; justify-content: center; }
+  body.preview #out { max-width: 100vw; max-height: 100vh; width: auto; height: auto; object-fit: contain; }
+  #hint { position: fixed; left: 14px; bottom: 12px; font: 500 11px/1.4 'Hanken Grotesk', sans-serif; letter-spacing: .14em; color: rgba(255,255,255,.55); text-transform: uppercase; pointer-events: none; }
+  body.capture #hint { display: none; }
+</style>
+</head>
+<body>
+<canvas id="out" width="1280" height="720"></canvas>
+<div id="hint">ORLA · Stage A player · space = pause · → = skip ahead · append ?scene=hero-free|hero-branded|vertical|cut6</div>
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search);
+    if (q.get('capture') === '1') document.body.classList.add('capture'); else document.body.classList.add('preview');
+  })();
+</script>
+<script src="./dist/bundle.js"></script>
+</body>
+</html>

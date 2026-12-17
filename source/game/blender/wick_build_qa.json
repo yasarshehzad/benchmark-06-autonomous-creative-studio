@@ -1,0 +1,517 @@
+{
+ "wick": {
+  "triangles": 16508,
+  "bones": [
+   "root",
+   "hips",
+   "spine",
+   "head",
+   "hat",
+   "eyelid.L",
+   "eyelid.R",
+   "arm.L",
+   "arm.R",
+   "staff",
+   "lantern",
+   "scarf1",
+   "scarf2",
+   "leg.L",
+   "foot.L",
+   "leg.R",
+   "foot.R"
+  ],
+  "verts": 8482,
+  "blended_verts": 745,
+  "materials": [
+   "wick_hat_trim",
+   "wick_coat_coral",
+   "wick_coat_deep",
+   "wick_hat_gold",
+   "wick_brass",
+   "wick_scarf_teal",
+   "wick_scarf_deep",
+   "wick_skin",
+   "wick_boot_navy",
+   "wick_boot_sole",
+   "wick_staff_wood",
+   "wick_iron",
+   "wick_lantern_glass",
+   "wick_muzzle",
+   "wick_nose",
+   "wick_blush",
+   "wick_eye_white",
+   "wick_eye_iris",
+   "wick_eye_pupil",
+   "wick_eye_spark",
+   "wick_eyelid",
+   "wick_brow",
+   "wick_hat_pom"
+  ],
+  "clips": {
+   "Idle": {
+    "frames": [
+     1,
+     145
+    ],
+    "duration_s": 6.0,
+    "measure": {
+     "1": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": -0.0004,
+       "lantern": 1.2595
+      },
+      "lantern_bone_z": 1.7964,
+      "lid_L_pitch": 0.0
+     },
+     "13": {
+      "ground_minz": {
+       "foot.L": -0.0018,
+       "foot.R": 0.0003,
+       "staff": -0.0005,
+       "lantern": 1.2579
+      },
+      "lantern_bone_z": 1.7947,
+      "lid_L_pitch": 0.0
+     },
+     "25": {
+      "ground_minz": {
+       "foot.L": -0.0031,
+       "foot.R": 0.0005,
+       "staff": -0.0004,
+       "lantern": 1.2564
+      },
+      "lantern_bone_z": 1.7931,
+      "lid_L_pitch": 0.0
+     },
+     "33": {
+      "ground_minz": {
+       "foot.L": -0.0035,
+       "foot.R": 0.0005,
+       "staff": 0.0003,
+       "lantern": 1.2563
+      },
+      "lantern_bone_z": 1.7932,
+      "lid_L_pitch": 1.72
+     },
+     "37": {
+      "ground_minz": {
+       "foot.L": -0.0035,
+       "foot.R": 0.0005,
+       "staff": -0.0004,
+       "lantern": 1.2554
+      },
+      "lantern_bone_z": 1.7923,
+      "lid_L_pitch": 0.0
+     },
+     "49": {
+      "ground_minz": {
+       "foot.L": -0.0031,
+       "foot.R": 0.0005,
+       "staff": -0.0004,
+       "lantern": 1.2558
+      },
+      "lantern_bone_z": 1.7926,
+      "lid_L_pitch": 0.0
+     },
+     "61": {
+      "ground_minz": {
+       "foot.L": -0.0018,
+       "foot.R": 0.0003,
+       "staff": -0.0005,
+       "lantern": 1.2578
+      },
+      "lantern_bone_z": 1.7936,
+      "lid_L_pitch": 0.0
+     },
+     "73": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": -0.0004,
+       "lantern": 1.2578
+      },
+      "lantern_bone_z": 1.7944,
+      "lid_L_pitch": 0.0
+     },
+     "85": {
+      "ground_minz": {
+       "foot.L": 0.0003,
+       "foot.R": -0.0018,
+       "staff": -0.0004,
+       "lantern": 1.2583
+      },
+      "lantern_bone_z": 1.7953,
+      "lid_L_pitch": 0.0
+     },
+     "97": {
+      "ground_minz": {
+       "foot.L": 0.0005,
+       "foot.R": -0.0031,
+       "staff": -0.0004,
+       "lantern": 1.2592
+      },
+      "lantern_bone_z": 1.7961,
+      "lid_L_pitch": 0.0
+     },
+     "105": {
+      "ground_minz": {
+       "foot.L": 0.0005,
+       "foot.R": -0.0035,
+       "staff": -0.0012,
+       "lantern": 1.2589
+      },
+      "lantern_bone_z": 1.7958,
+      "lid_L_pitch": 1.72
+     },
+     "109": {
+      "ground_minz": {
+       "foot.L": 0.0005,
+       "foot.R": -0.0035,
+       "staff": -0.0004,
+       "lantern": 1.2601
+      },
+      "lantern_bone_z": 1.797,
+      "lid_L_pitch": 0.0
+     },
+     "121": {
+      "ground_minz": {
+       "foot.L": 0.0005,
+       "foot.R": -0.0031,
+       "staff": -0.0003,
+       "lantern": 1.2623
+      },
+      "lantern_bone_z": 1.7976,
+      "lid_L_pitch": 0.0
+     },
+     "133": {
+      "ground_minz": {
+       "foot.L": 0.0003,
+       "foot.R": -0.0018,
+       "staff": -0.0002,
+       "lantern": 1.262
+      },
+      "lantern_bone_z": 1.7975,
+      "lid_L_pitch": 0.0
+     },
+     "145": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": -0.0004,
+       "lantern": 1.2595
+      },
+      "lantern_bone_z": 1.7964,
+      "lid_L_pitch": 0.0
+     }
+    }
+   },
+   "Walk": {
+    "frames": [
+     1,
+     33
+    ],
+    "duration_s": 1.3333333333333333,
+    "measure": {
+     "1": {
+      "ground_minz": {
+       "foot.L": 0.074,
+       "foot.R": 0.0007,
+       "staff": 0.0018,
+       "lantern": 1.2316
+      },
+      "lantern_bone_z": 1.7677,
+      "lid_L_pitch": 0.0
+     },
+     "5": {
+      "ground_minz": {
+       "foot.L": 0.0459,
+       "foot.R": 0.0002,
+       "staff": -0.0001,
+       "lantern": 1.2475
+      },
+      "lantern_bone_z": 1.7748,
+      "lid_L_pitch": 0.0
+     },
+     "9": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": -0.0016,
+       "lantern": 1.264
+      },
+      "lantern_bone_z": 1.7716,
+      "lid_L_pitch": 0.0
+     },
+     "13": {
+      "ground_minz": {
+       "foot.L": 0.0001,
+       "foot.R": 0.0461,
+       "staff": -0.0028,
+       "lantern": 1.2301
+      },
+      "lantern_bone_z": 1.7659,
+      "lid_L_pitch": 0.0
+     },
+     "17": {
+      "ground_minz": {
+       "foot.L": 0.0007,
+       "foot.R": 0.074,
+       "staff": -0.0033,
+       "lantern": 1.2247
+      },
+      "lantern_bone_z": 1.7598,
+      "lid_L_pitch": 0.0
+     },
+     "21": {
+      "ground_minz": {
+       "foot.L": 0.0002,
+       "foot.R": 0.0459,
+       "staff": 0.0368,
+       "lantern": 1.1209
+      },
+      "lantern_bone_z": 1.6119,
+      "lid_L_pitch": 0.0
+     },
+     "25": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": 0.0579,
+       "lantern": 1.1085
+      },
+      "lantern_bone_z": 1.5504,
+      "lid_L_pitch": 0.0
+     },
+     "29": {
+      "ground_minz": {
+       "foot.L": 0.0461,
+       "foot.R": 0.0001,
+       "staff": 0.0358,
+       "lantern": 1.0964
+      },
+      "lantern_bone_z": 1.6116,
+      "lid_L_pitch": 0.0
+     },
+     "33": {
+      "ground_minz": {
+       "foot.L": 0.074,
+       "foot.R": 0.0007,
+       "staff": -0.006,
+       "lantern": 1.2238
+      },
+      "lantern_bone_z": 1.7599,
+      "lid_L_pitch": 0.0
+     }
+    }
+   },
+   "Interact": {
+    "frames": [
+     1,
+     37
+    ],
+    "duration_s": 1.5,
+    "measure": {
+     "1": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": -0.0,
+       "lantern": 1.2675
+      },
+      "lantern_bone_z": 1.8,
+      "lid_L_pitch": 0.0
+     },
+     "7": {
+      "ground_minz": {
+       "foot.L": -0.0034,
+       "foot.R": 0.0005,
+       "staff": -0.0004,
+       "lantern": 1.2605
+      },
+      "lantern_bone_z": 1.7974,
+      "lid_L_pitch": 0.0
+     },
+     "11": {
+      "ground_minz": {
+       "foot.L": -0.0087,
+       "foot.R": 0.0015,
+       "staff": 0.0007,
+       "lantern": 1.2565
+      },
+      "lantern_bone_z": 1.7924,
+      "lid_L_pitch": 0.0
+     },
+     "15": {
+      "ground_minz": {
+       "foot.L": -0.0062,
+       "foot.R": 0.001,
+       "staff": 0.0003,
+       "lantern": 1.2569
+      },
+      "lantern_bone_z": 1.7936,
+      "lid_L_pitch": 0.0
+     },
+     "19": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": -0.0003,
+       "lantern": 1.2621
+      },
+      "lantern_bone_z": 1.7963,
+      "lid_L_pitch": 0.0
+     },
+     "23": {
+      "ground_minz": {
+       "foot.L": 0.001,
+       "foot.R": -0.0062,
+       "staff": -0.0005,
+       "lantern": 1.2614
+      },
+      "lantern_bone_z": 1.7983,
+      "lid_L_pitch": 0.5
+     },
+     "27": {
+      "ground_minz": {
+       "foot.L": 0.0015,
+       "foot.R": -0.0087,
+       "staff": -0.0004,
+       "lantern": 1.2621
+      },
+      "lantern_bone_z": 1.799,
+      "lid_L_pitch": 0.0
+     },
+     "31": {
+      "ground_minz": {
+       "foot.L": 0.0004,
+       "foot.R": -0.0028,
+       "staff": -0.0003,
+       "lantern": 1.2646
+      },
+      "lantern_bone_z": 1.7995,
+      "lid_L_pitch": 0.0
+     },
+     "37": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": -0.0,
+       "lantern": 1.2675
+      },
+      "lantern_bone_z": 1.8,
+      "lid_L_pitch": 0.0
+     }
+    }
+   },
+   "LiftLantern": {
+    "frames": [
+     1,
+     30
+    ],
+    "duration_s": 1.2083333333333333,
+    "measure": {
+     "1": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": -0.0004,
+       "lantern": 1.2603
+      },
+      "lantern_bone_z": 1.7955,
+      "lid_L_pitch": 0.0,
+      "lantern_glass_center_z": 1.5282
+     },
+     "5": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": 0.0006,
+       "lantern": 1.2399
+      },
+      "lantern_bone_z": 1.7752,
+      "lid_L_pitch": 0.0,
+      "lantern_glass_center_z": 1.5087
+     },
+     "10": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": 0.3714,
+       "lantern": 1.6477
+      },
+      "lantern_bone_z": 2.1802,
+      "lid_L_pitch": 0.0,
+      "lantern_glass_center_z": 1.9155
+     },
+     "15": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": 0.5964,
+       "lantern": 1.9007
+      },
+      "lantern_bone_z": 2.3997,
+      "lid_L_pitch": 1.45,
+      "lantern_glass_center_z": 2.1531
+     },
+     "19": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": 0.5728,
+       "lantern": 1.8498
+      },
+      "lantern_bone_z": 2.3832,
+      "lid_L_pitch": 0.0,
+      "lantern_glass_center_z": 2.1165
+     },
+     "23": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": 0.2842,
+       "lantern": 1.5519
+      },
+      "lantern_bone_z": 2.0839,
+      "lid_L_pitch": 0.0,
+      "lantern_glass_center_z": 1.8195
+     },
+     "27": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": -0.0004,
+       "lantern": 1.2532
+      },
+      "lantern_bone_z": 1.7878,
+      "lid_L_pitch": 0.0,
+      "lantern_glass_center_z": 1.5218
+     },
+     "30": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": -0.0004,
+       "lantern": 1.26
+      },
+      "lantern_bone_z": 1.7955,
+      "lid_L_pitch": 0.0,
+      "lantern_glass_center_z": 1.5281
+     },
+     "13": {
+      "ground_minz": {
+       "foot.L": -0.0,
+       "foot.R": -0.0,
+       "staff": 0.5305,
+       "lantern": 1.8105
+      },
+      "lantern_bone_z": 2.3193,
+      "lid_L_pitch": 0.0
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Creative quality gates — Benchmark 06 — Benchmark 06</title>
+<meta name="description" content="Creative quality gates — Benchmark 06 — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Creative quality gates — Benchmark 06</h1>
+<p>These gates turn the owner&#39;s five lessons into checks a producer can run. Each is mandatory for the named deliverables; failures are fixed or explicitly recorded as limitations. Evidence lives in <code>evidence/</code> and is linked from the showcase.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Gate</th>
+<th>Applies to</th>
+<th>Method</th>
+<th>Pass condition</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>G1</td>
+<td><strong>Stage freeze</strong></td>
+<td>Stage A/B/C of all projects</td>
+<td><code>scripts/freeze_stage.py</code>; directory ownership in prompts</td>
+<td>Frozen manifest exists before next stage reviews; later stages copy, never overwrite</td>
+</tr>
+<tr>
+<td>G2</td>
+<td><strong>Verified hybrid direction</strong></td>
+<td>All stages</td>
+<td><code>logs/agents/*.meta.json</code> + rendered direction docs</td>
+<td>Opus canonical model + session recorded; prompt/result preserved; DeepSeek implements Stage B; Opus edits confined to designated Stage C controls</td>
+</tr>
+<tr>
+<td>G3</td>
+<td><strong>Matched visual regression</strong></td>
+<td>Website, game, motion</td>
+<td>Same viewport/camera/time/timeline; <code>scripts/compare_sheet.py</code> with native-aspect letterboxing</td>
+<td>Stage A / B / C sheets exist; no view in a later stage silently loses a superior asset; regressions either fixed or recorded</td>
+</tr>
+<tr>
+<td>G4</td>
+<td><strong>Preservation of superior assets</strong></td>
+<td>Stage B/C</td>
+<td>Asset list + comparison; keep prior files when stronger</td>
+<td>None of the strongest Stage A assets disappear without a written replacement rationale; prior benchmarks untouched (head/tree/HTTP baseline)</td>
+</tr>
+<tr>
+<td>G5</td>
+<td><strong>Typography subtraction</strong></td>
+<td>Public pages, game HUD, films, product copy</td>
+<td><code>text_inventory.mjs</code>; per-frame film text schedule; manual list</td>
+<td>0 decorative microtext; 0 uppercase-styled labels unless meaning-bearing; 0 sub-12.5 px text; film branding ≤3 moments (typography-free master = 0); game HUD only functional controls/objective; no fake specs/coords/numbers</td>
+</tr>
+<tr>
+<td>G6</td>
+<td><strong>Purposeful typography</strong></td>
+<td>All</td>
+<td>Type roles documented; every visible string assigned a job</td>
+<td>Display/body roles clear; real copy; no lorem ipsum; no duplicated labels</td>
+</tr>
+<tr>
+<td>G7</td>
+<td><strong>Creative subtraction pass</strong></td>
+<td>All</td>
+<td>Before/after counts + manual removal list</td>
+<td>At least one deliberate removal pass per project after first complete build; counts documented; removed items listed</td>
+</tr>
+<tr>
+<td>G8</td>
+<td><strong>Reference-led art direction</strong></td>
+<td>All</td>
+<td>Reference links/patterns, not copied assets; direction docs</td>
+<td>One-sentence concept + signature moment + reference job named; no copied logos/imagery/copy; original assets only</td>
+</tr>
+<tr>
+<td>G9</td>
+<td><strong>Real browser QA</strong></td>
+<td>Website, game, showcase</td>
+<td>Playwright + system Chrome at 1440×900 and 390×844; interaction scripts; fallback test; console/network logs</td>
+<td>0 console/page errors; 0 failed local requests; no horizontal overflow; keyboard + touch paths; fallback visible and usable; 1 <code>h1</code>; no missing alt text</td>
+</tr>
+<tr>
+<td>G10</td>
+<td><strong>Measured performance</strong></td>
+<td>Website, game, showcase</td>
+<td>6 s rAF sampling on M4 Pro Chrome ANGLE Metal after warm-up; fps, p95 frame, tris, calls; load/asset weight</td>
+<td>Report measured numbers; no claim of physical-phone acceptance from emulation; note hardware</td>
+</tr>
+<tr>
+<td>G11</td>
+<td><strong>Interactive recording</strong></td>
+<td>Game (mandatory), website (if feasible)</td>
+<td>Real-time scripted playthrough capture → H.264 MP4; verify playback/frames</td>
+<td>Recording shows move → interact → progress → completion; no cut-and-paste fakes; frames sampled for evidence</td>
+</tr>
+<tr>
+<td>G12</td>
+<td><strong>Actual media verification</strong></td>
+<td>Motion prototypes/films, recordings</td>
+<td><code>ffprobe</code> + <code>media_probe.py</code>: resolution, fps, frames, duration, codec, size; EBU R128 loudness/peak; dense contact sheets ≥8 frames</td>
+<td>Every ad cut meets duration/aspect spec; picture-only vs branded masters share timeline/audio; loudness in sane range, no clipping; metadata saved</td>
+</tr>
+<tr>
+<td>G13</td>
+<td><strong>Motion evaluated in motion terms</strong></td>
+<td>Motion project, animation</td>
+<td>Motion notes: camera path, easing, transitions, beat timing; prototypes compared before final; dense frame strips; optional frame-difference continuity check</td>
+<td>Three animated prototypes exist and are evaluated before final selection; final includes choreography/easing/transitions; still critics marked motion unassessed</td>
+</tr>
+<tr>
+<td>G14</td>
+<td><strong>Character / rig evidence</strong></td>
+<td>Game</td>
+<td>Blender script + GLB round-trip; clip list; turnaround/pose/contact sheets; in-game ground contact</td>
+<td>Playable + supporting character exist as modelled meshes; rig and Idle/Walk/interaction clips verified; no primitive-stack-only cast</td>
+</tr>
+<tr>
+<td>G15</td>
+<td><strong>Forma-first environment evidence</strong></td>
+<td>Game</td>
+<td><code>.forma</code> sources + compiled <code>.glb</code> + previews + manifest</td>
+<td>≥10 meaningful environment assets authored in Forma; Forma deviations/organic exceptions documented</td>
+</tr>
+<tr>
+<td>G16</td>
+<td><strong>Blind critics, honest labels</strong></td>
+<td>All final comparisons</td>
+<td>Fresh read-only DeepSeek critic sessions; neutral labels; shuffled mapping; 2 critics/project; criteria weights; spread reported</td>
+<td>Critics never see mappings/reports; scores reported with spread; critics identified as same-model, not human experts; motion/interaction/technical marked unassessed from stills</td>
+</tr>
+<tr>
+<td>G17</td>
+<td><strong>Owner-facing final answer</strong></td>
+<td>Benchmark close</td>
+<td>13 questions answered with evidence vs hypothesis separated; limitations listed; owner acceptance left open</td>
+<td>No self-declared owner acceptance; no claim not backed by file/log</td>
+</tr>
+</tbody></table>
+<h2>Per-project spec gates</h2>
+<ul>
+<li><strong>HALDE (website):</strong> original fictional gallery identity; three concepts; live 3D experience integrated with narrative; responsive desktop/mobile; WebGL fallback; original exhibition/architectural imagery; keyboard/touch; reduced-motion; loading state.</li>
+<li><strong>SUNKEEPER (game):</strong> entirely new setting (not CALA LUME), Forma environment kit + Blender characters, playable + supporting character, complete five-minute loop, desktop + touch, collisions, non-musical environmental audio, fallback, automated checks, recording.</li>
+<li><strong>SORREL (motion):</strong> original product/brand, canonical 3D product model, 3 animated prototypes, 20–30 s hero + 10–15 s vertical + 6 s cutdown, 3 campaign key visuals, typography-free + branded masters, non-musical sound design, reusable templates/source, minimal purposeful type.</li>
+<li><strong>Showcase:</strong> restrained polished hub linking all stage outputs, comparisons, recordings, prototypes, breakdowns, perf/subtraction/ledger/usage/QA/docs; real-browser QA desktop/mobile; sensitive-data audit before push.</li>
+</ul>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Studio document</p>
+<p><b>Source</b><code>docs/QUALITY_GATES.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

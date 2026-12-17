@@ -1,0 +1,42 @@
+From a09691199eb32efd2c07a86922d6b859cfd8d236 Mon Sep 17 00:00:00 2001
+From: Benchmark 06 <benchmark06@local>
+Date: Thu, 17 Dec 2026 19:15:14 +0000
+Subject: [PATCH] Add hybrid-creative-direction skill from Benchmark 06
+
+---
+ skills/hybrid-creative-direction/SKILL.md | 23 +++++++++++++++++++++++
+ 1 file changed, 23 insertions(+)
+ create mode 100644 skills/hybrid-creative-direction/SKILL.md
+
+diff --git a/skills/hybrid-creative-direction/SKILL.md b/skills/hybrid-creative-direction/SKILL.md
+new file mode 100644
+index 0000000..245c9b8
+--- /dev/null
++++ b/skills/hybrid-creative-direction/SKILL.md
+@@ -0,0 +1,23 @@
++---
++name: hybrid-creative-direction
++description: Use when a creative project (website, game, product film) benefits from a small amount of premium art direction on top of mostly DeepSeek production. Covers Stage A/B/C handoff, frozen outputs, control-only Stage C edits, counted subtraction and evidence.
++---
++# Hybrid creative direction (Stage A → B → C)
++
++Status: **adopted pilot guidance** from Benchmark 06 (DeepSeek V4.1 Flash 1214 production + verified Claude Opus 5.5 direction). Not owner-validated for client release; owner viewing and device checks remain final.
++
++Source evidence: [https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio](https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio) — see `reports/comparison.html`, `reports/critics.html`, `adoption/`.
++
++## Procedure
++1. **Stage A — independent production.** One DeepSeek session produces 3 genuinely different concepts/directions plus a representative prototype/asset/film set in `projects/<p>/stage-a/`; no premium input. Require real captures, report and limitations; freeze (`freeze_stage.py`).
++2. **Stage B — premium direction, not execution.** Verified Opus reads the brief, Stage A report and actual captures (Read tool on images) and writes one direction doc: keep / cut / add; palette hex roles; type/copy; composition and camera; material/asset priorities; motion beats/timings; 8–12 testable instructions; 2–3 intended Stage C controls. Opus must not write production code.
++3. **Stage B — DeepSeek build.** Specialists implement with file ownership; freeze B; build matched A/B comparisons at native aspect ratios.
++4. **Stage C — limited premium refinement.** Copy B → C, expose exactly three runtime control files (theme/tokens, copy, scene/tuning/timeline). Opus edits only those via Edit/Write; DeepSeek re-renders/captures and runs QA; revert any regression; freeze C.
++5. **Gates.** Counted text inventory (0 decorative microtext; film text budgets 0/2/2/1); real-browser QA desktop + 390px coarse pointer; measured fps/draw calls/triangles; ffprobe + EBU R128 + contact sheets; 2 fresh same-model blind critics on shuffled neutral packs; report both scores and spread; owner acceptance separately.
++
++## Pitfalls
++- Do not credit Opus with Stage B gains alone: extra time/specialists are confounded. Stage C controls are the clean attribution.
++- Direction must be specific (values, copy, poses, cuts), not adjectives. Make Opus open the images.
++- Expose controls before Stage C; never let Opus edit code.
++- Same-model critics are not human experts; mark motion/pacing/interaction and technical performance unassessed from stills.
++- Count text before and after; keep directories frozen; resume timed-out agents on the same session id.
+-- 
+2.54.0 (Apple Git-157)
+

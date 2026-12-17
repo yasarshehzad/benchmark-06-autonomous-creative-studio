@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "title": "Deep End — Dry Spell at the Jubilee Lido",
+    "description": "Deep End is a contemporary art gallery in the drained Jubilee Lido, Marchwater. Dry Spell: four new works in an empty pool, 21 November 2026 – 28 February 2027.",
+    "ogTitle": "Deep End — Dry Spell",
+    "ogDescription": "The pool is empty. The afternoon is still here. Four new works in the drained Jubilee Lido.",
+    "themeColor": "#F45D41"
+  },
+  "a11y": {
+    "skip": "Skip to content"
+  },
+  "brand": {
+    "deep": "Deep",
+    "end": "End",
+    "aria": "Deep End — back to top"
+  },
+  "header": {
+    "navLabel": "Primary",
+    "nav1": "Dry Spell",
+    "nav2": "The Basin",
+    "cta": "Plan a visit",
+    "menuOpen": "Menu",
+    "menuClose": "Close",
+    "mobileNavLabel": "Mobile",
+    "menu1Note": "21 November – 28 February",
+    "menu2Note": "Four works, one room",
+    "menu3Note": "Plan a slower afternoon",
+    "menuFoot1": "Jubilee Lido, Lower Promenade, Marchwater",
+    "menuFoot2": "Wednesday to Sunday, 10:00–16:00"
+  },
+  "hero": {
+    "eyebrowHtml": "<em>Dry Spell</em> · 21 November 2026 – 28 February 2027",
+    "titleHtml": "<span class=\"line\">The pool</span><span class=\"line\">is <em>empty.</em></span>",
+    "lede": "The afternoon is still here. The Jubilee Lido is drained for winter, and four artists have filled it with new work made for its tiles, its echo and its low light.",
+    "ctaPrimary": "Step into the basin",
+    "ctaSecondary": "Plan a visit",
+    "footPlace": "Jubilee Lido, Marchwater",
+    "footHours": "Wed–Sun, 10:00–16:00",
+    "imageAlt": "The drained Jubilee Lido in low winter afternoon light: a pale painted basin with teal lane lines and a long garland shadow, a coral diving tower, and striped towels hanging from the lime-washed pavilion."
+  },
+  "intro": {
+    "lockupAria": "Dry Spell",
+    "dry": "Dry",
+    "spell": "Spell",
+    "pullHtml": "“A pool is a machine for holding a single afternoon.”",
+    "attribution": "Ines Hartley, curator",
+    "paragraph": "For most of the year, the Jubilee Lido holds salt water and noise. This winter it holds something quieter. Built in 1936, the lido has been drained, swept and handed to four artists. Their works do not fill the pool so much as measure it: the drop of the steps, the length of a lane, the warmth a tiled wall still holds at four o’clock."
+  },
+  "basin": {
+    "headingHtml": "Four works for an <em>empty pool.</em>",
+    "wholeLabel": "Whole basin",
+    "wholeAria": "View the whole basin",
+    "stageLabel": "Interactive 3D model of the drained Jubilee Lido with four artworks installed. Drag or swipe to look around. Use left and right arrow keys to move between works, plus and minus to zoom, and Home to reset.",
+    "toolsLabel": "Camera controls",
+    "zoomOut": "Zoom out",
+    "zoomIn": "Zoom in",
+    "reset": "Reset camera and zoom",
+    "hintDesktop": "Drag to look around · arrow keys to move between works",
+    "hintTouch": "Swipe to look around",
+    "fallbackHeading": "The lido, in two dimensions.",
+    "fallbackBody": "The interactive basin needs WebGL, which this browser has switched off or does not support. Here is the lido as a winter still — the four works are listed just below.",
+    "fallbackCta": "See the works",
+    "fallbackAlt": "The drained Jubilee Lido on a winter afternoon: pale turquoise basin, long raking shadows across the lanes, the pavilion, diving tower and a garland of floats.",
+    "fallbackContextHeading": "The 3D basin went quiet.",
+    "fallbackContextBody": "The graphics context was lost, so the interactive lido had to close. The still image shows the whole installation, and the four works are listed just below."
+  },
+  "views": {
+    "whole-basin": {
+      "live": "Viewing the whole basin."
+    },
+    "shallow-water": {
+      "live": "Viewing Shallow Water by Odile Marchetti."
+    },
+    "last-length": {
+      "live": "Viewing The Last Length by Tobias Fen."
+    },
+    "heat-index": {
+      "live": "Viewing Heat Index by June Achterberg."
+    },
+    "towel-song": {
+      "live": "Viewing Towel Song by Sami Okoro."
+    }
+  },
+  "works": {
+    "groupLabel": "Works in the basin",
+    "shallow": {
+      "title": "Shallow Water",
+      "artist": "Odile Marchetti",
+      "medium": "Glazed ceramic, 2026",
+      "description": "A tide of fired clay spills down the shallow steps and stops just short of the deep end.",
+      "imageAlt": "Macro detail of glazed ceramic shards in celadon, cream and cobalt scattered down pale painted pool steps."
+    },
+    "length": {
+      "title": "The Last Length",
+      "artist": "Tobias Fen",
+      "medium": "Cable, floats, steel, 2026",
+      "description": "One lane rope, enlarged and lifted across the basin, still dividing water that is no longer there.",
+      "imageAlt": "Detail of coral, cream and teal floats strung along a sagging steel cable above the empty basin."
+    },
+    "heat": {
+      "title": "Heat Index",
+      "artist": "June Achterberg",
+      "medium": "Blown glass, brass, 2026",
+      "description": "Six glass lenses on the east wall hold the low sun at six different temperatures.",
+      "imageAlt": "Detail of thick glass lenses in sea green and amber set in brass rims on a sunlit lime-plaster wall."
+    },
+    "towels": {
+      "title": "Towel Song",
+      "artist": "Sami Okoro",
+      "medium": "Woven cotton, wind, 2026",
+      "description": "Oversized towels hang from the balconies like flags for a summer that has not arrived yet.",
+      "imageAlt": "Detail of oversized woven striped towels with fringed ends hanging from a colonnade in low golden light."
+    }
+  },
+  "visit": {
+    "titleHtml": "Plan a<br /><em>slower</em> afternoon.",
+    "lede": "Come down the steps, take your time, and look at the pool from the inside. There is no wrong order, and no need to get wet.",
+    "hoursTitle": "Opening hours",
+    "hoursText": "Wednesday to Sunday, 10:00–16:00. Open late until 19:00 on Fridays 29 January and 26 February. Closed 24–26 December and 31 December–1 January.",
+    "ticketsTitle": "Tickets",
+    "ticketsText": "Pay what you can; suggested £9. Under-18s free. Timed entry every half hour, walk-ins welcome when the basin is quiet.",
+    "findingTitle": "Finding us",
+    "findingText": "Jubilee Lido, Lower Promenade, Marchwater. Twelve minutes on foot from Marchwater station; buses 4 and 7 stop at the Promenade.",
+    "accessTitle": "Access",
+    "accessText": "A platform lift reaches the basin floor. Accessible WC, ear defenders and large-print guides at the desk. Quiet hour every Sunday, 10:00–11:00.",
+    "cta": "Step into the basin",
+    "mapTitle": "Illustrated map of Marchwater",
+    "mapDesc": "The Jubilee Lido sits on Lower Promenade beside the sea, a twelve minute walk from Marchwater station.",
+    "mapTown": "Marchwater",
+    "mapStation": "Marchwater station",
+    "mapWalk": "12 min walk",
+    "mapLido": "Jubilee Lido",
+    "mapSea": "the sea",
+    "mapCaption": "Jubilee Lido, Lower Promenade"
+  },
+  "footer": {
+    "note": "A fictional gallery for a very real afternoon.",
+    "navLabel": "Footer",
+    "nav1": "Dry Spell",
+    "nav2": "The Basin",
+    "nav3": "Visit",
+    "top": "Back to top ↑",
+    "wordDeep": "Deep",
+    "wordEnd": "End",
+    "legal": "Deep End, Jubilee Lido, Marchwater, is a fictional gallery. All artists, artworks, opening hours and places on this site are invented for a design study.",
+    "copyright": "© 2026 Deep End"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "method": "PIL/colorsys on 240\u00d7135 down-samples: warm = hue 0\u201348\u00b0 or \u2265345\u00b0 with S>0.25, V>0.12 (after summing RGB\u226540); strict_warm = same hue with S>0.50, V>0.30. Approximate, \u00b11\u20132 pp sampling error.",
+  "hero_shots": [
+    {
+      "shot": "s1_flutes",
+      "in": 0.0,
+      "out": 2.5,
+      "samples": 19,
+      "warm_share_mean": 0.1913,
+      "warm_share_max": 0.262,
+      "strict_warm_share_max": 0.0873
+    },
+    {
+      "shot": "s2_reveal",
+      "in": 2.5,
+      "out": 6.0,
+      "samples": 23,
+      "warm_share_mean": 0.2496,
+      "warm_share_max": 0.3053,
+      "strict_warm_share_max": 0.073
+    },
+    {
+      "shot": "s3_cap",
+      "in": 6.0,
+      "out": 8.5,
+      "samples": 19,
+      "warm_share_mean": 0.4094,
+      "warm_share_max": 0.4436,
+      "strict_warm_share_max": 0.1479
+    },
+    {
+      "shot": "s4_pour",
+      "in": 8.5,
+      "out": 13.5,
+      "samples": 29,
+      "warm_share_mean": 0.2126,
+      "warm_share_max": 0.2334,
+      "strict_warm_share_max": 0.0897
+    },
+    {
+      "shot": "s5_inside",
+      "in": 13.5,
+      "out": 16.5,
+      "samples": 21,
+      "warm_share_mean": 0.6327,
+      "warm_share_max": 0.6479,
+      "strict_warm_share_max": 0.3953
+    },
+    {
+      "shot": "s6_eclipse",
+      "in": 16.5,
+      "out": 19.5,
+      "samples": 21,
+      "warm_share_mean": 0.3867,
+      "warm_share_max": 0.4281,
+      "strict_warm_share_max": 0.2492
+    },
+    {
+      "shot": "s7_handoff",
+      "in": 19.5,
+      "out": 23.0,
+      "samples": 23,
+      "warm_share_mean": 0.3983,
+      "warm_share_max": 0.4005,
+      "strict_warm_share_max": 0.2298
+    },
+    {
+      "shot": "s8_packshot",
+      "in": 23.0,
+      "out": 26.0,
+      "samples": 21,
+      "warm_share_mean": 0.3367,
+      "warm_share_max": 0.3397,
+      "strict_warm_share_max": 0.1261
+    }
+  ],
+  "frame_22_5s": {
+    "warm_share": 0.3926,
+    "strict_warm_share": 0.2166,
+    "brightest_saturated_pixel": {
+      "x": 0.554,
+      "y": 0.593,
+      "hue_deg": 28.6,
+      "sat": 0.79,
+      "val": 0.96
+    }
+  },
+  "director_budget": {
+    "warm_share_max": 0.4,
+    "handoff_22_5s_warm_max": 0.15
+  }
+}

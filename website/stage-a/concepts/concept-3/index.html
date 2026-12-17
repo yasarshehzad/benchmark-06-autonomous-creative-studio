@@ -1,0 +1,260 @@
+<!doctype html>
+<!--
+  CONCEPT 3 — STOREY
+  Direction: "Wayfinding Isometric" — a gallery inside a former multi-storey car park, navigated like a road sign.
+  Identity: invented (Storey, Bellwether Street Car Park, North Quay; exhibition Holding Pattern; fictional artists
+            Ida Sorenson, Bram Teale, Noor Haddad).
+  Type: Familjen Grotesk 700/600 (signage headings) + Instrument Sans 400/500 (text). No serif.
+  Palette: concrete paper #E8E3D6, traffic yellow #FFD400, cobalt #1C3BFF, charcoal #131516.
+  Composition: paper copy column + full-height cobalt drawing panel with a generated isometric car-park ramp and lift.
+  Interaction: choose Level 1–4; the lift cab moves, the chosen deck turns yellow, and the level note swaps.
+  Deliberately the opposite of Concept 1 (flat poster colour / lido) and Concept 2 (nocturnal broadcast): diagrammatic,
+  architectural, daylight, wayfinding signage.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23082a2e'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ffc857'/%3E%3C/svg%3E" />
+<title>Storey — Holding Pattern (Concept 3: Wayfinding Isometric)</title>
+<meta name="description" content="Concept 3, Storey: an isometric wayfinding identity for a fictional gallery in a former car park on North Quay." />
+<style>
+@font-face{font-family:"Familjen Grotesk";src:url("../_fonts/FamiljenGrotesk-600.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Familjen Grotesk";src:url("../_fonts/FamiljenGrotesk-700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("../_fonts/InstrumentSans-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("../_fonts/InstrumentSans-500.woff2") format("woff2");font-weight:500;font-display:swap}
+:root{--ink:#131516;--paper:#e8e3d6;--white:#f7f3e8;--yellow:#ffd400;--cobalt:#1c3bff;--cobalt-deep:#0f259f;--muted:#5e605c;--disp:"Familjen Grotesk","Helvetica Neue",Arial,sans-serif;--body:"Instrument Sans","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}svg{display:block;max-width:100%}h1,h2,h3,p,figure,dl,dd{margin:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--yellow);color:var(--ink);padding:10px 16px;font-weight:700;z-index:99}.skip:focus{left:8px}
+.wrap{max-width:1440px;margin:0 auto;width:100%}
+header{height:76px;display:flex;align-items:center;gap:26px;padding:0 clamp(18px,3.2vw,48px);background:var(--paper);border-bottom:2px solid var(--ink);position:sticky;top:0;z-index:50}
+.brand{display:inline-flex;align-items:center;gap:11px;font-family:var(--disp);font-weight:700;font-size:29px;letter-spacing:-.04em;line-height:1}
+.brand b{display:grid;place-items:center;width:36px;height:36px;background:var(--yellow);border:2px solid var(--ink);font-size:21px;letter-spacing:0;box-shadow:3px 3px 0 var(--ink)}
+.brand small{font-family:var(--body);font-weight:500;font-size:12.5px;letter-spacing:.02em;color:var(--muted);margin-left:3px;line-height:1.15;max-width:78px}
+nav{margin-left:auto;display:flex;gap:clamp(16px,2.2vw,32px);font-weight:500;font-size:15.5px}
+nav a{padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s}nav a:hover{border-color:var(--ink)}
+.cta{display:inline-flex;align-items:center;gap:9px;background:var(--cobalt);color:var(--white);border:2px solid var(--ink);padding:11px 16px;font-family:var(--disp);font-weight:700;font-size:15px;line-height:1;box-shadow:4px 4px 0 var(--ink);transition:transform .2s,box-shadow .2s,background .2s}
+.cta:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink);background:var(--cobalt-deep)}
+.cta svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:square;stroke-linejoin:miter}
+.cta.small{padding:10px 14px;font-size:14.5px}
+.hero{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);min-height:calc(100svh - 76px);border-bottom:2px solid var(--ink)}
+.left{padding:clamp(20px,2.2vw,32px) clamp(20px,3vw,44px) clamp(18px,2.2vw,30px) clamp(20px,4.2vw,64px);display:flex;flex-direction:column;min-width:0}
+.season{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;font-size:15.5px;font-weight:500;padding-bottom:13px;border-bottom:2px solid var(--ink)}
+.season strong{font-family:var(--disp);font-weight:700;font-size:18px;letter-spacing:-.015em;background:var(--yellow);padding:3px 7px;margin-left:-7px;border:1.5px solid var(--ink)}
+h1{margin-top:clamp(16px,2vw,26px);font-family:var(--disp);font-weight:700;font-size:clamp(52px,6.2vw,98px);line-height:.86;letter-spacing:-.058em;text-wrap:balance}
+h1 .hl{display:inline-block;background:var(--cobalt);color:var(--white);padding:.02em .12em .06em;margin-left:-.04em;box-shadow:7px 7px 0 var(--ink);transform:rotate(-1.2deg);transform-origin:left center}
+.lede{margin-top:18px;max-width:43ch;font-size:clamp(17px,1.35vw,20px);line-height:1.42;font-weight:500;color:#26292a}
+.level-wrap{margin-top:auto;padding-top:18px}
+.level-hint{font-family:var(--disp);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:9px;display:flex;justify-content:space-between;gap:12px}.level-hint span:last-child{font-family:var(--body);font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+.levels{display:flex;flex-direction:column;border-top:2px solid var(--ink);border-left:2px solid var(--ink);border-right:2px solid var(--ink)}
+.level{display:grid;grid-template-columns:54px minmax(0,1fr) auto;align-items:center;gap:12px;width:100%;text-align:left;padding:8px 12px 8px 10px;border-bottom:2px solid var(--ink);transition:background .2s,color .2s;position:relative}
+.level .code{display:grid;place-items:center;width:38px;height:28px;background:var(--ink);color:var(--yellow);font-family:var(--disp);font-weight:700;font-size:14px;letter-spacing:.02em}
+.level .name{font-family:var(--disp);font-weight:700;font-size:19px;letter-spacing:-.02em;line-height:1.1}
+.level .who{font-size:13.5px;font-weight:500;color:var(--muted);text-align:right;white-space:nowrap}
+.level:hover{background:rgba(28,59,255,.09)}
+.level[aria-pressed=true]{background:var(--cobalt);color:var(--white)}
+.level[aria-pressed=true] .code{background:var(--yellow);color:var(--ink)}
+.level[aria-pressed=true] .who{color:rgba(247,243,232,.8)}
+.level-detail{margin-top:11px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 22px;align-items:start;min-height:84px}
+.level-detail .meta{grid-column:1/3;font-family:var(--disp);font-weight:600;font-size:13px;letter-spacing:.045em;text-transform:uppercase;color:var(--cobalt)}
+.level-detail p:last-child{font-size:15px;line-height:1.4;color:#2b2e2f;max-width:56ch;grid-column:1/3}
+.level-detail.swap{animation:swapIn .35s ease both}@keyframes swapIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+.hero-links{display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-top:12px}
+.textlink{font-family:var(--disp);font-weight:700;font-size:15.5px;border-bottom:2px solid var(--ink);padding-bottom:2px}.textlink:hover{color:var(--cobalt);border-color:var(--cobalt)}
+.right{position:relative;background:var(--cobalt);color:var(--white);display:flex;flex-direction:column;overflow:hidden;border-left:2px solid var(--ink);min-width:0}
+.right::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(247,243,232,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(247,243,232,.08) 1px,transparent 1px);background-size:48px 48px;pointer-events:none}
+.right-top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px clamp(16px,2.4vw,32px);border-bottom:1.5px solid rgba(247,243,232,.3);font-family:var(--disp);font-weight:600;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase}
+.right-top span:last-child{color:var(--yellow)}
+.iso-wrap{position:relative;z-index:1;flex:1;display:grid;place-items:center;padding:6px 14px 0;min-height:0}
+#iso{width:min(100%,640px);height:auto;max-height:100%;overflow:visible}
+.right-bottom{position:relative;z-index:2;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;padding:16px clamp(16px,2.4vw,32px);border-top:1.5px solid rgba(247,243,232,.3);font-size:14px;font-weight:500;color:rgba(247,243,232,.88)}
+.right-bottom b{color:var(--yellow);font-family:var(--disp);font-weight:700;letter-spacing:.02em}
+.strip{background:var(--yellow);border-bottom:2px solid var(--ink);overflow:hidden}
+.strip-track{display:flex;width:max-content;animation:strip 34s linear infinite}
+.strip div{display:flex;align-items:center;gap:24px;padding:15px 24px;font-family:var(--disp);font-weight:700;font-size:16px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.strip i{width:10px;height:10px;background:var(--ink);transform:rotate(45deg)}
+@keyframes strip{to{transform:translateX(-50%)}}
+.visit{background:var(--ink);color:var(--paper);padding:clamp(52px,6.4vw,92px) clamp(18px,4vw,64px)}
+.visit-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,80px);align-items:start}
+.visit h2{font-family:var(--disp);font-weight:700;font-size:clamp(40px,5vw,78px);line-height:.9;letter-spacing:-.05em}
+.visit h2 span{color:var(--yellow)}
+.visit-grid>div>p{margin-top:20px;max-width:46ch;font-size:18px;line-height:1.52;color:#c9c7bd}
+.visit-grid>div>p+p{margin-top:10px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;border-top:1.5px solid rgba(232,227,214,.35)}
+.info div{padding:15px 0;border-bottom:1.5px solid rgba(232,227,214,.18)}
+.info dt{font-family:var(--disp);font-weight:700;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--yellow)}
+.info dd{margin-top:6px;font-size:16px;line-height:1.45;font-weight:500;color:var(--paper)}
+.info-note{grid-column:1/3;padding-top:14px;font-size:14px;color:#9b998f}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding:22px clamp(18px,4vw,64px);background:var(--cobalt);color:var(--white);font-family:var(--disp);font-weight:600;font-size:14px;letter-spacing:.02em}footer a{color:var(--yellow);border-bottom:2px solid var(--yellow)}
+@media(max-width:1020px){.hero{grid-template-columns:1fr}.right{min-height:640px;border-left:0;border-top:2px solid var(--ink)}.iso-wrap{padding-top:10px}.visit-grid{grid-template-columns:1fr}.level-wrap{margin-top:24px}}
+@media(max-width:760px){nav,.cta.small{display:none}header{height:64px}.brand{font-size:25px}.brand b{width:31px;height:31px;font-size:18px;box-shadow:2px 2px 0 var(--ink)}.brand small{display:none}
+  h1{font-size:clamp(50px,13.5vw,82px)}.level .who{font-size:12.5px}.level .name{font-size:17.5px}.right{min-height:540px}#iso{width:min(100%,500px)}.iso-wrap{padding:4px 6px 0}
+  .visit{padding-top:54px}.info{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;transition-duration:.001ms!important}html{scroll-behavior:auto}.strip-track{animation:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="#top" aria-label="Storey — top"><b aria-hidden="true">S</b>Storey<small>Bellwether St Car Park, North Quay</small></a>
+  <nav aria-label="Primary"><a href="#levels">Levels</a><a href="#visit">Visit</a><a href="#visit">Access</a></nav>
+  <a class="cta small" href="#visit">Plan your climb <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+</header>
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="title">
+    <div class="left">
+      <p class="season"><strong>Holding Pattern</strong><span>4 April — 27 September 2026</span></p>
+      <h1 id="title">A gallery <span class="hl">that climbs.</span></h1>
+      <p class="lede">Storey occupies the old Bellwether Street car park on North Quay: four open decks, one continuous ramp, and no cars in sight. This spring, three artists take the building’s spiralling route as their exhibition — you climb from work to work, and the town opens up below you.</p>
+
+      <div class="level-wrap" id="levels">
+        <p class="level-hint"><span>Choose a level</span><span>Four decks, one route</span></p>
+        <div class="levels" role="group" aria-label="Choose a level of the exhibition">
+          <button class="level" type="button" data-level="1" aria-pressed="true"><span class="code">L1</span><span class="name">Load Bearing</span><span class="who">Ida Sorenson</span></button>
+          <button class="level" type="button" data-level="2" aria-pressed="false"><span class="code">L2</span><span class="name">Turning Circle</span><span class="who">Bram Teale</span></button>
+          <button class="level" type="button" data-level="3" aria-pressed="false"><span class="code">L3</span><span class="name">Low Beam</span><span class="who">Noor Haddad</span></button>
+          <button class="level" type="button" data-level="4" aria-pressed="false"><span class="code">L4</span><span class="name">Top Deck</span><span class="who">Sorenson &amp; Haddad</span></button>
+        </div>
+        <div class="level-detail" id="levelDetail" aria-live="polite">
+          <div class="meta" id="levelMeta">Level 1 · Ida Sorenson · Salvaged concrete, rebar, textiles · 2026</div>
+          <p id="levelDesc">Twelve columns rescued from a demolished car park are stacked, wrapped and leaned against the first deck. The building holds them up; they hold each other up.</p>
+        </div>
+        <div class="hero-links">
+          <a class="cta" href="#visit">Plan your climb <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+          <a class="textlink" href="#visit">Wednesday to Sunday, 11:00–20:00</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="right-top"><span>Bellwether Street Car Park · North Quay</span><span>Levels 1–4</span></div>
+      <div class="iso-wrap">
+        <svg id="iso" viewBox="0 0 620 640" role="img" aria-label="Isometric drawing of the four-deck Storey gallery. Level 1 is highlighted and the lift is at Level 1." xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
+      <div class="right-bottom"><span><b>No cars.</b> One ramp, four decks of art.</span><span>Lift to all levels · step-free</span></div>
+    </div>
+  </section>
+
+  <div class="strip" aria-label="Storey at a glance">
+    <div class="strip-track">
+      <div><span>No cars</span><i></i><span>Four decks</span><i></i><span>One ramp</span><i></i><span>Holding Pattern · 4 April — 27 September 2026</span><i></i><span>Open Wednesday to Sunday · 11:00–20:00</span><i></i><span>Last lift up at 19:15</span><i></i></div>
+      <div aria-hidden="true"><span>No cars</span><i></i><span>Four decks</span><i></i><span>One ramp</span><i></i><span>Holding Pattern · 4 April — 27 September 2026</span><i></i><span>Open Wednesday to Sunday · 11:00–20:00</span><i></i><span>Last lift up at 19:15</span><i></i></div>
+    </div>
+  </div>
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="visit-grid">
+        <div>
+          <h2 id="visit-title">Start at the bottom.<br /><span>Leave by the roof.</span></h2>
+          <p>There is one route through Holding Pattern: take the ramp up, or the lift if you would rather skip a deck. Each level has a work made for it, and the fourth is open to the sky. Allow an hour; stay for the light over the harbour.</p>
+          <p>Storey is at Bellwether Street Car Park, North Quay, Weymouth Quay (fictional). Tickets are pay-what-you-can; suggested £8, under-18s free. The lift, accessible WC and quiet bench are on every second deck.</p>
+        </div>
+        <dl class="info">
+          <div><dt>Opening hours</dt><dd>Wednesday to Sunday, 11:00–20:00. Closed Mondays and Tuesdays. Last lift up at 19:15.</dd></div>
+          <div><dt>Getting here</dt><dd>Eight minutes on foot from North Quay station. Bus 9 stops at Bellwether Street.</dd></div>
+          <div><dt>Access</dt><dd>Step-free lift to all four decks, accessible WC on Levels 1 and 3, and a quiet hour every Thursday at 11:00.</dd></div>
+          <div><dt>Weather</dt><dd>The top deck is open to the sky. Umbrellas and blankets are free to borrow from the Level 1 desk.</dd></div>
+          <p class="info-note">Concept 3 of 3 — not selected. Storey is a fictional gallery; all artists and places are invented for this design study.</p>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><span>STOREY — Bellwether Street Car Park, North Quay. A fictional gallery.</span><span><a href="../concept-1/index.html">Back to Concept 1: Deep End →</a></span></footer>
+
+<script>
+(function(){
+  var levels={
+    1:{name:'Load Bearing',who:'Ida Sorenson',meta:'Level 1 · Ida Sorenson · Salvaged concrete, rebar, textiles · 2026',desc:'Twelve columns rescued from a demolished car park are stacked, wrapped and leaned against the first deck. The building holds them up; they hold each other up.'},
+    2:{name:'Turning Circle',who:'Bram Teale',meta:'Level 2 · Bram Teale · Paint, road markings, motor · 2026',desc:'A full 360-degree skid mark painted in cobalt and yellow around the second deck, as if someone left in a hurry and never came back.'},
+    3:{name:'Low Beam',who:'Noor Haddad',meta:'Level 3 · Noor Haddad · Steel, fluorescent light, mirror · 2026',desc:'Head-height steel beams force a slow walk across the third floor. Mirrors on the ceiling show you everyone else doing exactly the same.'},
+    4:{name:'Top Deck',who:'Ida Sorenson & Noor Haddad',meta:'Level 4 · Sorenson & Haddad · Open air, wind, tuned brass · 2026',desc:'Nothing up here but weather, a brass railing tuned to the harbour wind, and the best view in North Quay.'}
+  };
+  var ys={1:484,2:386,3:288,4:190}, cx=346, hw=196, hh=98, topY=164, liftX=48, liftW=58;
+  var svg=document.getElementById('iso');
+  var NS='http://www.w3.org/2000/svg';
+  function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e;}
+  function poly(c,y,off){
+    off=off||0;
+    return (cx-hw)+','+(y+off)+' '+cx+','+(y-hh+off)+' '+(cx+hw)+','+(y+off)+' '+cx+','+(y+hh+off);
+  }
+  // lift shaft
+  svg.appendChild(el('rect',{x:liftX-8,y:topY,width:liftW+16,height:ys[1]+58-topY,fill:'#0f259f',stroke:'#131516','stroke-width':3}));
+  svg.appendChild(el('rect',{x:liftX,y:topY+8,width:liftW,height:ys[1]+42-topY,fill:'none',stroke:'rgba(247,243,232,.35)','stroke-width':2}));
+  svg.appendChild(el('line',{x1:liftX+liftW/2,y1:topY+10,x2:liftX+liftW/2,y2:ys[1]+42,stroke:'rgba(247,243,232,.45)','stroke-width':2,'stroke-dasharray':'6 8'}));
+  // ramps between levels (drawn before slabs so ends tuck underneath)
+  var rampG=el('g',{fill:'none'});
+  for(var i=1;i<=3;i++){
+    var yl=ys[i], yu=ys[i+1];
+    var d='M '+(cx+hw-22)+' '+(yl-10)+' C '+(cx+hw+92)+' '+(yl-46)+' '+(cx+hw+92)+' '+(yu+46)+' '+(cx+hw-22)+' '+(yu-10);
+    rampG.appendChild(el('path',{d:d,stroke:'#131516','stroke-width':22,'stroke-linecap':'round'}));
+    rampG.appendChild(el('path',{d:d,stroke:'#e8e3d6','stroke-width':15,'stroke-linecap':'round'}));
+    rampG.appendChild(el('path',{d:d,stroke:'#131516','stroke-width':2,'stroke-dasharray':'7 8',opacity:.7}));
+  }
+  // exit ramp to roof
+  var exit='M '+(cx+hw-22)+' '+(ys[4]-10)+' C '+(cx+hw+72)+' '+(ys[4]-42)+' '+(cx+hw+72)+' '+(ys[4]-112)+' '+(cx+hw-40)+' '+(ys[4]-130);
+  rampG.appendChild(el('path',{d:exit,stroke:'#131516','stroke-width':22,'stroke-linecap':'round'}));
+  rampG.appendChild(el('path',{d:exit,stroke:'#ffd400','stroke-width':15,'stroke-linecap':'round'}));
+  svg.appendChild(rampG);
+  // columns between decks
+  [cx-hw+18,cx+hw-18,cx].forEach(function(px){
+    svg.appendChild(el('line',{x1:px,y1:ys[4]+(px===cx?hh-14:10),x2:px,y2:ys[1]+(px===cx?hh-14:10),stroke:'rgba(19,21,22,.55)','stroke-width':5}));
+  });
+  // decks
+  var floorG={};
+  for(var l=1;l<=4;l++){
+    var g=el('g',{class:'deck','data-deck':l});
+    g.appendChild(el('polygon',{points:poly(cx,ys[l],18),fill:'#0b1c8c',stroke:'#131516','stroke-width':3}));
+    g.appendChild(el('polygon',{points:poly(cx,ys[l],0),fill:'#e8e3d6',stroke:'#131516','stroke-width':3.5,class:'slab'}));
+    // bay markings
+    for(var k=-2;k<=2;k++){
+      var t=k/6;
+      g.appendChild(el('line',{x1:cx+t*hw*0.86,y1:ys[l]+hh*0.42-t*hh*0.42,x2:cx+t*hw*0.86+hh*0.32,y2:ys[l]+hh*0.42-t*hh*0.42+hh*0.32,stroke:'#131516','stroke-width':2.5,opacity:.38,class:'bay'}));
+    }
+    var label=el('text',{x:cx-hw+22,y:ys[l]+5,'font-family':'Familjen Grotesk, Arial, sans-serif','font-weight':700,'font-size':22,'letter-spacing':'-0.5',fill:'#131516',class:'deck-label'});
+    label.textContent='L'+l;
+    g.appendChild(label);
+    svg.appendChild(g);
+    floorG[l]=g;
+  }
+  // lift cab
+  var lift=el('g',{id:'lift'});
+  lift.appendChild(el('rect',{x:liftX,y:-31,width:liftW,height:62,rx:2,fill:'#ffd400',stroke:'#131516','stroke-width':3.5}));
+  lift.appendChild(el('line',{x1:liftX+liftW/2,y1:-29,x2:liftX+liftW/2,y2:29,stroke:'#131516','stroke-width':2.5}));
+  lift.appendChild(el('path',{d:'M '+(liftX+liftW/2-8)+' -8 L '+(liftX+liftW/2)+' -18 L '+(liftX+liftW/2+8)+' -8 Z',fill:'#131516'}));
+  lift.appendChild(el('path',{d:'M '+(liftX+liftW/2-8)+' 8 L '+(liftX+liftW/2)+' 18 L '+(liftX+liftW/2+8)+' 8 Z',fill:'#131516'}));
+  svg.appendChild(lift);
+  // caption under drawing
+  var cap=el('text',{x:liftX+liftW/2,y:ys[1]+84,'text-anchor':'middle','font-family':'Familjen Grotesk, Arial, sans-serif','font-weight':700,'font-size':13,'letter-spacing':'1.6',fill:'#f7f3e8'});
+  cap.textContent='LIFT';
+  svg.appendChild(cap);
+
+  var buttons=document.querySelectorAll('.level'),detail=document.getElementById('levelDetail'),meta=document.getElementById('levelMeta'),desc=document.getElementById('levelDesc'),iso=document.getElementById('iso');
+  function setLevel(n){
+    n=Number(n);var d=levels[n];
+    buttons.forEach(function(b){b.setAttribute('aria-pressed',String(Number(b.dataset.level)===n));});
+    for(var l=1;l<=4;l++){
+      var g=floorG[l],active=l===n;
+      g.querySelector('.slab').setAttribute('fill',active?'#ffd400':'#e8e3d6');
+      g.querySelectorAll('.bay').forEach(function(b){b.setAttribute('stroke',active?'#131516':'#131516');b.setAttribute('opacity',active?0.62:0.32);});
+      g.querySelector('.deck-label').setAttribute('font-size',active?27:22);
+      g.style.opacity=active?1:0.9;
+    }
+    lift.style.transition='transform .6s cubic-bezier(.2,.7,.2,1)';
+    lift.setAttribute('transform','translate(0,'+ys[n]+')');
+    meta.textContent=d.meta;desc.textContent=d.desc;
+    detail.classList.remove('swap');void detail.offsetWidth;detail.classList.add('swap');
+    iso.setAttribute('aria-label','Isometric drawing of the four-deck Storey gallery. Level '+n+' ('+d.name+') is highlighted and the lift is at Level '+n+'.');
+  }
+  buttons.forEach(function(b){b.addEventListener('click',function(){setLevel(b.dataset.level);});});
+  setLevel(1);
+})();
+</script>
+</body>
+</html>

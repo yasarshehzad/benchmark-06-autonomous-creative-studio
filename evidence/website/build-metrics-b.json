@@ -1,0 +1,38 @@
+{
+  "built_utc": "2026-12-17T18:39:04.142Z",
+  "files": {
+    "projects/website/stage-b/prototype/dist/app.js": {
+      "bytes": 14021,
+      "gzip": 5920,
+      "entryPoint": "projects/website/stage-b/prototype/src/app.js",
+      "imports": [],
+      "dynamicImports": [
+        "projects/website/stage-b/prototype/dist/lido.js"
+      ]
+    },
+    "projects/website/stage-b/prototype/dist/lido.js": {
+      "bytes": 641991,
+      "gzip": 168213,
+      "entryPoint": "projects/website/stage-b/prototype/src/lido.js",
+      "imports": [],
+      "dynamicImports": []
+    }
+  },
+  "initial": {
+    "files": [
+      "projects/website/stage-b/prototype/dist/app.js"
+    ],
+    "raw": 14021,
+    "gzip": 5920
+  },
+  "lido": {
+    "files": [
+      "projects/website/stage-b/prototype/dist/lido.js"
+    ],
+    "raw": 641991,
+    "gzip": 168213,
+    "sharedWithInitial": []
+  },
+  "totalJsGzip": 174133,
+  "copyDefaultsGzip": 2904
+}

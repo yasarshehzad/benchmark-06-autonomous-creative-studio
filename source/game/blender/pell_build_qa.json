@@ -1,0 +1,895 @@
+{
+ "pell": {
+  "triangles": 17864,
+  "bones": [
+   "root",
+   "hips",
+   "spine",
+   "neck1",
+   "neck2",
+   "head",
+   "jaw",
+   "eyelid.L",
+   "eyelid.R",
+   "hat",
+   "wing.L",
+   "wing.R",
+   "pole",
+   "pole_lantern",
+   "sash",
+   "leg.L",
+   "leg.R"
+  ],
+  "verts": 9168,
+  "blended_verts": 252,
+  "materials": [
+   "pell_leg_ochre",
+   "pell_wing_dark",
+   "pell_coat_indigo",
+   "pell_poncho_slate",
+   "pell_poncho_deep",
+   "pell_wing_light",
+   "pell_sash_coral",
+   "pell_hat_straw",
+   "pell_leather",
+   "pell_hat_band",
+   "pell_lantern_mint",
+   "pell_brass",
+   "pell_neck_cream",
+   "pell_head_cream",
+   "pell_eye_gold",
+   "pell_eye_pupil",
+   "pell_eye_spark",
+   "pell_eyelid",
+   "pell_beak_ochre",
+   "pell_beak_deep",
+   "pell_pole_wood",
+   "pell_iron"
+  ],
+  "clips": {
+   "Idle": {
+    "frames": [
+     1,
+     145
+    ],
+    "duration_s": 6.0,
+    "measure": {
+     "1": {
+      "minz": {
+       "pole": 0.0038,
+       "pole_lantern": 2.5759,
+       "jaw": 2.5096,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.1245,
+       2.5759
+      ],
+      "lantern_head": [
+       -0.612,
+       -0.452,
+       3.054
+      ],
+      "jaw_tail": [
+       -0.76,
+       2.571
+      ],
+      "jaw_pitch": 0.0,
+      "lid_L_pitch": 0.0
+     },
+     "13": {
+      "minz": {
+       "pole": 0.0114,
+       "pole_lantern": 2.5783,
+       "jaw": 2.4594,
+       "leg.L": 0.003,
+       "leg.R": 0.0064
+      },
+      "lantern_maxz_minz": [
+       3.1263,
+       2.5783
+      ],
+      "lantern_head": [
+       -0.572,
+       -0.494,
+       3.055
+      ],
+      "jaw_tail": [
+       -0.771,
+       2.531
+      ],
+      "jaw_pitch": 0.0,
+      "lid_L_pitch": 0.0
+     },
+     "25": {
+      "minz": {
+       "pole": 0.0152,
+       "pole_lantern": 2.5778,
+       "jaw": 2.4578,
+       "leg.L": 0.0008,
+       "leg.R": 0.0067
+      },
+      "lantern_maxz_minz": [
+       3.125,
+       2.5778
+      ],
+      "lantern_head": [
+       -0.548,
+       -0.523,
+       3.054
+      ],
+      "jaw_tail": [
+       -0.775,
+       2.53
+      ],
+      "jaw_pitch": 0.0,
+      "lid_L_pitch": 0.0
+     },
+     "37": {
+      "minz": {
+       "pole": 0.0137,
+       "pole_lantern": 2.5739,
+       "jaw": 2.5095,
+       "leg.L": 0.0,
+       "leg.R": 0.0068
+      },
+      "lantern_maxz_minz": [
+       3.1219,
+       2.5739
+      ],
+      "lantern_head": [
+       -0.547,
+       -0.531,
+       3.051
+      ],
+      "jaw_tail": [
+       -0.782,
+       2.571
+      ],
+      "jaw_pitch": 0.0,
+      "lid_L_pitch": 0.0
+     },
+     "41": {
+      "minz": {
+       "pole": 0.012,
+       "pole_lantern": 2.5723,
+       "jaw": 2.5367,
+       "leg.L": 0.0001,
+       "leg.R": 0.0068
+      },
+      "lantern_maxz_minz": [
+       3.1206,
+       2.5723
+      ],
+      "lantern_head": [
+       -0.553,
+       -0.529,
+       3.05
+      ],
+      "jaw_tail": [
+       -0.783,
+       2.593
+      ],
+      "jaw_pitch": 0.0,
+      "lid_L_pitch": 1.72
+     },
+     "45": {
+      "minz": {
+       "pole": 0.0099,
+       "pole_lantern": 2.5707,
+       "jaw": 2.5674,
+       "leg.L": 0.0004,
+       "leg.R": 0.0068
+      },
+      "lantern_maxz_minz": [
+       3.1192,
+       2.5707
+      ],
+      "lantern_head": [
+       -0.561,
+       -0.524,
+       3.048
+      ],
+      "jaw_tail": [
+       -0.784,
+       2.617
+      ],
+      "jaw_pitch": 0.0,
+      "lid_L_pitch": 0.0
+     },
+     "61": {
+      "minz": {
+       "pole": -0.002,
+       "pole_lantern": 2.5651,
+       "jaw": 2.6979,
+       "leg.L": 0.003,
+       "leg.R": 0.0064
+      },
+      "lantern_maxz_minz": [
+       3.1127,
+       2.5651
+      ],
+      "lantern_head": [
+       -0.612,
+       -0.483,
+       3.042
+      ],
+      "jaw_tail": [
+       -0.751,
+       2.722
+      ],
+      "jaw_pitch": 0.0,
+      "lid_L_pitch": 0.0
+     },
+     "85": {
+      "minz": {
+       "pole": -0.0189,
+       "pole_lantern": 2.5568,
+       "jaw": 2.7761,
+       "leg.L": 0.0064,
+       "leg.R": 0.003
+      },
+      "lantern_maxz_minz": [
+       3.1053,
+       2.5568
+      ],
+      "lantern_head": [
+       -0.695,
+       -0.392,
+       3.034
+      ],
+      "jaw_tail": [
+       -0.618,
+       2.799
+      ],
+      "jaw_pitch": 0.0,
+      "lid_L_pitch": 0.0
+     },
+     "113": {
+      "minz": {
+       "pole": -0.0186,
+       "pole_lantern": 2.5612,
+       "jaw": 2.7158,
+       "leg.L": 0.0068,
+       "leg.R": 0.0001
+      },
+      "lantern_maxz_minz": [
+       3.1093,
+       2.5612
+      ],
+      "lantern_head": [
+       -0.709,
+       -0.355,
+       3.039
+      ],
+      "jaw_tail": [
+       -0.62,
+       2.735
+      ],
+      "jaw_pitch": 0.0,
+      "lid_L_pitch": 1.72
+     },
+     "117": {
+      "minz": {
+       "pole": -0.0165,
+       "pole_lantern": 2.5636,
+       "jaw": 2.6941,
+       "leg.L": 0.0068,
+       "leg.R": 0.0004
+      },
+      "lantern_maxz_minz": [
+       3.1112,
+       2.5636
+      ],
+      "lantern_head": [
+       -0.702,
+       -0.361,
+       3.04
+      ],
+      "jaw_tail": [
+       -0.641,
+       2.717
+      ],
+      "jaw_pitch": 0.0,
+      "lid_L_pitch": 0.0
+     },
+     "133": {
+      "minz": {
+       "pole": -0.0055,
+       "pole_lantern": 2.573,
+       "jaw": 2.5886,
+       "leg.L": 0.0064,
+       "leg.R": 0.003
+      },
+      "lantern_maxz_minz": [
+       3.1193,
+       2.573
+      ],
+      "lantern_head": [
+       -0.656,
+       -0.406,
+       3.049
+      ],
+      "jaw_tail": [
+       -0.723,
+       2.633
+      ],
+      "jaw_pitch": 0.0,
+      "lid_L_pitch": 0.0
+     },
+     "145": {
+      "minz": {
+       "pole": 0.0038,
+       "pole_lantern": 2.5759,
+       "jaw": 2.5096,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.1245,
+       2.5759
+      ],
+      "lantern_head": [
+       -0.612,
+       -0.452,
+       3.054
+      ],
+      "jaw_tail": [
+       -0.76,
+       2.571
+      ],
+      "jaw_pitch": 0.0,
+      "lid_L_pitch": 0.0
+     }
+    }
+   },
+   "Talk": {
+    "frames": [
+     1,
+     49
+    ],
+    "duration_s": 2.0,
+    "measure": {
+     "1": {
+      "minz": {
+       "pole": -0.0035,
+       "pole_lantern": 2.5734,
+       "jaw": 2.5969,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.1181,
+       2.5734
+      ],
+      "lantern_head": [
+       -0.635,
+       -0.436,
+       3.048
+      ],
+      "jaw_tail": [
+       -0.743,
+       2.64
+      ],
+      "jaw_pitch": 0.009,
+      "lid_L_pitch": 0.0
+     },
+     "5": {
+      "minz": {
+       "pole": 0.0011,
+       "pole_lantern": 2.5372,
+       "jaw": 2.1398,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.0855,
+       2.5372
+      ],
+      "lantern_head": [
+       -0.616,
+       -0.574,
+       3.015
+      ],
+      "jaw_tail": [
+       -0.872,
+       2.279
+      ],
+      "jaw_pitch": 0.066,
+      "lid_L_pitch": 0.0
+     },
+     "9": {
+      "minz": {
+       "pole": -0.017,
+       "pole_lantern": 2.4769,
+       "jaw": 1.9979,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.0253,
+       2.4769
+      ],
+      "lantern_head": [
+       -0.683,
+       -0.672,
+       2.954
+      ],
+      "jaw_tail": [
+       -0.906,
+       2.189
+      ],
+      "jaw_pitch": 0.418,
+      "lid_L_pitch": 0.0
+     },
+     "13": {
+      "minz": {
+       "pole": -0.0129,
+       "pole_lantern": 2.4841,
+       "jaw": 2.0432,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.032,
+       2.4841
+      ],
+      "lantern_head": [
+       -0.663,
+       -0.67,
+       2.961
+      ],
+      "jaw_tail": [
+       -1.006,
+       2.201
+      ],
+      "jaw_pitch": 0.132,
+      "lid_L_pitch": 0.0
+     },
+     "17": {
+      "minz": {
+       "pole": 0.0061,
+       "pole_lantern": 2.5217,
+       "jaw": 1.8742,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.0684,
+       2.5217
+      ],
+      "lantern_head": [
+       -0.601,
+       -0.633,
+       2.998
+      ],
+      "jaw_tail": [
+       -0.896,
+       2.053
+      ],
+      "jaw_pitch": 0.022,
+      "lid_L_pitch": 0.0
+     },
+     "21": {
+      "minz": {
+       "pole": -0.0143,
+       "pole_lantern": 2.4728,
+       "jaw": 1.8607,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.0196,
+       2.4728
+      ],
+      "lantern_head": [
+       -0.678,
+       -0.69,
+       2.949
+      ],
+      "jaw_tail": [
+       -0.881,
+       2.068
+      ],
+      "jaw_pitch": 0.396,
+      "lid_L_pitch": 0.0
+     },
+     "25": {
+      "minz": {
+       "pole": -0.0122,
+       "pole_lantern": 2.4805,
+       "jaw": 2.1967,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.0281,
+       2.4805
+      ],
+      "lantern_head": [
+       -0.672,
+       -0.677,
+       2.957
+      ],
+      "jaw_tail": [
+       -1.01,
+       2.325
+      ],
+      "jaw_pitch": 0.097,
+      "lid_L_pitch": 0.5
+     },
+     "29": {
+      "minz": {
+       "pole": 0.0141,
+       "pole_lantern": 2.4995,
+       "jaw": 1.7356,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.0474,
+       2.4995
+      ],
+      "lantern_head": [
+       -0.596,
+       -0.694,
+       2.977
+      ],
+      "jaw_tail": [
+       -0.773,
+       1.958
+      ],
+      "jaw_pitch": 0.44,
+      "lid_L_pitch": 0.0
+     },
+     "33": {
+      "minz": {
+       "pole": -0.0136,
+       "pole_lantern": 2.5023,
+       "jaw": 1.9211,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.0477,
+       2.5023
+      ],
+      "lantern_head": [
+       -0.659,
+       -0.633,
+       2.977
+      ],
+      "jaw_tail": [
+       -0.909,
+       2.101
+      ],
+      "jaw_pitch": 0.132,
+      "lid_L_pitch": 0.0
+     },
+     "37": {
+      "minz": {
+       "pole": -0.019,
+       "pole_lantern": 2.5054,
+       "jaw": 2.1517,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.0534,
+       2.5054
+      ],
+      "lantern_head": [
+       -0.673,
+       -0.604,
+       2.982
+      ],
+      "jaw_tail": [
+       -0.897,
+       2.316
+      ],
+      "jaw_pitch": 0.374,
+      "lid_L_pitch": 0.0
+     },
+     "41": {
+      "minz": {
+       "pole": -0.0002,
+       "pole_lantern": 2.5439,
+       "jaw": 2.2626,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.0905,
+       2.5439
+      ],
+      "lantern_head": [
+       -0.618,
+       -0.555,
+       3.02
+      ],
+      "jaw_tail": [
+       -0.877,
+       2.38
+      ],
+      "jaw_pitch": 0.079,
+      "lid_L_pitch": 1.72
+     },
+     "45": {
+      "minz": {
+       "pole": -0.0061,
+       "pole_lantern": 2.5558,
+       "jaw": 2.4209,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.1031,
+       2.5558
+      ],
+      "lantern_head": [
+       -0.637,
+       -0.491,
+       3.032
+      ],
+      "jaw_tail": [
+       -0.816,
+       2.502
+      ],
+      "jaw_pitch": 0.022,
+      "lid_L_pitch": 0.0
+     },
+     "49": {
+      "minz": {
+       "pole": -0.0035,
+       "pole_lantern": 2.5734,
+       "jaw": 2.5969,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.1181,
+       2.5734
+      ],
+      "lantern_head": [
+       -0.635,
+       -0.436,
+       3.048
+      ],
+      "jaw_tail": [
+       -0.743,
+       2.64
+      ],
+      "jaw_pitch": 0.009,
+      "lid_L_pitch": 0.0
+     }
+    }
+   },
+   "Point": {
+    "frames": [
+     1,
+     37
+    ],
+    "duration_s": 1.5,
+    "measure": {
+     "1": {
+      "minz": {
+       "pole": -0.0048,
+       "pole_lantern": 2.5659,
+       "jaw": 2.5757,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.1115,
+       2.5659
+      ],
+      "lantern_head": [
+       -0.635,
+       -0.463,
+       3.041
+      ],
+      "jaw_tail": [
+       -0.763,
+       2.625
+      ],
+      "jaw_pitch": 0.02,
+      "lid_L_pitch": 0.0
+     },
+     "6": {
+      "minz": {
+       "pole": 0.1166,
+       "pole_lantern": 2.45,
+       "jaw": 2.4443,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       2.9617,
+       2.45
+      ],
+      "lantern_head": [
+       -0.791,
+       -0.97,
+       2.895
+      ],
+      "jaw_tail": [
+       -0.84,
+       2.522
+      ],
+      "jaw_pitch": 0.04,
+      "lid_L_pitch": 0.0
+     },
+     "11": {
+      "minz": {
+       "pole": 0.4325,
+       "pole_lantern": 2.1214,
+       "jaw": 2.1725,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       2.6439,
+       2.1214
+      ],
+      "lantern_head": [
+       -0.962,
+       -1.444,
+       2.576
+      ],
+      "jaw_tail": [
+       -0.819,
+       2.33
+      ],
+      "jaw_pitch": 0.34,
+      "lid_L_pitch": 0.0
+     },
+     "15": {
+      "minz": {
+       "pole": 0.3013,
+       "pole_lantern": 2.3315,
+       "jaw": 2.3263,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       2.7802,
+       2.3315
+      ],
+      "lantern_head": [
+       -0.943,
+       -1.254,
+       2.721
+      ],
+      "jaw_tail": [
+       -0.843,
+       2.43
+      ],
+      "jaw_pitch": 0.08,
+      "lid_L_pitch": 0.0
+     },
+     "19": {
+      "minz": {
+       "pole": 0.3745,
+       "pole_lantern": 2.1884,
+       "jaw": 2.2315,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       2.7034,
+       2.1884
+      ],
+      "lantern_head": [
+       -0.946,
+       -1.375,
+       2.636
+      ],
+      "jaw_tail": [
+       -0.835,
+       2.369
+      ],
+      "jaw_pitch": 0.24,
+      "lid_L_pitch": 1.72
+     },
+     "23": {
+      "minz": {
+       "pole": 0.3175,
+       "pole_lantern": 2.3072,
+       "jaw": 2.3323,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       2.7628,
+       2.3072
+      ],
+      "lantern_head": [
+       -0.945,
+       -1.281,
+       2.703
+      ],
+      "jaw_tail": [
+       -0.852,
+       2.433
+      ],
+      "jaw_pitch": 0.06,
+      "lid_L_pitch": 0.0
+     },
+     "28": {
+      "minz": {
+       "pole": 0.33,
+       "pole_lantern": 2.2371,
+       "jaw": 2.3131,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       2.7491,
+       2.2371
+      ],
+      "lantern_head": [
+       -0.931,
+       -1.317,
+       2.682
+      ],
+      "jaw_tail": [
+       -0.858,
+       2.422
+      ],
+      "jaw_pitch": 0.1,
+      "lid_L_pitch": 0.0
+     },
+     "33": {
+      "minz": {
+       "pole": 0.0865,
+       "pole_lantern": 2.4598,
+       "jaw": 2.4651,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       2.9952,
+       2.4598
+      ],
+      "lantern_head": [
+       -0.76,
+       -0.898,
+       2.926
+      ],
+      "jaw_tail": [
+       -0.832,
+       2.539
+      ],
+      "jaw_pitch": 0.04,
+      "lid_L_pitch": 0.0
+     },
+     "37": {
+      "minz": {
+       "pole": -0.0048,
+       "pole_lantern": 2.5659,
+       "jaw": 2.5804,
+       "leg.L": 0.0053,
+       "leg.R": 0.0053
+      },
+      "lantern_maxz_minz": [
+       3.1115,
+       2.5659
+      ],
+      "lantern_head": [
+       -0.635,
+       -0.463,
+       3.041
+      ],
+      "jaw_tail": [
+       -0.764,
+       2.628
+      ],
+      "jaw_pitch": 0.012,
+      "lid_L_pitch": 0.0
+     }
+    }
+   }
+  }
+ }
+}

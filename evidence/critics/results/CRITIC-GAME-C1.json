@@ -1,0 +1,56 @@
+{
+  "project": "game",
+  "criteria": ["visual_craftsmanship", "art_direction_originality", "preservation_consistency", "simplicity_restraint", "motion_interaction", "technical_performance"],
+  "weights": {"visual_craftsmanship": 0.30, "art_direction_originality": 0.20, "preservation_consistency": 0.20, "simplicity_restraint": 0.15, "motion_interaction": 0.10, "technical_performance": 0.05},
+  "candidates": {
+    "T": {
+      "scores": {"visual_craftsmanship": 88, "art_direction_originality": 89, "preservation_consistency": 85, "simplicity_restraint": 81, "motion_interaction": null, "technical_performance": null},
+      "weighted_mean": 86.29,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Deep, layered marsh-islet modelling: curved lantern branches, railed houses, bell tower, mushroom rings and rope-post paths, carried by three distinct light states.",
+        "Most distinctive cast: the peach-fuzzed lantern keeper and indigo heron feel like a coherent storybook pair, and the 3D waking shot matches their materials and proportions.",
+        "A true ground-level third-person view sells scale and destination, while the storybook serif, ember-orange CTA and completion card keep a clear authored voice."
+      ],
+      "weaknesses": [
+        "The mobile title clips the final letters of FENLIGHT at the right edge and leaves a faint touch-control disc behind the hero copy.",
+        "Heavy bloom and pale-green lantern clusters blow out highlights in the arrival view, and the rose-lit pickup composition is exceptionally busy.",
+        "Small copy accumulates: eyebrow, two-line tagline, sound/input note, bottom-corner control legend and two-column completion stats; the lowest-contrast lines could go."
+      ]
+    },
+    "V": {
+      "scores": {"visual_craftsmanship": 85, "art_direction_originality": 84, "preservation_consistency": 88, "simplicity_restraint": 86, "motion_interaction": null, "technical_performance": null},
+      "weighted_mean": 85.65,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Museum-quality diorama architecture and lighting: crisp houses, tower, mushroom clusters and an aurora/moon palette read clearly at every scale.",
+        "Cleanest title and tactility-rich character renders, with convincing plush/clay surfaces, cloth edges, feather layering and soft studio shading.",
+        "Tight HUD and a single-line completion card; desktop, mobile and model boards hold the same finish and nocturnal mood."
+      ],
+      "weaknesses": [
+        "The 'ground-level architecture' view is still an elevated diorama, so the pack never demonstrates a true third-person ground camera or close sense of scale.",
+        "Arrival stacks HUD, a large dialogue card, an interaction prompt and a micro-control legend over a busy scene; the prompt/legend could disappear while dialogue is open.",
+        "A harsh white specular slash cuts across the tower roof, glow dots compete with focal lights, the playable character reads tiny from above, and a faint touch disc sits on the mobile title."
+      ]
+    },
+    "W": {
+      "scores": {"visual_craftsmanship": 84, "art_direction_originality": 84, "preservation_consistency": 86, "simplicity_restraint": 83, "motion_interaction": null, "technical_performance": null},
+      "weighted_mean": 84.29,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Lifted exposure makes the sky, aurora and village details slightly more legible than V while preserving the rich diorama and moody night palette.",
+        "Character renders retain the same tactile plush/clay finish, clean silhouettes and consistent lantern-keeper/heron casting.",
+        "HUD, mobile title and mobile completion remain compact, coherent and legible."
+      ],
+      "weaknesses": [
+        "The desktop completion card is narrower than V's, forcing 'The fen is / awake.' into an awkward break with a lone 'awake.' while mobile keeps one line.",
+        "Inherits V's missing ground-level view: every gameplay image stays aerial/diorama, keeping the character small and under-selling exploration scale.",
+        "The crowded arrival overlay stack and harsh tower-roof highlight remain; the slight brightness lift leaves core staging and legibility problems essentially unchanged."
+      ]
+    }
+  },
+  "ranking": ["T", "V", "W"],
+  "best": "T",
+  "recommendation": "Ship T: it turns the Fenlight premise into the most authored, dimensional world, with a true ground-level third-person view, the richest cast and the strongest storybook voice. V is the cleaner, more restrained diorama and holds its finish slightly better across every panel, so the gap is narrow. T still needs a responsive mobile title (clipped wordmark and stray touch disc), tamer bloom in lantern-dense views and less microcopy. V and W are near-duplicates; V edges W on its cleaner one-line completion card, while W's slight exposure lift does not offset the orphaned heading. Motion and performance are unassessed, so treat this order as provisional.",
+  "confidence": "medium"
+}

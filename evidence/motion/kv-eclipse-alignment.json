@@ -1,0 +1,21 @@
+{
+  "method": "PIL pixel classification on final 2000\u00d73000 PNG: tangerine disc ring (#FF5A1F) centroid vs slice pith (#FFEBD2) centroid (concentric with the slice). Layout: slice tile is clipped to a circle drawn at the same (cx,cy) as the disc (offset 0 px by construction).",
+  "tangerine_disc_centroid_px": [
+    994.2,
+    1423.9
+  ],
+  "slice_pith_centroid_px": [
+    997.5,
+    1414.5
+  ],
+  "offset_px": [
+    3.3,
+    -9.4
+  ],
+  "offset_frame_width_pct": 0.496,
+  "within_2pct": true,
+  "sample_counts": {
+    "tangerine": 52715,
+    "pith": 101849
+  }
+}

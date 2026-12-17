@@ -1,0 +1,162 @@
+<!doctype html>
+<!--
+  CONCEPT 1 — DEEP END
+  Direction: "Sun-bleached Lido Maximalism" — a drained seaside lido as gallery.
+  Identity: invented (Deep End, Jubilee Lido, Marchwater; exhibition Dry Spell; four fictional artists).
+  This is the concept selected and expanded into /prototype.
+  Type: Bricolage Grotesque (display) + Instrument Serif Italic (accent) + Instrument Sans (text).
+  Palette: coral #F55334, pool teal #1AA8A9, cream #FFF1D6, ink #082A2E, butter #FFC857.
+  Composition: warm coral field; giant grotesque headline broken by an italic cream word; arch-topped 3D render;
+               oversized cream sun disc straddling the seam. Interaction: sun disc parallax, live marquee, hover lifts.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23082a2e'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ffc857'/%3E%3C/svg%3E" />
+<title>Deep End — Dry Spell (Concept 1: Lido Maximalism)</title>
+<meta name="description" content="Concept 1, Deep End: a sun-bleached lido identity for a fictional gallery in Marchwater. Selected direction." />
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url("../_fonts/BricolageGrotesque-latin-var.woff2") format("woff2-variations");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("../_fonts/InstrumentSerif-Regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("../_fonts/InstrumentSerif-Italic.woff2") format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("../_fonts/InstrumentSans-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("../_fonts/InstrumentSans-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("../_fonts/InstrumentSans-600.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{--ink:#082a2e;--coral:#f55334;--cream:#fff1d6;--paper:#f6e9d2;--aqua:#1aa8a9;--butter:#ffc857;--disp:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;--serif:"Instrument Serif",Georgia,serif;--body:"Instrument Sans","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img,svg{display:block;max-width:100%}h1,h2,p,figure{margin:0}
+:focus-visible{outline:3px solid var(--cream);outline-offset:3px;box-shadow:0 0 0 6px var(--ink);border-radius:5px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--cream);padding:10px 16px;border-radius:8px;z-index:99}.skip:focus{left:8px}
+.wrap{width:100%;max-width:1440px;margin:0 auto}
+header{position:sticky;top:0;z-index:50;height:76px;display:flex;align-items:center;gap:28px;padding:0 clamp(20px,4.4vw,64px);background:var(--paper);border-bottom:1.5px solid var(--ink)}
+.brand{display:inline-flex;align-items:baseline;font-family:var(--disp);font-weight:800;font-size:31px;line-height:1;letter-spacing:-.05em;font-variation-settings:"wdth" 96}
+.brand em{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.24em;letter-spacing:-.025em;margin-left:.03em;transform:translateY(.045em);display:inline-block}
+.brand i{width:9px;height:9px;border-radius:50%;background:var(--coral);margin-left:7px;align-self:center}
+nav{margin-left:auto;display:flex;gap:clamp(16px,2.2vw,34px);font-weight:500;font-size:16px}
+nav a{position:relative;padding:6px 0}nav a::after{content:"";position:absolute;left:0;right:0;bottom:1px;height:2px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .28s cubic-bezier(.2,.7,.2,1)}nav a:hover::after,nav a:focus-visible::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:15px 20px;border:1.5px solid var(--ink);border-radius:9px;background:var(--ink);color:var(--cream);font-family:var(--disp);font-weight:600;font-size:16px;line-height:1;white-space:nowrap;transition:transform .25s cubic-bezier(.2,.7,.2,1),background .25s}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn:hover{transform:translateY(-2px);background:#0f3a3f}.btn.small{padding:11px 15px;font-size:14.5px}.btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:var(--cream)}
+.hero{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,.87fr);min-height:calc(100svh - 76px);background:var(--coral);overflow:hidden;position:relative;isolation:isolate}
+.copy{display:flex;flex-direction:column;padding:clamp(24px,3vw,44px) clamp(24px,3vw,48px) clamp(20px,2.4vw,32px) clamp(24px,4.8vw,76px);z-index:3;min-width:0}
+.season{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;padding-bottom:15px;border-bottom:1.5px solid var(--ink);font-size:16.5px;font-weight:500}
+.season strong{font-family:var(--disp);font-weight:800;font-size:20px;letter-spacing:-.025em}
+.head{margin-top:auto;padding-top:30px}
+h1{font-family:var(--disp);font-weight:800;font-size:clamp(64px,9.6vw,156px);font-variation-settings:"wdth" 93;line-height:.81;letter-spacing:-.062em}
+h1 span{display:block;white-space:nowrap}
+h1 em{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.2em;line-height:.6;letter-spacing:-.03em;color:var(--cream);display:inline-block;transform:translateY(.04em);margin-left:.012em}
+.lede{margin-top:clamp(24px,2.6vw,34px);max-width:42ch;font-size:clamp(18px,1.42vw,22px);line-height:1.38;font-weight:500;letter-spacing:-.008em}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(22px,2.4vw,30px)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;margin-top:auto;padding-top:16px;font-size:15px;font-weight:600}
+.stage{position:relative;display:flex;padding:clamp(18px,2vw,30px) clamp(18px,2.4vw,36px) clamp(18px,2vw,30px) clamp(4px,1vw,16px);z-index:2;min-width:0}
+.sun{position:absolute;z-index:0;top:clamp(28px,4.6vw,72px);left:clamp(-150px,-7.6vw,-66px);width:clamp(220px,22vw,340px);aspect-ratio:1;border-radius:50%;background:var(--cream);translate:var(--sx,0px) var(--sy,0px);transition:translate .5s cubic-bezier(.2,.7,.2,1);animation:sunIn 1s cubic-bezier(.2,.7,.2,1) both .35s}
+.arch{position:relative;z-index:1;flex:1;min-height:540px;border-radius:999px 999px 20px 20px/38% 38% 20px 20px;overflow:hidden;background:var(--aqua);box-shadow:0 38px 64px -38px rgba(8,42,46,.62);animation:archIn 1s cubic-bezier(.2,.7,.2,1) both .05s}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,32,36,.68),rgba(5,32,36,.1) 26%,transparent 42%);pointer-events:none}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:52% 44%;animation:imgIn 1.8s cubic-bezier(.2,.7,.2,1) both .05s}
+.cap{position:absolute;z-index:2;left:clamp(28px,3.4vw,54px);bottom:clamp(34px,3.8vw,54px);color:var(--cream);font-size:14px;font-weight:600;line-height:1.3;max-width:200px;text-shadow:0 1px 14px rgba(3,25,28,.55)}
+.cap span{display:block;font-family:var(--serif);font-style:italic;font-size:29px;line-height:1;margin-bottom:3px}
+@keyframes archIn{from{opacity:0;transform:translateY(30px) scale(.982)}to{opacity:1;transform:none}}
+@keyframes imgIn{from{transform:scale(1.1)}to{transform:scale(1.02)}}
+@keyframes sunIn{from{opacity:0;transform:scale(.82)}to{opacity:1;transform:none}}
+.ticker{background:var(--ink);color:var(--cream);overflow:hidden;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.tick{display:flex;width:max-content;animation:tick 38s linear infinite}
+.tick div{display:flex;align-items:center;gap:26px;padding:15px 26px;font-family:var(--disp);font-weight:600;font-size:15px;letter-spacing:.045em;text-transform:uppercase;white-space:nowrap}
+.tick i{width:8px;height:8px;border-radius:50%;background:var(--coral)}
+@keyframes tick{to{transform:translateX(-50%)}}
+.statement{background:var(--ink);color:var(--cream);padding:clamp(64px,8vw,120px) clamp(20px,4.4vw,64px);position:relative;overflow:hidden}
+.statement::before{content:"";position:absolute;width:44vw;aspect-ratio:1;border-radius:50%;border:1.5px solid rgba(255,241,214,.09);right:-14vw;top:-16vw}
+.st-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,80px);align-items:end;position:relative}
+.st-grid h2{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(42px,5.6vw,88px);line-height:.98;letter-spacing:-.018em;color:var(--butter);max-width:15ch}
+.st-grid h2 strong{font-family:var(--disp);font-style:normal;font-weight:800;color:var(--cream);letter-spacing:-.05em}
+.st-copy p{font-size:18px;line-height:1.55;color:rgba(255,241,214,.84);max-width:46ch}.st-copy p+p{margin-top:14px}.st-copy .btn{margin-top:26px;background:var(--cream);color:var(--ink);border-color:var(--cream)}.st-copy .btn:hover{background:var(--butter);border-color:var(--butter)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:clamp(44px,5vw,72px);border-top:1px solid rgba(255,241,214,.25);position:relative}
+.facts div{padding:16px 0;border-bottom:1px solid rgba(255,241,214,.15)}.facts dt{font-size:13.5px;font-weight:600;color:rgba(255,241,214,.6)}.facts dd{margin:5px 0 0;font-size:16.5px;font-weight:500;color:var(--cream)}
+footer{background:var(--coral);color:var(--ink);padding:26px clamp(20px,4.4vw,64px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;font-size:14.5px;font-weight:600}
+footer a{border-bottom:1.5px solid currentColor}
+@media(max-width:960px){nav,.btn.small{display:none}}
+@media(max-width:820px){
+  header{height:64px}.brand{font-size:27px}
+  .hero{grid-template-columns:1fr;min-height:0}.copy{padding:22px 20px 26px}.head{margin-top:26px;padding-top:0}
+  h1{font-size:clamp(66px,17.6vw,124px)}.lede{margin-top:22px}.foot{margin-top:28px;padding-top:14px}
+  .stage{height:clamp(420px,62vw,580px);padding:0 18px 18px}.arch{min-height:0;border-radius:999px 999px 18px 18px/36% 36% 18px 18px}.sun{top:16px;left:-26px;width:clamp(150px,27vw,230px)}.cap{left:28px;bottom:30px}
+  .st-grid{grid-template-columns:1fr}.facts{grid-template-columns:1fr}
+  .tick div{font-size:13px;padding:13px 20px;gap:20px}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;transition-duration:.001ms!important}html{scroll-behavior:auto}.tick{animation:none}.sun{translate:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="#top" aria-label="Deep End — top">Deep<em>End</em><i aria-hidden="true"></i></a>
+  <nav aria-label="Primary"><a href="#exhibition">Exhibition</a><a href="#exhibition">Works</a><a href="#visit">Visit</a></nav>
+  <a class="btn small" href="#visit">Plan a visit</a>
+</header>
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="title">
+    <div class="copy">
+      <p class="season"><strong>Dry Spell</strong><span>14 March — 30 August 2026</span></p>
+      <div class="head">
+        <h1 id="title"><span>The pool</span><span>is <em>empty.</em></span></h1>
+        <p class="lede">The afternoon is still here. This spring the Jubilee Lido drains for the season and fills with four new works made for its tiles, its echo and its particular light.</p>
+        <div class="actions">
+          <a class="btn" href="#exhibition">Explore Dry Spell <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.5v12M5 10.5l5 5 5-5"/></svg></a>
+          <a class="btn ghost" href="#visit">Plan a visit <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5"/></svg></a>
+        </div>
+      </div>
+      <div class="foot"><span>Jubilee Lido, Marchwater</span><span>Wed–Sun, 10–6</span></div>
+    </div>
+    <div class="stage">
+      <div class="sun" id="sun" aria-hidden="true"></div>
+      <figure class="arch">
+        <img src="../../prototype/assets/img/hero-lido.webp" width="1200" height="1500" alt="The drained Jubilee Lido in warm afternoon light: turquoise tiled basin, coral diving board, striped towels and a garland of floats above the pavilion." />
+      </figure>
+      <p class="cap"><span>Dry Spell</span>installed in the basin</p>
+    </div>
+  </section>
+  <div class="ticker" aria-label="Exhibition information">
+    <div class="tick">
+      <div><span>Dry Spell</span><i></i><span>14 March — 30 August 2026</span><i></i><span>Odile Marchetti</span><i></i><span>Tobias Fen</span><i></i><span>June Achterberg</span><i></i><span>Sami Okoro</span><i></i><span>Jubilee Lido, Marchwater</span><i></i><span>Open Wednesday to Sunday</span><i></i></div>
+      <div aria-hidden="true"><span>Dry Spell</span><i></i><span>14 March — 30 August 2026</span><i></i><span>Odile Marchetti</span><i></i><span>Tobias Fen</span><i></i><span>June Achterberg</span><i></i><span>Sami Okoro</span><i></i><span>Jubilee Lido, Marchwater</span><i></i><span>Open Wednesday to Sunday</span><i></i></div>
+    </div>
+  </div>
+  <section class="statement" id="exhibition" aria-labelledby="st-title">
+    <div class="wrap">
+      <div class="st-grid">
+        <h2 id="st-title"><strong>Dry Spell</strong> turns an empty pool into a slow room for looking.</h2>
+        <div class="st-copy">
+          <p>Built in 1936 and closed to swimmers when the harbour wall moved, the Jubilee Lido has been drained, swept and handed to four artists. Their works do not fill the pool so much as measure it: the drop of the steps, the length of a lane, the heat still held in tile at six in the evening.</p>
+          <p>Odile Marchetti’s glazed tide stops halfway down the shallow steps. Tobias Fen lifts a single lane rope into a garland above the pavilion. June Achterberg sets six glass lenses into the east wall, and Sami Okoro hangs oversized towels from the balconies like flags for a summer that has not arrived.</p>
+          <a class="btn" href="#visit">Step into the basin <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5"/></svg></a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>On view</dt><dd>14 March — 30 August 2026</dd></div>
+        <div><dt>Where</dt><dd>The drained basin, Jubilee Lido, Marchwater</dd></div>
+        <div><dt>Opening hours</dt><dd>Wednesday to Sunday, 10:00–18:00</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="statement" id="visit" aria-labelledby="v-title" style="background:var(--aqua);color:var(--ink);padding-top:clamp(48px,6vw,84px);padding-bottom:clamp(48px,6vw,84px)">
+    <div class="wrap" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px;position:relative">
+      <div><p style="font-family:var(--disp);font-weight:700;font-size:clamp(30px,3.4vw,52px);line-height:1;letter-spacing:-.045em;max-width:16ch">Come down the steps and look from the inside.</p></div>
+      <div style="max-width:44ch;font-size:17.5px;line-height:1.5;font-weight:500"><p>Jubilee Lido, Lower Promenade, Marchwater. Pay what you can; suggested £9, under-18s free. Step-free lift into the basin, quiet hour Sundays at ten.</p><p style="margin-top:8px;font-size:14px;opacity:.8">Concept 1 of 3 — selected direction. Deep End is a fictional gallery.</p></div>
+    </div>
+  </section>
+</main>
+<footer><span>© 2026 Deep End, Marchwater — a fictional gallery</span><span><a href="../concept-2/index.html">Next concept: Static →</a></span></footer>
+<script>
+(function(){
+  var hero=document.querySelector('.hero'), sun=document.getElementById('sun');
+  var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(hero&&sun&&fine&&!reduce){
+    hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();sun.style.setProperty('--sx',(((e.clientX-r.left)/r.width-.5)*26).toFixed(1)+'px');sun.style.setProperty('--sy',(((e.clientY-r.top)/r.height-.5)*16).toFixed(1)+'px');});
+    hero.addEventListener('pointerleave',function(){sun.style.setProperty('--sx','0px');sun.style.setProperty('--sy','0px');});
+  }
+})();
+</script>
+</body>
+</html>

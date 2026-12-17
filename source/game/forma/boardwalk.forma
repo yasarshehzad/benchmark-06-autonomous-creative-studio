@@ -1,0 +1,38 @@
+# FENLIGHT - Boardwalk bridge module (6 m span along Y, origin at deck surface)
+_plank = box(1.9, 0.30, 0.10) | bevel("all", 0.025, 1)
+inst(_plank, at=[(0,-2.82+i*0.36,0) for i in range(1,17)], group="boardwalk/planks")
+
+_beam = box(0.16, 5.95, 0.22) | move(0.72,0,-0.17)
+_beam2 = box(0.16, 5.95, 0.22) | move(-0.72,0,-0.17)
+_struct = _beam | add(_beam2) | mat("dock_timber", color=(0.17,0.12,0.09), roughness=0.88) | group("boardwalk/stringers")
+
+_post = box(0.24, 0.24, 2.6) | bevel("all", 0.03, 1)
+inst(_post, at=[(0.86,-2.7,-0.72),(0.86,2.7,-0.72),(-0.86,-2.7,-0.72),(-0.86,2.7,-0.72),(0.86,0,-0.72),(-0.86,0,-0.72)], group="boardwalk/pilings")
+
+_cap = box(0.32, 0.32, 0.10) | bevel("all", 0.02, 1)
+inst(_cap, at=[(0.86,-2.7,0.63),(0.86,2.7,0.63),(-0.86,-2.7,0.63),(-0.86,2.7,0.63),(0.86,0,0.63),(-0.86,0,0.63)], group="boardwalk/post_caps")
+
+_railpost = box(0.12, 0.12, 1.05) | bevel("all", 0.02, 1)
+inst(_railpost, at=[(0.86,-2.7,0.62),(0.86,-0.9,0.62),(0.86,0.9,0.62),(0.86,2.7,0.62),(-0.86,-2.7,0.62),(-0.86,-0.9,0.62),(-0.86,0.9,0.62),(-0.86,2.7,0.62)], group="boardwalk/railposts")
+
+# sagging rope handrails (two heights, both sides)
+_ropeA = tube(bezier([(0.86,-2.7,1.08),(0.86,-0.9,0.93),(0.86,0.9,0.93),(0.86,2.7,1.08)], 18), 0.045) | smooth(50)
+_ropeB = tube(bezier([(0.86,-2.7,0.72),(0.86,-0.9,0.58),(0.86,0.9,0.58),(0.86,2.7,0.72)], 18), 0.04) | smooth(50)
+_ropeC = tube(bezier([(-0.86,-2.7,1.08),(-0.86,-0.9,0.93),(-0.86,0.9,0.93),(-0.86,2.7,1.08)], 18), 0.045) | smooth(50)
+_ropeD = tube(bezier([(-0.86,-2.7,0.72),(-0.86,-0.9,0.58),(-0.86,0.9,0.58),(-0.86,2.7,0.72)], 18), 0.04) | smooth(50)
+rails = _ropeA | add(_ropeB) | add(_ropeC) | add(_ropeD) | mat("dock_rope", color=(0.62,0.50,0.32), roughness=0.95) | group("boardwalk/ropes")
+
+# two little post lanterns at the mid pilings
+_larm = box(0.07, 0.07, 0.42) | move(0.86,0,0.95)
+_lcap = cone(0.19, 0.07, 0.16, segs=8) | move(0.86,0,1.40) | smooth(20)
+_lbase = cyl(0.12, 0.06, segs=8) | move(0.86,0,1.05)
+_larm2 = _larm | mirror("x")
+_lcap2 = _lcap | mirror("x")
+_lbase2 = _lbase | mirror("x")
+lantern_frames = _larm | add(_larm2) | add(_lcap) | add(_lcap2) | add(_lbase) | add(_lbase2) | mat("dock_iron", color=(0.07,0.09,0.10), metallic=0.7, roughness=0.45) | group("boardwalk/lantern_frames")
+_gl = sphere(0.14, segs=12) | mat("glow_warm", color=(1.0,0.68,0.34), emissive=(1.0,0.5,0.16), roughness=0.25)
+inst(_gl, at=[(0.86,0,1.22),(-0.86,0,1.22)], group="boardwalk/lantern_glow")
+
+# weathered boards: moss strip along one edge
+_m = sphere(1.0, segs=12) | scale(0.35, 1.6, 0.05)
+inst(_m, at=[(0.72,1.8,0.06),(-0.7,-1.2,0.06)], group="boardwalk/moss")

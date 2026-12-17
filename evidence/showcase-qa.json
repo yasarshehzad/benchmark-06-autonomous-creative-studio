@@ -1,0 +1,189 @@
+{
+  "measured_utc": "2026-12-17T19:24:41.327Z",
+  "urlBase": "http://127.0.0.1:8806",
+  "pages": {
+    "/": {
+      "status": 200,
+      "title": "Benchmark 06 — The Autonomous Creative Studio",
+      "h1": 1,
+      "sw": 1440,
+      "iw": 1440,
+      "imgsBroken": 0,
+      "videos": 5,
+      "errors": [],
+      "badResponses": []
+    },
+    "/website/": {
+      "status": 200,
+      "title": "Deep End — Dry Spell at the Jubilee Lido",
+      "h1": 1,
+      "sw": 1440,
+      "iw": 1440,
+      "imgsBroken": 0,
+      "videos": 0,
+      "errors": [],
+      "badResponses": []
+    },
+    "/website/stage-a/prototype/": {
+      "status": 200,
+      "title": "Deep End — Dry Spell at the Jubilee Lido",
+      "h1": 1,
+      "sw": 1440,
+      "iw": 1440,
+      "imgsBroken": 0,
+      "videos": 0,
+      "errors": [],
+      "badResponses": []
+    },
+    "/website/stage-a/concepts/concept-2/index.html": {
+      "status": 200,
+      "title": "Static — Dead Air (Concept 2: Broadcast Brutalism)",
+      "h1": 1,
+      "sw": 1440,
+      "iw": 1440,
+      "imgsBroken": 0,
+      "videos": 0,
+      "errors": [],
+      "badResponses": []
+    },
+    "/game/": {
+      "status": 200,
+      "title": "Fenlight — Three lost lights. One sleeping bell.",
+      "h1": 1,
+      "sw": 1440,
+      "iw": 1440,
+      "imgsBroken": 0,
+      "videos": 0,
+      "errors": [],
+      "badResponses": []
+    },
+    "/game/stage-a/prototype/": {
+      "status": 200,
+      "title": "FENLIGHT — Wake the Belfry",
+      "h1": 1,
+      "sw": 1440,
+      "iw": 1440,
+      "imgsBroken": 0,
+      "videos": 0,
+      "errors": [],
+      "badResponses": []
+    },
+    "/motion/": {
+      "status": 200,
+      "title": "ORLA Aperitivo — The last light, poured. · Benchmark 06",
+      "h1": 1,
+      "sw": 1440,
+      "iw": 1440,
+      "imgsBroken": 0,
+      "videos": 7,
+      "errors": [],
+      "badResponses": []
+    },
+    "/evidence/": {
+      "status": 200,
+      "title": "Evidence hub — Benchmark 06",
+      "h1": 1,
+      "sw": 1440,
+      "iw": 1440,
+      "imgsBroken": 0,
+      "videos": 0,
+      "errors": [],
+      "badResponses": []
+    },
+    "/reports/": {
+      "status": 200,
+      "title": "Reports — Benchmark 06",
+      "h1": 1,
+      "sw": 1440,
+      "iw": 1440,
+      "imgsBroken": 0,
+      "videos": 0,
+      "errors": [],
+      "badResponses": []
+    },
+    "/reports/report.html": {
+      "status": 200,
+      "title": "Benchmark 06 — The Autonomous Creative Studio — Benchmark 06",
+      "h1": 1,
+      "sw": 1440,
+      "iw": 1440,
+      "imgsBroken": 0,
+      "videos": 0,
+      "errors": [],
+      "badResponses": []
+    },
+    "/reports/critics.html": {
+      "status": 200,
+      "title": "Blind critics — Benchmark 06 — Benchmark 06",
+      "h1": 1,
+      "sw": 1440,
+      "iw": 1440,
+      "imgsBroken": 0,
+      "videos": 0,
+      "errors": [],
+      "badResponses": []
+    },
+    "/reports/adoption-a-shared-creative-production-system.html": {
+      "status": 200,
+      "title": "A · Shared creative production system (v1.0) — Benchmark 06",
+      "h1": 1,
+      "sw": 1440,
+      "iw": 1440,
+      "imgsBroken": 0,
+      "videos": 0,
+      "errors": [],
+      "badResponses": []
+    }
+  },
+  "mobile": {
+    "/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false,
+      "h1": 1,
+      "imgsBroken": 0,
+      "errors": []
+    },
+    "/website/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false,
+      "h1": 1,
+      "imgsBroken": 0,
+      "errors": []
+    },
+    "/game/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false,
+      "h1": 1,
+      "imgsBroken": 0,
+      "errors": []
+    },
+    "/motion/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false,
+      "h1": 1,
+      "imgsBroken": 0,
+      "errors": []
+    },
+    "/evidence/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false,
+      "h1": 1,
+      "imgsBroken": 0,
+      "errors": []
+    },
+    "/reports/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false,
+      "h1": 1,
+      "imgsBroken": 0,
+      "errors": []
+    }
+  },
+  "notes": "Local publication repo served with Range support; video preload metadata may be aborted by Chromium without counting as an error."
+}

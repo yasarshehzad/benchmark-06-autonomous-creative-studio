@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Model usage, time and cost audit — Benchmark 06 — Benchmark 06</title>
+<meta name="description" content="Model usage, time and cost audit — Benchmark 06 — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Model usage, time and cost audit — Benchmark 06</h1>
+<p><strong>Primary model:</strong> <code>opencode-go/deepseek-v4.1-flash</code> — DeepSeek V4.1 Flash 1214 via OpenCode Go.<br><strong>Premium director (verified):</strong> <code>claude-opus-5-5 (resolved by Claude Code from --model opus; firstParty; authorised team subscription)</code><br><strong>Run start (producer):</strong> 2026-12-17T16:47:42Z UTC · <strong>Ledger generated:</strong> 2026-12-17T19:12:41.000706Z<br><strong>Incremental spend:</strong> <strong>$0.00</strong> (existing OpenCode Go + existing Claude Code team subscription only; no API key, cloud render, stock, music, asset or new subscription was purchased).</p>
+<h2>1. What is counted and what is not</h2>
+<ul>
+<li><strong>DeepSeek specialist/critic/producer-delegated sessions</strong> are counted from <code>logs/agents/*.jsonl</code> (<code>opencode run --format json</code>, <code>step_finish</code> token usage). OpenCode Go reports per-step cost as <strong>$0.00</strong> under the existing subscription; subscription fees are not incremental and are not allocated here.</li>
+<li><strong>Opus sessions</strong> are counted from Claude Code <code>--output-format json</code> results (<code>logs/agents/*.opus.raw.json</code>): canonical model, session id, turns, tokens, duration and <strong>list cost</strong> (<code>total_cost_usd</code>, cost basis &quot;list&quot;). They ran through the existing authorised Claude Code subscription session (no API key); list cost is shown for transparency and is <strong>not</strong> incremental cash spend.</li>
+<li><strong>Not counted:</strong> the producer/orchestrator conversation tokens (this session; OpenCode CLI does not expose its own JSONL ledger), subscription fees, local compute/electricity, storage, and the human owner’s time. No estimate is substituted for unexposed tokens.</li>
+</ul>
+<h2>2. Totals</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th align="right">DeepSeek V4.1 Flash 1214 (OpenCode Go)</th>
+<th align="right">Claude Opus / claude-opus-5-5 (existing Claude Code subscription)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sessions / calls</td>
+<td align="right">25</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td>Steps / turns</td>
+<td align="right">680 steps</td>
+<td align="right">135 turns</td>
+</tr>
+<tr>
+<td>Input tokens</td>
+<td align="right">2,448,347</td>
+<td align="right">90</td>
+</tr>
+<tr>
+<td>Output tokens</td>
+<td align="right">758,998</td>
+<td align="right">75,666</td>
+</tr>
+<tr>
+<td>Reasoning tokens</td>
+<td align="right">735,683</td>
+<td align="right">—</td>
+</tr>
+<tr>
+<td>Cache read / write tokens</td>
+<td align="right">112,175,889 / 0</td>
+<td align="right">4,139,924 / 838,685</td>
+</tr>
+<tr>
+<td>Reported incremental cost</td>
+<td align="right">$0.00</td>
+<td align="right">$0.00 (subscription)</td>
+</tr>
+<tr>
+<td>List-price equivalent (not charged incrementally)</td>
+<td align="right">—</td>
+<td align="right">$9.05</td>
+</tr>
+<tr>
+<td>Active wall-clock in sessions</td>
+<td align="right">349.8 min (sum, parallel sessions overlap)</td>
+<td align="right">13.4 min wall / 12.3 min API</td>
+</tr>
+</tbody></table>
+<p><strong>Production split (active session wall-clock, measured):</strong> DeepSeek sessions 349.8 min vs Opus calls 13.4 min → DeepSeek <strong>96.3%</strong>, Opus <strong>3.7%</strong>. The producer’s own orchestration/coding time is excluded from both columns; the target was ~80–90% DeepSeek / 10–20% Opus. All DeepSeek specialist and critic sessions ran in parallel where dependencies allowed; OpenCode child sessions are charged against the existing subscription.</p>
+<h2>3. DeepSeek session ledger</h2>
+<table>
+<thead>
+<tr>
+<th>Session</th>
+<th>Role / title</th>
+<th>Session ID</th>
+<th>Status</th>
+<th>Start–end (UTC)</th>
+<th align="right">Steps</th>
+<th align="right">Input</th>
+<th align="right">Output</th>
+<th align="right">Reasoning</th>
+<th align="right">Cache read</th>
+<th align="right">Cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>CRITIC-GAME-C1</code></td>
+<td>specialist/producer/critic — Blind critic · game pack C1</td>
+<td><code>ses_d7aa93897ffeoN11UH1dNC7yQY</code></td>
+<td>0</td>
+<td>18:49–18:54</td>
+<td align="right">15</td>
+<td align="right">99,466</td>
+<td align="right">7,321</td>
+<td align="right">13,602</td>
+<td align="right">624,384</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>CRITIC-GAME-C2</code></td>
+<td>specialist/producer/critic — Blind critic · game pack C2</td>
+<td><code>ses_d7aa9389effeNbzCodCHsmSGXi</code></td>
+<td>0</td>
+<td>18:49–18:53</td>
+<td align="right">8</td>
+<td align="right">42,221</td>
+<td align="right">4,266</td>
+<td align="right">11,349</td>
+<td align="right">310,528</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>CRITIC-MOTION-C1</code></td>
+<td>specialist/producer/critic — Blind critic · motion pack C1</td>
+<td><code>ses_d7aa4c5a8ffefCkp11wx6V7CJp</code></td>
+<td>0</td>
+<td>18:54–18:58</td>
+<td align="right">16</td>
+<td align="right">42,335</td>
+<td align="right">8,471</td>
+<td align="right">11,872</td>
+<td align="right">719,616</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>CRITIC-MOTION-C2</code></td>
+<td>specialist/producer/critic — Blind critic · motion pack C2</td>
+<td><code>ses_d7aa4c5a5ffepdGDC1lBcEp0Mf</code></td>
+<td>0</td>
+<td>18:54–18:59</td>
+<td align="right">14</td>
+<td align="right">43,056</td>
+<td align="right">5,441</td>
+<td align="right">17,186</td>
+<td align="right">585,472</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>CRITIC-MOTION-C3</code></td>
+<td>specialist/producer/critic — Blind critic · motion pack C3 (corrected collateral)</td>
+<td><code>ses_d7a9f0cdaffer8TMpn6GN9eRdu</code></td>
+<td>0</td>
+<td>19:00–19:05</td>
+<td align="right">11</td>
+<td align="right">41,964</td>
+<td align="right">4,751</td>
+<td align="right">17,190</td>
+<td align="right">453,632</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>CRITIC-MOTION-C4</code></td>
+<td>specialist/producer/critic — Blind critic · motion pack C4 (corrected collateral)</td>
+<td><code>ses_d7a9f0cccffeJYkrLmW8DUXTXQ</code></td>
+<td>0</td>
+<td>19:00–19:07</td>
+<td align="right">29</td>
+<td align="right">133,151</td>
+<td align="right">10,502</td>
+<td align="right">15,619</td>
+<td align="right">1,416,064</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>CRITIC-WEB-C1</code></td>
+<td>specialist/producer/critic — Blind critic · website pack C1</td>
+<td><code>ses_d7aa9388fffe6egLf197Ae6agy</code></td>
+<td>0</td>
+<td>18:49–18:53</td>
+<td align="right">11</td>
+<td align="right">43,185</td>
+<td align="right">5,162</td>
+<td align="right">12,958</td>
+<td align="right">499,584</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>CRITIC-WEB-C2</code></td>
+<td>specialist/producer/critic — Blind critic · website pack C2</td>
+<td><code>ses_d7aa93896ffeKmUvjoCe7ANAM2</code></td>
+<td>0</td>
+<td>18:49–18:52</td>
+<td align="right">11</td>
+<td align="right">89,870</td>
+<td align="right">4,585</td>
+<td align="right">16,787</td>
+<td align="right">487,313</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>GAME-A-resume</code></td>
+<td>specialist/producer/critic — Stage A · game — QA, captures, report</td>
+<td><code>ses_d7b16fb17ffeng4LmKwIF9MbKl</code></td>
+<td>0</td>
+<td>17:26–17:35</td>
+<td align="right">25</td>
+<td align="right">18,077</td>
+<td align="right">17,854</td>
+<td align="right">7,810</td>
+<td align="right">6,998,272</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>GAME-A</code></td>
+<td>specialist/producer/critic — Stage A · SUNKEEPER/game concept lead</td>
+<td><code>ses_d7b16fb17ffeng4LmKwIF9MbKl</code></td>
+<td>124</td>
+<td>16:49–17:24</td>
+<td align="right">108</td>
+<td align="right">143,468</td>
+<td align="right">114,001</td>
+<td align="right">76,881</td>
+<td align="right">12,660,224</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>GAME-B-char-resume</code></td>
+<td>specialist/producer/critic — Stage B · characters — previews, copy GLBs, report</td>
+<td><code>ses_d7ae82d93ffe3ntf88R6Dw6J8i</code></td>
+<td>0</td>
+<td>18:07–18:11</td>
+<td align="right">16</td>
+<td align="right">29,105</td>
+<td align="right">13,877</td>
+<td align="right">4,260</td>
+<td align="right">3,425,152</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>GAME-B-char</code></td>
+<td>specialist/producer/critic — Stage B · FENLIGHT characters Wick + Old Pell</td>
+<td><code>ses_d7ae82d93ffe3ntf88R6Dw6J8i</code></td>
+<td>124</td>
+<td>17:40–18:06</td>
+<td align="right">17</td>
+<td align="right">200,360</td>
+<td align="right">45,527</td>
+<td align="right">89,298</td>
+<td align="right">1,803,904</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>GAME-B-env-resume</code></td>
+<td>specialist/producer/critic — Stage B · FENLIGHT env — clean QA, recording, report</td>
+<td><code>ses_d7ae82d5cffePhgsoAWws1ImYt</code></td>
+<td>0</td>
+<td>18:12–18:18</td>
+<td align="right">18</td>
+<td align="right">39,349</td>
+<td align="right">20,781</td>
+<td align="right">4,720</td>
+<td align="right">4,810,240</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>GAME-B-env</code></td>
+<td>specialist/producer/critic — Stage B · FENLIGHT environment/performance/HUD/choreography</td>
+<td><code>ses_d7ae82d5cffePhgsoAWws1ImYt</code></td>
+<td>124</td>
+<td>17:40–18:11</td>
+<td align="right">41</td>
+<td align="right">241,476</td>
+<td align="right">78,517</td>
+<td align="right">61,601</td>
+<td align="right">6,730,496</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>MOTION-A-report</code></td>
+<td>specialist/producer/critic — Stage A · motion — report only</td>
+<td><code>ses_d7b16fb11ffeZKZMUpDd77vzB2</code></td>
+<td>0</td>
+<td>17:41–17:42</td>
+<td align="right">2</td>
+<td align="right">730</td>
+<td align="right">798</td>
+<td align="right">320</td>
+<td align="right">464,128</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>MOTION-A-resume</code></td>
+<td>specialist/producer/critic — Stage A · motion — render prototypes/hero, evidence, report</td>
+<td><code>ses_d7b16fb11ffeZKZMUpDd77vzB2</code></td>
+<td>124</td>
+<td>17:26–17:41</td>
+<td align="right">23</td>
+<td align="right">19,959</td>
+<td align="right">27,706</td>
+<td align="right">7,899</td>
+<td align="right">4,670,464</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>MOTION-A</code></td>
+<td>specialist/producer/critic — Stage A · SORREL/motion concept lead</td>
+<td><code>ses_d7b16fb11ffeZKZMUpDd77vzB2</code></td>
+<td>124</td>
+<td>16:49–17:24</td>
+<td align="right">43</td>
+<td align="right">164,644</td>
+<td align="right">57,917</td>
+<td align="right">65,550</td>
+<td align="right">4,674,048</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>MOTION-B-resume</code></td>
+<td>specialist/producer/critic — Stage B · motion — final evidence, report</td>
+<td><code>ses_d7ae108b2ffeC4b1B7qk1gQl8g</code></td>
+<td>124</td>
+<td>18:29–18:40</td>
+<td align="right">11</td>
+<td align="right">26,804</td>
+<td align="right">21,572</td>
+<td align="right">8,278</td>
+<td align="right">3,453,568</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>MOTION-B</code></td>
+<td>specialist/producer/critic — Stage B · ORLA commercial films implementation</td>
+<td><code>ses_d7ae108b2ffeC4b1B7qk1gQl8g</code></td>
+<td>124</td>
+<td>17:48–18:28</td>
+<td align="right">82</td>
+<td align="right">304,215</td>
+<td align="right">95,614</td>
+<td align="right">76,453</td>
+<td align="right">17,138,176</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>WEB-A-report</code></td>
+<td>specialist/producer/critic — Stage A · website — report only</td>
+<td><code>ses_d7b16fb10ffeNuMWFj057KSBHE</code></td>
+<td>0</td>
+<td>17:41–17:42</td>
+<td align="right">2</td>
+<td align="right">10,131</td>
+<td align="right">7,002</td>
+<td align="right">2,587</td>
+<td align="right">571,648</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>WEB-A-resume</code></td>
+<td>specialist/producer/critic — Stage A · website — finish concepts, captures, report</td>
+<td><code>ses_d7b16fb10ffeNuMWFj057KSBHE</code></td>
+<td>124</td>
+<td>17:26–17:41</td>
+<td align="right">28</td>
+<td align="right">67,567</td>
+<td align="right">33,822</td>
+<td align="right">14,855</td>
+<td align="right">7,219,712</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>WEB-A</code></td>
+<td>specialist/producer/critic — Stage A · HALDE/website concept lead</td>
+<td><code>ses_d7b16fb10ffeNuMWFj057KSBHE</code></td>
+<td>124</td>
+<td>16:49–17:24</td>
+<td align="right">59</td>
+<td align="right">265,979</td>
+<td align="right">71,009</td>
+<td align="right">84,277</td>
+<td align="right">9,052,928</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>WEB-B-report</code></td>
+<td>specialist/producer/critic — Stage B · website — report only</td>
+<td><code>ses_d7ae108b7ffe81WbroTFtERLDr</code></td>
+<td>0</td>
+<td>18:41–18:43</td>
+<td align="right">3</td>
+<td align="right">13,308</td>
+<td align="right">8,135</td>
+<td align="right">1,029</td>
+<td align="right">1,104,384</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>WEB-B-resume</code></td>
+<td>specialist/producer/critic — Stage B · website — final captures, QA, report</td>
+<td><code>ses_d7ae108b7ffe81WbroTFtERLDr</code></td>
+<td>124</td>
+<td>18:29–18:40</td>
+<td align="right">16</td>
+<td align="right">32,107</td>
+<td align="right">12,575</td>
+<td align="right">7,268</td>
+<td align="right">5,554,560</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>WEB-B</code></td>
+<td>specialist/producer/critic — Stage B · DEEP END website implementation</td>
+<td><code>ses_d7ae108b7ffe81WbroTFtERLDr</code></td>
+<td>124</td>
+<td>17:48–18:28</td>
+<td align="right">71</td>
+<td align="right">335,820</td>
+<td align="right">81,792</td>
+<td align="right">106,034</td>
+<td align="right">16,747,392</td>
+<td align="right">$0.00</td>
+</tr>
+</tbody></table>
+<h2>4. Opus creative director ledger</h2>
+<table>
+<thead>
+<tr>
+<th>Call</th>
+<th>Title</th>
+<th>Canonical model</th>
+<th>Session ID</th>
+<th>Status</th>
+<th>Start–end (UTC)</th>
+<th align="right">Turns</th>
+<th align="right">API ms</th>
+<th>Input / output</th>
+<th>Cache read / create</th>
+<th align="right">List cost (USD)</th>
+<th align="right">Incremental</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>OPUS-DIR-GAME</code></td>
+<td>Opus Stage B direction — FENLIGHT</td>
+<td><code>claude-opus-5-5</code></td>
+<td><code>bae4e28a-efa…</code></td>
+<td>0</td>
+<td>17:37–17:39</td>
+<td align="right">13</td>
+<td align="right">113338</td>
+<td>8 / 10,992</td>
+<td>281,263 / 102,962</td>
+<td align="right">$1.10</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>OPUS-DIR-MOTION</code></td>
+<td>Opus Stage B direction — ORLA Aperitivo</td>
+<td><code>claude-opus-5-5</code></td>
+<td><code>4df22b64-242…</code></td>
+<td>0</td>
+<td>17:44–17:46</td>
+<td align="right">17</td>
+<td align="right">134852</td>
+<td>10 / 13,447</td>
+<td>371,580 / 110,562</td>
+<td align="right">$1.23</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>OPUS-DIR-WEB</code></td>
+<td>Opus Stage B direction — DEEP END</td>
+<td><code>claude-opus-5-5</code></td>
+<td><code>f7a3e01d-e68…</code></td>
+<td>0</td>
+<td>17:44–17:46</td>
+<td align="right">13</td>
+<td align="right">144374</td>
+<td>10 / 13,045</td>
+<td>392,943 / 105,059</td>
+<td align="right">$1.18</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>OPUS-PROBE</code></td>
+<td>Opus availability probe</td>
+<td><code>claude-opus-5-5</code></td>
+<td><code>abd5e2db-815…</code></td>
+<td>0</td>
+<td>16:47–16:47</td>
+<td align="right">1</td>
+<td align="right">801</td>
+<td>2 / 14</td>
+<td>12,456 / 60,924</td>
+<td align="right">$0.49</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>OPUS-REFINE-GAME</code></td>
+<td>Opus Stage C refinement — FENLIGHT controls</td>
+<td><code>claude-opus-5-5</code></td>
+<td><code>3302ce8e-62f…</code></td>
+<td>0</td>
+<td>18:20–18:22</td>
+<td align="right">34</td>
+<td align="right">99866</td>
+<td>20 / 11,378</td>
+<td>1,137,042 / 133,171</td>
+<td align="right">$1.52</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>OPUS-REFINE-MOTION</code></td>
+<td>Opus Stage C refinement — ORLA controls</td>
+<td><code>claude-opus-5-5</code></td>
+<td><code>c7bbbfbe-bfc…</code></td>
+<td>0</td>
+<td>18:44–18:47</td>
+<td align="right">25</td>
+<td align="right">121020</td>
+<td>20 / 12,934</td>
+<td>1,151,958 / 138,843</td>
+<td align="right">$1.60</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>OPUS-REFINE-WEB</code></td>
+<td>Opus Stage C refinement — DEEP END controls</td>
+<td><code>claude-opus-5-5</code></td>
+<td><code>2b74f4dd-58c…</code></td>
+<td>0</td>
+<td>18:44–18:46</td>
+<td align="right">30</td>
+<td align="right">119402</td>
+<td>16 / 13,735</td>
+<td>706,081 / 123,090</td>
+<td align="right">$1.40</td>
+<td align="right">$0.00</td>
+</tr>
+<tr>
+<td><code>OPUS-VISION</code></td>
+<td>Opus image-read probe</td>
+<td><code>claude-opus-5-5</code></td>
+<td><code>1be93144-810…</code></td>
+<td>0</td>
+<td>16:54–16:54</td>
+<td align="right">2</td>
+<td align="right">2092</td>
+<td>4 / 121</td>
+<td>86,601 / 64,074</td>
+<td align="right">$0.53</td>
+<td align="right">$0.00</td>
+</tr>
+</tbody></table>
+<p><strong>Notes on Opus calls.</strong> <code>opus_run.sh</code> requests <code>--model opus</code>; Claude Code resolved it to <code>claude-opus-5-5</code> (firstParty) on every call, recorded in each <code>logs/agents/&lt;id&gt;.meta.json</code>. Probes (<code>OPUS-PROBE</code>, <code>OPUS-VISION</code>) verify availability and image reading before production. Stage B calls produce direction documents (read-only tools); Stage C calls edit only designated control files inside the Stage C copy and write <code>REFINEMENT.md</code>. Direction docs and refinement notes are preserved under <code>docs/directions/</code> and <code>projects/&lt;project&gt;/stage-c/</code>. List costs are subscription usage, not additional cash spend.</p>
+<h2>5. Tools (all local / existing)</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Version</th>
+<th>Use</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>OpenCode CLI + OpenCode Go</td>
+<td>2.6.1</td>
+<td>DeepSeek specialist, critic and orchestration sessions</td>
+<td>existing subscription</td>
+</tr>
+<tr>
+<td>Claude Code CLI</td>
+<td>2.1.351</td>
+<td>Verified Opus creative-director sessions</td>
+<td>existing team subscription</td>
+</tr>
+<tr>
+<td>Three.js</td>
+<td>0.187.0</td>
+<td>Gallery 3D, game engine, product film timeline</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>esbuild / Vite</td>
+<td>0.28.2 / 8.4.4</td>
+<td>Bundles/builds</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Playwright-core + system Chrome</td>
+<td>1.66 / installed Chrome</td>
+<td>Real-browser QA, captures, frame capture, recordings</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>FFmpeg</td>
+<td>9.0.2</td>
+<td>H.264/AAC encode, loudness, probes, frame sheets</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Blender</td>
+<td>5.2.5 LTS</td>
+<td>Character models/rigs/clips, organic assets</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Forma</td>
+<td>0.4.6 (existing cached package)</td>
+<td>Environment <code>.forma</code> → <code>.glb</code> assets</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Fontsource OFL fonts</td>
+<td>existing npm packages</td>
+<td>Self-hosted fonts</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Better Design MCP</td>
+<td>quota exhausted (free quota used up; Pro trial <strong>not</strong> purchased)</td>
+<td>Not used; replaced with own rules + real-browser captures</td>
+<td>$0</td>
+</tr>
+</tbody></table>
+<h2>6. Limitations of this accounting</h2>
+<ul>
+<li>Producer-session tokens are not exposed to this script and are excluded rather than guessed; the producer is also DeepSeek V4.1 Flash 1214.</li>
+<li>Opus list cost is computed by Claude Code at list prices against the subscription account and overstates incremental cash spend (which is $0 beyond existing subscriptions).</li>
+<li>Parallel sessions overlap in wall-clock time; &quot;active wall-clock in sessions&quot; is a sum, not elapsed run time.</li>
+<li>Subscription fees, local compute/storage, SSD use, electricity and owner review time are real costs not itemized here.</li>
+</ul>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/usage.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

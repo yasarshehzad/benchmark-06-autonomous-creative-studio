@@ -1,0 +1,56 @@
+{
+  "project": "motion",
+  "criteria": ["visual_craftsmanship", "art_direction_originality", "preservation_consistency", "simplicity_restraint", "motion_pacing", "technical_performance"],
+  "weights": {"visual_craftsmanship": 0.30, "art_direction_originality": 0.20, "preservation_consistency": 0.20, "simplicity_restraint": 0.15, "motion_pacing": 0.10, "technical_performance": 0.05},
+  "candidates": {
+    "D": {
+      "scores": {"visual_craftsmanship": 66, "art_direction_originality": 79, "preservation_consistency": 69, "simplicity_restraint": 63, "motion_pacing": null, "technical_performance": null},
+      "weighted_mean": 69.24,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Coherent, ownable 'Sundown Service' direction: tangerine/ink/cream editorial palette, legible serif wordmark and sun-at-horizon label emblem; the navy end card is the most graphically striking single frame in the pack.",
+        "Clear typographic hierarchy on pack, end card and board ('ORLA', 'APERITIVO', 'The last light, poured.'), with label contrast and legibility stronger than the blue candidates.",
+        "Real system range: the brand board, emerald macro palette and clean 'Bitter Blue' alternative direction show an identity that can move between warm and cool without breaking; narrative tableau (mat, glass, garnish, cap) feels staged rather than generic."
+      ],
+      "weaknesses": [
+        "Weak material truth: liquid is flat opaque red in bottle and glass, the pour is an opaque ribbon, the orange garnish reads as a flat cut-out, the glass/liquid pair looks plastic, the sun disc is blown out with gradient banding, and several bottle poses float implausibly.",
+        "Uneven finish: the hero tableau and soft green 'glass macro' with flat bokeh dots look like an early CG render beside the much more polished board and end card.",
+        "Over-decorated: double-ruled mat, extra slice/cap clutter, lockup over a busy tableau, concentric rings plus tiny corner microtext on the end card, and a board crowded with fake specs ('32 pressed sunray flutes'), micro-labels and a likely type-credit typo ('Francais Variable')."
+      ]
+    },
+    "F": {
+      "scores": {"visual_craftsmanship": 80, "art_direction_originality": 82, "preservation_consistency": 77, "simplicity_restraint": 78, "motion_pacing": null, "technical_performance": null},
+      "weighted_mean": 79.41,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Best lighting and material in the pack: deep ultramarine field, razor-thin golden horizon, convincing glass translucency/refraction and pour, plus a genuinely premium gold/black cap-inlay macro with ORLA sun emblem.",
+        "Disciplined, confident art direction: blue/amber/cream complementary palette, cream serif wordmark, orange dot/eclipse motif and a cohesive key-visual family (two packshot ratios, Flutes macro, Eclipse poster).",
+        "Restrained campaign layouts with purposeful negative space and minimal copy; the navy end card is quiet and confident, with no fake specs."
+      ],
+      "weaknesses": [
+        "Tagline 'The last light, poured.' overlaps the bottle cap in the 88% hero frame and again in the blue-hour packshot product frame; the collision is avoidable clutter and the first thing to fix.",
+        "Flat, hard-outlined orange slice floats without shadow and repeats unchanged; the 54% liquid macro uses synthetic concentric target rings, the 29% dark frame is an unresolved blur, and the embossed ORLA label is low-contrast.",
+        "Key-visual finish slips: 'Flutes' shows rectangular compositing seams/tonal bands through the bottle shoulder and barely legible ORLA over glass; 'Eclipse' citrus is flat vector work; the ORLA+dot lockup in key visuals (dot after A) differs from the end card (dot above wordmark)."
+      ]
+    },
+    "H": {
+      "scores": {"visual_craftsmanship": 81, "art_direction_originality": 82, "preservation_consistency": 78, "simplicity_restraint": 80, "motion_pacing": null, "technical_performance": null},
+      "weighted_mean": 80.35,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Fixes F's worst typographic miss: in the 88% hero frame the tagline is moved to the open upper-right sky, so the final packshot breathes and neither cap nor label is crossed by text; a visible gain in composition and polish.",
+        "Retains F's premium glass/gold lighting, cap-inlay macro, coherent ultramarine/amber/cream identity and restrained layouts.",
+        "Cleanest overall balance of craft, identity and restraint in the pack on the presented evidence."
+      ],
+      "weaknesses": [
+        "The fix is partial: material frames 02 and 03 are visually identical to F, so the blue-hour packshot there still has the tagline crossing the bottle cap; the whole pack differs from F only in that one hero frame.",
+        "All of F's residual craft issues remain: unresolved 29% dark frame, synthetic ripple-ring liquid macro, flat shadowless sticker-like orange slice, 'Flutes' compositing seams and flat vector 'Eclipse' poster.",
+        "Remaining minor inconsistencies: key-visual dot placement vs end card, low-contrast ORLA label, and the tiny 'ORLA' on Flutes that adds little and is barely readable over glass."
+      ]
+    }
+  },
+  "ranking": ["H", "F", "D"],
+  "best": "H",
+  "recommendation": "Ship H: it pairs the pack's strongest art direction (Blue Hour's ultramarine/gold palette, translucent glass, cap-inlay macro and restrained typography) with the cleanest caption placement, though its edge over F is only one moved line of text. Even H still lacks a fully convincing finish: the 29% hero beat is unresolved, the 54% liquid macro reads synthetic, the Flutes key visual has compositing seams, and the packshot caption still crosses the bottle cap in the product frames. D is the more distinctive, legible and graphically confident identity on its end card and board, but its flat opaque liquid, blown-out sun and over-decorated tableau keep it a clear third. The tension in my ranking is that D has the bolder visual signature while F/H win on execution and restraint; I would ship H and carry D's end-card typography and label contrast forward.",
+  "confidence": "medium"
+}

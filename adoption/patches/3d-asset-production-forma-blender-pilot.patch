@@ -1,0 +1,27 @@
+From 330972a34adfcfd53e36879837206e7fc2f6ee93 Mon Sep 17 00:00:00 2001
+From: Benchmark 06 <benchmark06@local>
+Date: Thu, 17 Dec 2026 19:15:15 +0000
+Subject: [PATCH] Record Forma + Blender dual pipeline pilot (Benchmark 06)
+
+---
+ research/2026-12-17-b06-forma-blender-dual-pipeline.md | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+ create mode 100644 research/2026-12-17-b06-forma-blender-dual-pipeline.md
+
+diff --git a/research/2026-12-17-b06-forma-blender-dual-pipeline.md b/research/2026-12-17-b06-forma-blender-dual-pipeline.md
+new file mode 100644
+index 0000000..f26d668
+--- /dev/null
++++ b/research/2026-12-17-b06-forma-blender-dual-pipeline.md
+@@ -0,0 +1,8 @@
++# Forma 0.4.6 + Blender dual pipeline for a stylised game cast (Benchmark 06 pilot)
++
++Source: [https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio](https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio) · evidence: `reports/game.html`, `source/game/forma/`, `source/game/blender/`, `reports/adoption-c-gaming-production-workflow.html`. Lab pilot only; Salam City's mandatory Forma pin and project rules are unchanged.
++
++- **Forma (0.4.6) environment kit:** 17 `.forma` sources → strict `.glb` + preview; 53,576 tris / ~1.4 MB; detailed belfry (10,504 tris), stilt cottage, arrival pier, four boardwalk spans, three shrines, moonwell, lantern willow, glowcaps, reeds, skiff. Forma limitations observed: pipeline placement uses `move()` (not `at=` in pipes); `inst` prototypes must sit at origin; arch-shaped `extrude2d` holes failed strict checks → built jambs/spandrels/instanced voussoirs; bevel segs limited on narrow parts; preview may backface-cull some sloped planes while GLB is symmetric.
++- **Blender 5.2.5 (character exception):** scripted loft/subdiv meshes, armature + actions → GLB; re-import verifies bones, clips, bounds and ground contact. Wick 16.5k tris/17 joints (Idle 145f, Walk 33f, Interact 37f, LiftLantern 30f); Pell 17.9k tris/17 joints (Idle 145f, Talk 49f, Point 37f). Blended weights only where deformation needs it; staff/lantern rigid; eyelid/jaw bones as simple robust lids; foot-plant/staff-contact measured per key.
++- **Lesson:** dual pipeline works when Forma owns architecture/props and Blender owns organic/cast work; merge static Forma meshes per asset-kind+material at runtime or export time and keep shadows to hero assets.
++- **Limits:** rigid lids not blendshapes; no LODs; Pell no shadow; preview renderer differences must be QA'd against in-engine captures.
+-- 
+2.54.0 (Apple Git-157)
+

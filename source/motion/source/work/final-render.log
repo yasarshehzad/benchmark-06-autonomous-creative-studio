@@ -1,0 +1,335 @@
+[gpu-queue] queued orla-final-render ticket=1797531694-60736-28239
+[gpu-queue] RUN 1797531694-60736-28239|orla-final-render 18:21:34Z
+=== 18:21:34 --scene hero-free --out out/web/orla-hero-typography-free-720p.mp4 --width 1280 --height 720 --crf 18 --audio sound/orla-hero-28_5s.wav
+[2026-12-17T18:21:35.082Z] reusing server already listening on 8113
+[2026-12-17T18:21:35.455Z] open http://127.0.0.1:8113/source/player.html?scene=hero-free&capture=1&w=1280&h=720
+[2026-12-17T18:21:35.779Z] scene=hero-free title="ORLA — The Last Light (hero, typography-free master)" duration=28.5s fps=24 frames=684 1280x720
+[2026-12-17T18:21:35.805Z] frame 1/684 t=0.000s bytes=175685 elapsed=0.7s
+[2026-12-17T18:21:35.957Z] frame 13/684 t=0.500s bytes=171343 elapsed=0.9s
+[2026-12-17T18:21:36.129Z] frame 25/684 t=1.000s bytes=168489 elapsed=1.1s
+[2026-12-17T18:21:36.304Z] frame 37/684 t=1.500s bytes=158068 elapsed=1.2s
+[2026-12-17T18:21:36.457Z] frame 49/684 t=2.000s bytes=152362 elapsed=1.4s
+[2026-12-17T18:21:36.622Z] frame 61/684 t=2.500s bytes=134765 elapsed=1.6s
+[2026-12-17T18:21:36.766Z] frame 73/684 t=3.000s bytes=133713 elapsed=1.7s
+[2026-12-17T18:21:36.902Z] frame 85/684 t=3.500s bytes=133462 elapsed=1.8s
+[2026-12-17T18:21:37.046Z] frame 97/684 t=4.000s bytes=134825 elapsed=2.0s
+[2026-12-17T18:21:37.249Z] frame 109/684 t=4.500s bytes=132467 elapsed=2.2s
+[2026-12-17T18:21:37.437Z] frame 121/684 t=5.000s bytes=130220 elapsed=2.4s
+[2026-12-17T18:21:37.604Z] frame 133/684 t=5.500s bytes=129905 elapsed=2.5s
+[2026-12-17T18:21:37.796Z] frame 145/684 t=6.000s bytes=133488 elapsed=2.7s
+[2026-12-17T18:21:37.967Z] frame 157/684 t=6.500s bytes=132804 elapsed=2.9s
+[2026-12-17T18:21:38.104Z] frame 169/684 t=7.000s bytes=131923 elapsed=3.0s
+[2026-12-17T18:21:38.237Z] frame 181/684 t=7.500s bytes=131188 elapsed=3.2s
+[2026-12-17T18:21:38.360Z] frame 193/684 t=8.000s bytes=123390 elapsed=3.3s
+[2026-12-17T18:21:38.497Z] frame 205/684 t=8.500s bytes=114205 elapsed=3.4s
+[2026-12-17T18:21:38.636Z] frame 217/684 t=9.000s bytes=129238 elapsed=3.6s
+[2026-12-17T18:21:38.791Z] frame 229/684 t=9.500s bytes=135129 elapsed=3.7s
+[2026-12-17T18:21:38.923Z] frame 241/684 t=10.000s bytes=135493 elapsed=3.9s
+[2026-12-17T18:21:39.061Z] frame 253/684 t=10.500s bytes=135574 elapsed=4.0s
+[2026-12-17T18:21:39.206Z] frame 265/684 t=11.000s bytes=134874 elapsed=4.1s
+[2026-12-17T18:21:39.353Z] frame 277/684 t=11.500s bytes=134721 elapsed=4.3s
+[2026-12-17T18:21:39.494Z] frame 289/684 t=12.000s bytes=134110 elapsed=4.4s
+[2026-12-17T18:21:39.629Z] frame 301/684 t=12.500s bytes=133716 elapsed=4.6s
+[2026-12-17T18:21:39.770Z] frame 313/684 t=13.000s bytes=133788 elapsed=4.7s
+[2026-12-17T18:21:39.926Z] frame 325/684 t=13.500s bytes=157534 elapsed=4.9s
+[2026-12-17T18:21:40.082Z] frame 337/684 t=14.000s bytes=157600 elapsed=5.0s
+[2026-12-17T18:21:40.226Z] frame 349/684 t=14.500s bytes=156646 elapsed=5.2s
+[2026-12-17T18:21:40.381Z] frame 361/684 t=15.000s bytes=158424 elapsed=5.3s
+[2026-12-17T18:21:40.533Z] frame 373/684 t=15.500s bytes=156401 elapsed=5.5s
+[2026-12-17T18:21:40.674Z] frame 385/684 t=16.000s bytes=158172 elapsed=5.6s
+[2026-12-17T18:21:40.809Z] frame 397/684 t=16.500s bytes=163626 elapsed=5.7s
+[2026-12-17T18:21:40.938Z] frame 409/684 t=17.000s bytes=173160 elapsed=5.9s
+[2026-12-17T18:21:41.102Z] frame 421/684 t=17.500s bytes=183546 elapsed=6.0s
+[2026-12-17T18:21:41.236Z] frame 433/684 t=18.000s bytes=180809 elapsed=6.2s
+[2026-12-17T18:21:41.383Z] frame 445/684 t=18.500s bytes=176814 elapsed=6.3s
+[2026-12-17T18:21:41.517Z] frame 457/684 t=19.000s bytes=173591 elapsed=6.4s
+[2026-12-17T18:21:41.657Z] frame 469/684 t=19.500s bytes=173170 elapsed=6.6s
+[2026-12-17T18:21:41.814Z] frame 481/684 t=20.000s bytes=172242 elapsed=6.7s
+[2026-12-17T18:21:41.992Z] frame 493/684 t=20.500s bytes=170556 elapsed=6.9s
+[2026-12-17T18:21:42.135Z] frame 505/684 t=21.000s bytes=169305 elapsed=7.1s
+[2026-12-17T18:21:42.287Z] frame 517/684 t=21.500s bytes=168956 elapsed=7.2s
+[2026-12-17T18:21:42.474Z] frame 529/684 t=22.000s bytes=168838 elapsed=7.4s
+[2026-12-17T18:21:42.614Z] frame 541/684 t=22.500s bytes=168279 elapsed=7.5s
+[2026-12-17T18:21:42.749Z] frame 553/684 t=23.000s bytes=145184 elapsed=7.7s
+[2026-12-17T18:21:42.873Z] frame 565/684 t=23.500s bytes=144481 elapsed=7.8s
+[2026-12-17T18:21:42.998Z] frame 577/684 t=24.000s bytes=144507 elapsed=7.9s
+[2026-12-17T18:21:43.135Z] frame 589/684 t=24.500s bytes=144971 elapsed=8.1s
+[2026-12-17T18:21:43.261Z] frame 601/684 t=25.000s bytes=145604 elapsed=8.2s
+[2026-12-17T18:21:43.389Z] frame 613/684 t=25.500s bytes=145172 elapsed=8.3s
+[2026-12-17T18:21:43.546Z] frame 625/684 t=26.000s bytes=145609 elapsed=8.5s
+[2026-12-17T18:21:43.685Z] frame 637/684 t=26.500s bytes=146734 elapsed=8.6s
+[2026-12-17T18:21:43.834Z] frame 649/684 t=27.000s bytes=146195 elapsed=8.8s
+[2026-12-17T18:21:43.989Z] frame 661/684 t=27.500s bytes=145995 elapsed=8.9s
+[2026-12-17T18:21:44.120Z] frame 673/684 t=28.000s bytes=146971 elapsed=9.1s
+[2026-12-17T18:21:44.251Z] frame 684/684 t=28.458s bytes=147144 elapsed=9.2s
+[2026-12-17T18:21:44.251Z] frames done: rendered=684 skipped=0 wall=9.2s
+[2026-12-17T18:21:44.251Z] browser console notes:
+[error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[2026-12-17T18:21:44.251Z] ffmpeg -y -hide_banner -loglevel error -framerate 24 -start_number 0 -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/source/work/frames/hero-free-1280x720/f_%05d.jpg -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/sound/orla-hero-28_5s.wav -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -profile:v high -level 4.0 -r 24 -g 24 -movflags +faststart -c:a aac -b:a 192k -ar 48000 -shortest /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/out/web/orla-hero-typography-free-720p.mp4
+[2026-12-17T18:21:53.279Z] DONE {"scene":"hero-free","title":"ORLA — The Last Light (hero, typography-free master)","duration":28.5,"fps":24,"frames":684,"width":1280,"height":720,"audio":"sound/orla-hero-28_5s.wav","out":"out/web/orla-hero-typography-free-720p.mp4","bytes":12769243,"elapsedWallSec":18.2,"timestamp":"2026-12-17T18:21:53.279Z","browserNotes":1}
+=== 18:21:56 --scene hero-branded --out out/web/orla-hero-branded-720p.mp4 --width 1280 --height 720 --crf 18 --audio sound/orla-hero-28_5s.wav
+[2026-12-17T18:21:56.530Z] reusing server already listening on 8113
+[2026-12-17T18:21:56.978Z] open http://127.0.0.1:8113/source/player.html?scene=hero-branded&capture=1&w=1280&h=720
+[2026-12-17T18:21:57.294Z] scene=hero-branded title="ORLA — The Last Light (hero, branded master)" duration=28.5s fps=24 frames=684 1280x720
+[2026-12-17T18:21:57.302Z] frames done: rendered=0 skipped=684 wall=0.8s
+[2026-12-17T18:21:57.303Z] browser console notes:
+[error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[2026-12-17T18:21:57.303Z] ffmpeg -y -hide_banner -loglevel error -framerate 24 -start_number 0 -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/source/work/frames/hero-branded-1280x720/f_%05d.jpg -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/sound/orla-hero-28_5s.wav -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -profile:v high -level 4.0 -r 24 -g 24 -movflags +faststart -c:a aac -b:a 192k -ar 48000 -shortest /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/out/web/orla-hero-branded-720p.mp4
+[2026-12-17T18:22:07.406Z] DONE {"scene":"hero-branded","title":"ORLA — The Last Light (hero, branded master)","duration":28.5,"fps":24,"frames":684,"width":1280,"height":720,"audio":"sound/orla-hero-28_5s.wav","out":"out/web/orla-hero-branded-720p.mp4","bytes":12934047,"elapsedWallSec":10.9,"timestamp":"2026-12-17T18:22:07.406Z","browserNotes":1}
+=== 18:22:11 --scene vertical --out out/web/orla-vertical-720x1280.mp4 --width 720 --height 1280 --crf 18 --audio sound/orla-vertical-14s.wav
+[2026-12-17T18:22:12.129Z] reusing server already listening on 8113
+[2026-12-17T18:22:13.294Z] open http://127.0.0.1:8113/source/player.html?scene=vertical&capture=1&w=720&h=1280
+[2026-12-17T18:22:13.819Z] scene=vertical title="ORLA — Bitter, beautifully. (vertical 9:16)" duration=14s fps=24 frames=336 720x1280
+[2026-12-17T18:22:13.857Z] frame 1/336 t=0.000s bytes=153223 elapsed=1.7s
+[2026-12-17T18:22:14.046Z] frame 13/336 t=0.500s bytes=152941 elapsed=1.9s
+[2026-12-17T18:22:14.218Z] frame 25/336 t=1.000s bytes=157470 elapsed=2.1s
+[2026-12-17T18:22:14.450Z] frame 37/336 t=1.500s bytes=142200 elapsed=2.3s
+[2026-12-17T18:22:14.657Z] frame 49/336 t=2.000s bytes=150946 elapsed=2.5s
+[2026-12-17T18:22:14.857Z] frame 61/336 t=2.500s bytes=156704 elapsed=2.7s
+[2026-12-17T18:22:15.052Z] frame 73/336 t=3.000s bytes=157783 elapsed=2.9s
+[2026-12-17T18:22:15.213Z] frame 85/336 t=3.500s bytes=157762 elapsed=3.1s
+[2026-12-17T18:22:15.385Z] frame 97/336 t=4.000s bytes=157790 elapsed=3.3s
+[2026-12-17T18:22:15.566Z] frame 109/336 t=4.500s bytes=156644 elapsed=3.4s
+[2026-12-17T18:22:15.734Z] frame 121/336 t=5.000s bytes=136292 elapsed=3.6s
+[2026-12-17T18:22:15.910Z] frame 133/336 t=5.500s bytes=207599 elapsed=3.8s
+[2026-12-17T18:22:16.096Z] frame 145/336 t=6.000s bytes=194496 elapsed=4.0s
+[2026-12-17T18:22:16.279Z] frame 157/336 t=6.500s bytes=195265 elapsed=4.2s
+[2026-12-17T18:22:16.477Z] frame 169/336 t=7.000s bytes=195645 elapsed=4.4s
+[2026-12-17T18:22:16.685Z] frame 181/336 t=7.500s bytes=194169 elapsed=4.6s
+[2026-12-17T18:22:16.874Z] frame 193/336 t=8.000s bytes=193941 elapsed=4.8s
+[2026-12-17T18:22:17.061Z] frame 205/336 t=8.500s bytes=190738 elapsed=4.9s
+[2026-12-17T18:22:17.253Z] frame 217/336 t=9.000s bytes=187244 elapsed=5.1s
+[2026-12-17T18:22:17.469Z] frame 229/336 t=9.500s bytes=186821 elapsed=5.4s
+[2026-12-17T18:22:17.691Z] frame 241/336 t=10.000s bytes=138146 elapsed=5.6s
+[2026-12-17T18:22:17.871Z] frame 253/336 t=10.500s bytes=146264 elapsed=5.8s
+[2026-12-17T18:22:18.017Z] frame 265/336 t=11.000s bytes=146594 elapsed=5.9s
+[2026-12-17T18:22:18.193Z] frame 277/336 t=11.500s bytes=145929 elapsed=6.1s
+[2026-12-17T18:22:18.381Z] frame 289/336 t=12.000s bytes=145806 elapsed=6.3s
+[2026-12-17T18:22:18.555Z] frame 301/336 t=12.500s bytes=137768 elapsed=6.4s
+[2026-12-17T18:22:18.739Z] frame 313/336 t=13.000s bytes=155526 elapsed=6.6s
+[2026-12-17T18:22:18.937Z] frame 325/336 t=13.500s bytes=160459 elapsed=6.8s
+[2026-12-17T18:22:19.110Z] frame 336/336 t=13.958s bytes=161145 elapsed=7.0s
+[2026-12-17T18:22:19.110Z] frames done: rendered=336 skipped=0 wall=7.0s
+[2026-12-17T18:22:19.110Z] browser console notes:
+[error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[2026-12-17T18:22:19.110Z] ffmpeg -y -hide_banner -loglevel error -framerate 24 -start_number 0 -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/source/work/frames/vertical-720x1280/f_%05d.jpg -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/sound/orla-vertical-14s.wav -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -profile:v high -level 4.0 -r 24 -g 24 -movflags +faststart -c:a aac -b:a 192k -ar 48000 -shortest /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/out/web/orla-vertical-720x1280.mp4
+[2026-12-17T18:22:25.229Z] DONE {"scene":"vertical","title":"ORLA — Bitter, beautifully. (vertical 9:16)","duration":14,"fps":24,"frames":336,"width":720,"height":1280,"audio":"sound/orla-vertical-14s.wav","out":"out/web/orla-vertical-720x1280.mp4","bytes":6823216,"elapsedWallSec":13.1,"timestamp":"2026-12-17T18:22:25.228Z","browserNotes":1}
+=== 18:22:26 --scene cut6 --out out/web/orla-cutdown-6s-720p.mp4 --width 1280 --height 720 --crf 18 --audio sound/orla-cutdown-6s.wav
+[2026-12-17T18:22:27.273Z] reusing server already listening on 8113
+[2026-12-17T18:22:30.253Z] open http://127.0.0.1:8113/source/player.html?scene=cut6&capture=1&w=1280&h=720
+[2026-12-17T18:22:31.164Z] scene=cut6 title="ORLA — 6 s cutdown" duration=6s fps=24 frames=144 1280x720
+[2026-12-17T18:22:31.262Z] frame 1/144 t=0.000s bytes=132609 elapsed=4.0s
+[2026-12-17T18:22:31.613Z] frame 13/144 t=0.500s bytes=121379 elapsed=4.4s
+[2026-12-17T18:22:32.135Z] frame 25/144 t=1.000s bytes=139892 elapsed=4.9s
+[2026-12-17T18:22:32.503Z] frame 37/144 t=1.500s bytes=145027 elapsed=5.3s
+[2026-12-17T18:22:32.926Z] frame 49/144 t=2.000s bytes=142403 elapsed=5.7s
+[2026-12-17T18:22:33.300Z] frame 61/144 t=2.500s bytes=131303 elapsed=6.0s
+[2026-12-17T18:22:33.713Z] frame 73/144 t=3.000s bytes=165625 elapsed=6.5s
+[2026-12-17T18:22:34.102Z] frame 85/144 t=3.500s bytes=189306 elapsed=6.8s
+[2026-12-17T18:22:34.619Z] frame 97/144 t=4.000s bytes=186114 elapsed=7.4s
+[2026-12-17T18:22:35.043Z] frame 109/144 t=4.500s bytes=107216 elapsed=7.8s
+[2026-12-17T18:22:35.582Z] frame 121/144 t=5.000s bytes=140809 elapsed=8.3s
+[2026-12-17T18:22:35.954Z] frame 133/144 t=5.500s bytes=141641 elapsed=8.7s
+[2026-12-17T18:22:36.380Z] frame 144/144 t=5.958s bytes=141768 elapsed=9.1s
+[2026-12-17T18:22:36.380Z] frames done: rendered=144 skipped=0 wall=9.1s
+[2026-12-17T18:22:36.381Z] browser console notes:
+[error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[2026-12-17T18:22:36.381Z] ffmpeg -y -hide_banner -loglevel error -framerate 24 -start_number 0 -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/source/work/frames/cut6-1280x720/f_%05d.jpg -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/sound/orla-cutdown-6s.wav -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -profile:v high -level 4.0 -r 24 -g 24 -movflags +faststart -c:a aac -b:a 192k -ar 48000 -shortest /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/out/web/orla-cutdown-6s-720p.mp4
+[2026-12-17T18:22:41.050Z] DONE {"scene":"cut6","title":"ORLA — 6 s cutdown","duration":6,"fps":24,"frames":144,"width":1280,"height":720,"audio":"sound/orla-cutdown-6s.wav","out":"out/web/orla-cutdown-6s-720p.mp4","bytes":3019707,"elapsedWallSec":13.8,"timestamp":"2026-12-17T18:22:41.050Z","browserNotes":1}
+=== 18:22:42 --scene hero-free --out out/orla-hero-typography-free-1080p.mp4 --width 1920 --height 1080 --crf 16 --audio sound/orla-hero-28_5s.wav
+[2026-12-17T18:22:43.155Z] reusing server already listening on 8113
+[2026-12-17T18:22:46.038Z] open http://127.0.0.1:8113/source/player.html?scene=hero-free&capture=1&w=1920&h=1080
+[2026-12-17T18:22:47.206Z] scene=hero-free title="ORLA — The Last Light (hero, typography-free master)" duration=28.5s fps=24 frames=684 1920x1080
+[2026-12-17T18:22:47.272Z] frame 1/684 t=0.000s bytes=352234 elapsed=4.1s
+[2026-12-17T18:22:48.054Z] frame 13/684 t=0.500s bytes=343032 elapsed=4.9s
+[2026-12-17T18:22:48.663Z] frame 25/684 t=1.000s bytes=336630 elapsed=5.5s
+[2026-12-17T18:22:49.416Z] frame 37/684 t=1.500s bytes=318350 elapsed=6.3s
+[2026-12-17T18:22:50.276Z] frame 49/684 t=2.000s bytes=307080 elapsed=7.1s
+[2026-12-17T18:22:50.994Z] frame 61/684 t=2.500s bytes=277576 elapsed=7.9s
+[2026-12-17T18:22:51.638Z] frame 73/684 t=3.000s bytes=277357 elapsed=8.5s
+[2026-12-17T18:22:52.496Z] frame 85/684 t=3.500s bytes=277195 elapsed=9.4s
+[2026-12-17T18:22:53.263Z] frame 97/684 t=4.000s bytes=280329 elapsed=10.1s
+[2026-12-17T18:22:53.872Z] frame 109/684 t=4.500s bytes=273804 elapsed=10.7s
+[2026-12-17T18:22:54.412Z] frame 121/684 t=5.000s bytes=270772 elapsed=11.3s
+[2026-12-17T18:22:55.051Z] frame 133/684 t=5.500s bytes=270557 elapsed=11.9s
+[2026-12-17T18:22:55.641Z] frame 145/684 t=6.000s bytes=264789 elapsed=12.5s
+[2026-12-17T18:22:56.319Z] frame 157/684 t=6.500s bytes=264950 elapsed=13.2s
+[2026-12-17T18:22:56.940Z] frame 169/684 t=7.000s bytes=262609 elapsed=13.8s
+[2026-12-17T18:22:57.483Z] frame 181/684 t=7.500s bytes=262891 elapsed=14.4s
+[2026-12-17T18:22:58.021Z] frame 193/684 t=8.000s bytes=250703 elapsed=14.9s
+[2026-12-17T18:22:58.662Z] frame 205/684 t=8.500s bytes=239224 elapsed=15.5s
+[2026-12-17T18:22:59.392Z] frame 217/684 t=9.000s bytes=268162 elapsed=16.3s
+[2026-12-17T18:23:01.136Z] frame 229/684 t=9.500s bytes=278020 elapsed=18.0s
+[2026-12-17T18:23:01.722Z] frame 241/684 t=10.000s bytes=278874 elapsed=18.6s
+[2026-12-17T18:23:02.444Z] frame 253/684 t=10.500s bytes=278017 elapsed=19.3s
+[2026-12-17T18:23:03.182Z] frame 265/684 t=11.000s bytes=276788 elapsed=20.1s
+[2026-12-17T18:23:03.672Z] frame 277/684 t=11.500s bytes=275714 elapsed=20.5s
+[2026-12-17T18:23:05.003Z] frame 289/684 t=12.000s bytes=274725 elapsed=21.9s
+[2026-12-17T18:23:06.056Z] frame 301/684 t=12.500s bytes=275558 elapsed=22.9s
+[2026-12-17T18:23:06.638Z] frame 313/684 t=13.000s bytes=273905 elapsed=23.5s
+[2026-12-17T18:23:07.346Z] frame 325/684 t=13.500s bytes=317093 elapsed=24.2s
+[2026-12-17T18:23:08.156Z] frame 337/684 t=14.000s bytes=316449 elapsed=25.0s
+[2026-12-17T18:23:08.704Z] frame 349/684 t=14.500s bytes=315724 elapsed=25.6s
+[2026-12-17T18:23:09.287Z] frame 361/684 t=15.000s bytes=319303 elapsed=26.2s
+[2026-12-17T18:23:09.778Z] frame 373/684 t=15.500s bytes=315955 elapsed=26.7s
+[2026-12-17T18:23:10.733Z] frame 385/684 t=16.000s bytes=317191 elapsed=27.6s
+[2026-12-17T18:23:11.599Z] frame 397/684 t=16.500s bytes=330552 elapsed=28.5s
+[2026-12-17T18:23:12.538Z] frame 409/684 t=17.000s bytes=347407 elapsed=29.4s
+[2026-12-17T18:23:13.219Z] frame 421/684 t=17.500s bytes=361416 elapsed=30.1s
+[2026-12-17T18:23:13.902Z] frame 433/684 t=18.000s bytes=354679 elapsed=30.8s
+[2026-12-17T18:23:14.440Z] frame 445/684 t=18.500s bytes=348442 elapsed=31.3s
+[2026-12-17T18:23:15.764Z] frame 457/684 t=19.000s bytes=342879 elapsed=32.6s
+[2026-12-17T18:23:16.579Z] frame 469/684 t=19.500s bytes=343653 elapsed=33.5s
+[2026-12-17T18:23:17.273Z] frame 481/684 t=20.000s bytes=341836 elapsed=34.1s
+[2026-12-17T18:23:18.061Z] frame 493/684 t=20.500s bytes=340095 elapsed=34.9s
+[2026-12-17T18:23:19.078Z] frame 505/684 t=21.000s bytes=339370 elapsed=36.0s
+[2026-12-17T18:23:19.892Z] frame 517/684 t=21.500s bytes=337283 elapsed=36.8s
+[2026-12-17T18:23:20.797Z] frame 529/684 t=22.000s bytes=336285 elapsed=37.7s
+[2026-12-17T18:23:21.598Z] frame 541/684 t=22.500s bytes=335669 elapsed=38.5s
+[2026-12-17T18:23:22.412Z] frame 553/684 t=23.000s bytes=294053 elapsed=39.3s
+[2026-12-17T18:23:23.070Z] frame 565/684 t=23.500s bytes=292764 elapsed=39.9s
+[2026-12-17T18:23:23.953Z] frame 577/684 t=24.000s bytes=292509 elapsed=40.8s
+[2026-12-17T18:23:24.858Z] frame 589/684 t=24.500s bytes=293652 elapsed=41.7s
+[2026-12-17T18:23:25.650Z] frame 601/684 t=25.000s bytes=293693 elapsed=42.5s
+[2026-12-17T18:23:26.234Z] frame 613/684 t=25.500s bytes=293220 elapsed=43.1s
+[2026-12-17T18:23:28.103Z] frame 625/684 t=26.000s bytes=293891 elapsed=45.0s
+[2026-12-17T18:23:29.140Z] frame 637/684 t=26.500s bytes=296846 elapsed=46.0s
+[2026-12-17T18:23:29.867Z] frame 649/684 t=27.000s bytes=295923 elapsed=46.7s
+[2026-12-17T18:23:30.483Z] frame 661/684 t=27.500s bytes=295703 elapsed=47.4s
+[2026-12-17T18:23:30.968Z] frame 673/684 t=28.000s bytes=296772 elapsed=47.8s
+[2026-12-17T18:23:31.404Z] frame 684/684 t=28.458s bytes=296905 elapsed=48.3s
+[2026-12-17T18:23:31.404Z] frames done: rendered=684 skipped=0 wall=48.3s
+[2026-12-17T18:23:31.408Z] browser console notes:
+[error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[2026-12-17T18:23:31.409Z] ffmpeg -y -hide_banner -loglevel error -framerate 24 -start_number 0 -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/source/work/frames/hero-free-1920x1080/f_%05d.jpg -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/sound/orla-hero-28_5s.wav -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -profile:v high -level 4.0 -r 24 -g 24 -movflags +faststart -c:a aac -b:a 192k -ar 48000 -shortest /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/out/orla-hero-typography-free-1080p.mp4
+[2026-12-17T18:24:48.822Z] DONE {"scene":"hero-free","title":"ORLA — The Last Light (hero, typography-free master)","duration":28.5,"fps":24,"frames":684,"width":1920,"height":1080,"audio":"sound/orla-hero-28_5s.wav","out":"out/orla-hero-typography-free-1080p.mp4","bytes":49241027,"elapsedWallSec":125.7,"timestamp":"2026-12-17T18:24:48.822Z","browserNotes":1}
+=== 18:24:51 --scene hero-branded --out out/orla-hero-branded-1080p.mp4 --width 1920 --height 1080 --crf 16 --audio sound/orla-hero-28_5s.wav
+[2026-12-17T18:24:51.949Z] reusing server already listening on 8113
+[2026-12-17T18:24:52.405Z] open http://127.0.0.1:8113/source/player.html?scene=hero-branded&capture=1&w=1920&h=1080
+[2026-12-17T18:24:53.189Z] scene=hero-branded title="ORLA — The Last Light (hero, branded master)" duration=28.5s fps=24 frames=684 1920x1080
+[2026-12-17T18:24:53.824Z] frame 1/684 t=0.000s bytes=352234 elapsed=1.9s
+[2026-12-17T18:24:54.145Z] frame 13/684 t=0.500s bytes=343032 elapsed=2.2s
+[2026-12-17T18:24:54.438Z] frame 25/684 t=1.000s bytes=336630 elapsed=2.5s
+[2026-12-17T18:24:54.695Z] frame 37/684 t=1.500s bytes=318350 elapsed=2.8s
+[2026-12-17T18:24:54.961Z] frame 49/684 t=2.000s bytes=307080 elapsed=3.0s
+[2026-12-17T18:24:55.296Z] frame 61/684 t=2.500s bytes=277576 elapsed=3.4s
+[2026-12-17T18:24:55.570Z] frame 73/684 t=3.000s bytes=277357 elapsed=3.6s
+[2026-12-17T18:24:55.844Z] frame 85/684 t=3.500s bytes=277195 elapsed=3.9s
+[2026-12-17T18:24:56.173Z] frame 97/684 t=4.000s bytes=280329 elapsed=4.2s
+[2026-12-17T18:24:56.494Z] frame 109/684 t=4.500s bytes=273804 elapsed=4.6s
+[2026-12-17T18:24:56.926Z] frame 121/684 t=5.000s bytes=270772 elapsed=5.0s
+[2026-12-17T18:24:57.879Z] frame 133/684 t=5.500s bytes=270557 elapsed=6.0s
+[2026-12-17T18:24:58.596Z] frame 145/684 t=6.000s bytes=264789 elapsed=6.7s
+[2026-12-17T18:24:59.111Z] frame 157/684 t=6.500s bytes=264950 elapsed=7.2s
+[2026-12-17T18:24:59.604Z] frame 169/684 t=7.000s bytes=262609 elapsed=7.7s
+[2026-12-17T18:25:00.004Z] frame 181/684 t=7.500s bytes=262891 elapsed=8.1s
+[2026-12-17T18:25:00.445Z] frame 193/684 t=8.000s bytes=250680 elapsed=8.5s
+[2026-12-17T18:25:00.867Z] frame 205/684 t=8.500s bytes=239224 elapsed=8.9s
+[2026-12-17T18:25:01.287Z] frame 217/684 t=9.000s bytes=268162 elapsed=9.4s
+[2026-12-17T18:25:01.758Z] frame 229/684 t=9.500s bytes=278020 elapsed=9.8s
+[2026-12-17T18:25:02.371Z] frame 241/684 t=10.000s bytes=278874 elapsed=10.4s
+[2026-12-17T18:25:02.782Z] frame 253/684 t=10.500s bytes=278017 elapsed=10.9s
+[2026-12-17T18:25:03.328Z] frame 265/684 t=11.000s bytes=276788 elapsed=11.4s
+[2026-12-17T18:25:03.710Z] frame 277/684 t=11.500s bytes=275714 elapsed=11.8s
+[2026-12-17T18:25:04.073Z] frame 289/684 t=12.000s bytes=274725 elapsed=12.1s
+[2026-12-17T18:25:04.442Z] frame 301/684 t=12.500s bytes=275558 elapsed=12.5s
+[2026-12-17T18:25:04.767Z] frame 313/684 t=13.000s bytes=273905 elapsed=12.8s
+[2026-12-17T18:25:05.070Z] frame 325/684 t=13.500s bytes=317093 elapsed=13.1s
+[2026-12-17T18:25:05.401Z] frame 337/684 t=14.000s bytes=316449 elapsed=13.5s
+[2026-12-17T18:25:05.706Z] frame 349/684 t=14.500s bytes=315724 elapsed=13.8s
+[2026-12-17T18:25:06.012Z] frame 361/684 t=15.000s bytes=319303 elapsed=14.1s
+[2026-12-17T18:25:06.322Z] frame 373/684 t=15.500s bytes=315955 elapsed=14.4s
+[2026-12-17T18:25:06.603Z] frame 385/684 t=16.000s bytes=317191 elapsed=14.7s
+[2026-12-17T18:25:06.907Z] frame 397/684 t=16.500s bytes=330552 elapsed=15.0s
+[2026-12-17T18:25:07.191Z] frame 409/684 t=17.000s bytes=347407 elapsed=15.3s
+[2026-12-17T18:25:07.494Z] frame 421/684 t=17.500s bytes=361416 elapsed=15.6s
+[2026-12-17T18:25:07.779Z] frame 433/684 t=18.000s bytes=354679 elapsed=15.9s
+[2026-12-17T18:25:08.147Z] frame 445/684 t=18.500s bytes=348442 elapsed=16.2s
+[2026-12-17T18:25:08.554Z] frame 457/684 t=19.000s bytes=342879 elapsed=16.6s
+[2026-12-17T18:25:09.066Z] frame 469/684 t=19.500s bytes=343653 elapsed=17.1s
+[2026-12-17T18:25:09.509Z] frame 481/684 t=20.000s bytes=341836 elapsed=17.6s
+[2026-12-17T18:25:10.045Z] frame 493/684 t=20.500s bytes=340095 elapsed=18.1s
+[2026-12-17T18:25:10.514Z] frame 505/684 t=21.000s bytes=339370 elapsed=18.6s
+[2026-12-17T18:25:11.034Z] frame 517/684 t=21.500s bytes=337283 elapsed=19.1s
+[2026-12-17T18:25:11.470Z] frame 529/684 t=22.000s bytes=336285 elapsed=19.5s
+[2026-12-17T18:25:11.996Z] frame 541/684 t=22.500s bytes=335669 elapsed=20.1s
+[2026-12-17T18:25:12.435Z] frame 553/684 t=23.000s bytes=294053 elapsed=20.5s
+[2026-12-17T18:25:12.784Z] frame 565/684 t=23.500s bytes=292764 elapsed=20.9s
+[2026-12-17T18:25:13.221Z] frame 577/684 t=24.000s bytes=311222 elapsed=21.3s
+[2026-12-17T18:25:13.767Z] frame 589/684 t=24.500s bytes=312281 elapsed=21.8s
+[2026-12-17T18:25:14.434Z] frame 601/684 t=25.000s bytes=312269 elapsed=22.5s
+[2026-12-17T18:25:14.991Z] frame 613/684 t=25.500s bytes=311914 elapsed=23.1s
+[2026-12-17T18:25:15.581Z] frame 625/684 t=26.000s bytes=162166 elapsed=23.7s
+[2026-12-17T18:25:16.202Z] frame 637/684 t=26.500s bytes=211003 elapsed=24.3s
+[2026-12-17T18:25:16.616Z] frame 649/684 t=27.000s bytes=211479 elapsed=24.7s
+[2026-12-17T18:25:17.000Z] frame 661/684 t=27.500s bytes=213107 elapsed=25.1s
+[2026-12-17T18:25:17.420Z] frame 673/684 t=28.000s bytes=213124 elapsed=25.5s
+[2026-12-17T18:25:17.747Z] frame 684/684 t=28.458s bytes=213644 elapsed=25.8s
+[2026-12-17T18:25:17.747Z] frames done: rendered=684 skipped=0 wall=25.8s
+[2026-12-17T18:25:17.748Z] browser console notes:
+[error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[2026-12-17T18:25:17.748Z] ffmpeg -y -hide_banner -loglevel error -framerate 24 -start_number 0 -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/source/work/frames/hero-branded-1920x1080/f_%05d.jpg -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/sound/orla-hero-28_5s.wav -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -profile:v high -level 4.0 -r 24 -g 24 -movflags +faststart -c:a aac -b:a 192k -ar 48000 -shortest /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/out/orla-hero-branded-1080p.mp4
+[2026-12-17T18:26:00.081Z] DONE {"scene":"hero-branded","title":"ORLA — The Last Light (hero, branded master)","duration":28.5,"fps":24,"frames":684,"width":1920,"height":1080,"audio":"sound/orla-hero-28_5s.wav","out":"out/orla-hero-branded-1080p.mp4","bytes":49328674,"elapsedWallSec":68.2,"timestamp":"2026-12-17T18:26:00.080Z","browserNotes":1}
+=== 18:26:03 --scene vertical --out out/orla-vertical-1080x1920.mp4 --width 1080 --height 1920 --crf 16 --audio sound/orla-vertical-14s.wav
+[2026-12-17T18:26:04.089Z] reusing server already listening on 8113
+[2026-12-17T18:26:04.890Z] open http://127.0.0.1:8113/source/player.html?scene=vertical&capture=1&w=1080&h=1920
+[2026-12-17T18:26:05.546Z] scene=vertical title="ORLA — Bitter, beautifully. (vertical 9:16)" duration=14s fps=24 frames=336 1080x1920
+[2026-12-17T18:26:05.622Z] frame 1/336 t=0.000s bytes=296867 elapsed=1.6s
+[2026-12-17T18:26:06.382Z] frame 13/336 t=0.500s bytes=295990 elapsed=2.3s
+[2026-12-17T18:26:06.790Z] frame 25/336 t=1.000s bytes=304948 elapsed=2.7s
+[2026-12-17T18:26:07.333Z] frame 37/336 t=1.500s bytes=292609 elapsed=3.3s
+[2026-12-17T18:26:08.068Z] frame 49/336 t=2.000s bytes=309107 elapsed=4.0s
+[2026-12-17T18:26:08.518Z] frame 61/336 t=2.500s bytes=318125 elapsed=4.5s
+[2026-12-17T18:26:08.985Z] frame 73/336 t=3.000s bytes=320692 elapsed=4.9s
+[2026-12-17T18:26:09.377Z] frame 85/336 t=3.500s bytes=321509 elapsed=5.3s
+[2026-12-17T18:26:09.688Z] frame 97/336 t=4.000s bytes=319873 elapsed=5.6s
+[2026-12-17T18:26:09.992Z] frame 109/336 t=4.500s bytes=318542 elapsed=5.9s
+[2026-12-17T18:26:10.521Z] frame 121/336 t=5.000s bytes=285393 elapsed=6.5s
+[2026-12-17T18:26:11.344Z] frame 133/336 t=5.500s bytes=402927 elapsed=7.3s
+[2026-12-17T18:26:11.865Z] frame 145/336 t=6.000s bytes=385123 elapsed=7.8s
+[2026-12-17T18:26:12.562Z] frame 157/336 t=6.500s bytes=386242 elapsed=8.5s
+[2026-12-17T18:26:13.510Z] frame 169/336 t=7.000s bytes=388101 elapsed=9.4s
+[2026-12-17T18:26:14.411Z] frame 181/336 t=7.500s bytes=384282 elapsed=10.3s
+[2026-12-17T18:26:15.079Z] frame 193/336 t=8.000s bytes=384104 elapsed=11.0s
+[2026-12-17T18:26:15.809Z] frame 205/336 t=8.500s bytes=378160 elapsed=11.7s
+[2026-12-17T18:26:16.516Z] frame 217/336 t=9.000s bytes=372797 elapsed=12.5s
+[2026-12-17T18:26:17.052Z] frame 229/336 t=9.500s bytes=371139 elapsed=13.0s
+[2026-12-17T18:26:17.585Z] frame 241/336 t=10.000s bytes=286411 elapsed=13.5s
+[2026-12-17T18:26:18.093Z] frame 253/336 t=10.500s bytes=299146 elapsed=14.0s
+[2026-12-17T18:26:18.472Z] frame 265/336 t=11.000s bytes=302537 elapsed=14.4s
+[2026-12-17T18:26:18.945Z] frame 277/336 t=11.500s bytes=302588 elapsed=14.9s
+[2026-12-17T18:26:19.379Z] frame 289/336 t=12.000s bytes=302611 elapsed=15.3s
+[2026-12-17T18:26:19.839Z] frame 301/336 t=12.500s bytes=287160 elapsed=15.8s
+[2026-12-17T18:26:20.392Z] frame 313/336 t=13.000s bytes=313408 elapsed=16.3s
+[2026-12-17T18:26:20.880Z] frame 325/336 t=13.500s bytes=320413 elapsed=16.8s
+[2026-12-17T18:26:21.370Z] frame 336/336 t=13.958s bytes=322215 elapsed=17.3s
+[2026-12-17T18:26:21.370Z] frames done: rendered=336 skipped=0 wall=17.3s
+[2026-12-17T18:26:21.370Z] browser console notes:
+[error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[2026-12-17T18:26:21.370Z] ffmpeg -y -hide_banner -loglevel error -framerate 24 -start_number 0 -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/source/work/frames/vertical-1080x1920/f_%05d.jpg -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/sound/orla-vertical-14s.wav -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -profile:v high -level 4.0 -r 24 -g 24 -movflags +faststart -c:a aac -b:a 192k -ar 48000 -shortest /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/out/orla-vertical-1080x1920.mp4
+[2026-12-17T18:27:01.713Z] DONE {"scene":"vertical","title":"ORLA — Bitter, beautifully. (vertical 9:16)","duration":14,"fps":24,"frames":336,"width":1080,"height":1920,"audio":"sound/orla-vertical-14s.wav","out":"out/orla-vertical-1080x1920.mp4","bytes":27676720,"elapsedWallSec":57.6,"timestamp":"2026-12-17T18:27:01.711Z","browserNotes":1}
+=== 18:27:02 --scene cut6 --out out/orla-cutdown-6s-1080p.mp4 --width 1920 --height 1080 --crf 16 --audio sound/orla-cutdown-6s.wav
+[2026-12-17T18:27:03.226Z] reusing server already listening on 8113
+[2026-12-17T18:27:04.446Z] open http://127.0.0.1:8113/source/player.html?scene=cut6&capture=1&w=1920&h=1080
+[2026-12-17T18:27:05.167Z] scene=cut6 title="ORLA — 6 s cutdown" duration=6s fps=24 frames=144 1920x1080
+[2026-12-17T18:27:05.248Z] frame 1/144 t=0.000s bytes=265286 elapsed=2.0s
+[2026-12-17T18:27:05.857Z] frame 13/144 t=0.500s bytes=244579 elapsed=2.7s
+[2026-12-17T18:27:06.479Z] frame 25/144 t=1.000s bytes=288896 elapsed=3.3s
+[2026-12-17T18:27:07.018Z] frame 37/144 t=1.500s bytes=296541 elapsed=3.8s
+[2026-12-17T18:27:07.618Z] frame 49/144 t=2.000s bytes=292101 elapsed=4.4s
+[2026-12-17T18:27:08.219Z] frame 61/144 t=2.500s bytes=272415 elapsed=5.0s
+[2026-12-17T18:27:08.995Z] frame 73/144 t=3.000s bytes=337272 elapsed=5.8s
+[2026-12-17T18:27:09.660Z] frame 85/144 t=3.500s bytes=375615 elapsed=6.5s
+[2026-12-17T18:27:10.426Z] frame 97/144 t=4.000s bytes=370982 elapsed=7.2s
+[2026-12-17T18:27:11.245Z] frame 109/144 t=4.500s bytes=204143 elapsed=8.0s
+[2026-12-17T18:27:11.924Z] frame 121/144 t=5.000s bytes=259664 elapsed=8.7s
+[2026-12-17T18:27:12.589Z] frame 133/144 t=5.500s bytes=260588 elapsed=9.4s
+[2026-12-17T18:27:13.149Z] frame 144/144 t=5.958s bytes=260980 elapsed=9.9s
+[2026-12-17T18:27:13.149Z] frames done: rendered=144 skipped=0 wall=9.9s
+[2026-12-17T18:27:13.149Z] browser console notes:
+[error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[2026-12-17T18:27:13.150Z] ffmpeg -y -hide_banner -loglevel error -framerate 24 -start_number 0 -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/source/work/frames/cut6-1920x1080/f_%05d.jpg -i /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/sound/orla-cutdown-6s.wav -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -profile:v high -level 4.0 -r 24 -g 24 -movflags +faststart -c:a aac -b:a 192k -ar 48000 -shortest /Users/yasarshehzad/.t3/scratch/2026-12-17-benchmark-06-the-autonomous-creative-0bd6bef8/projects/motion/stage-b/out/orla-cutdown-6s-1080p.mp4
+[2026-12-17T18:27:37.434Z] DONE {"scene":"cut6","title":"ORLA — 6 s cutdown","duration":6,"fps":24,"frames":144,"width":1920,"height":1080,"audio":"sound/orla-cutdown-6s.wav","out":"out/orla-cutdown-6s-1080p.mp4","bytes":12035350,"elapsedWallSec":34.2,"timestamp":"2026-12-17T18:27:37.433Z","browserNotes":1}
+=== render_finals done FAIL=0 18:27:38
+[gpu-queue] DONE 1797531694-60736-28239|orla-final-render exit=0 18:27:39Z
+EXIT=0

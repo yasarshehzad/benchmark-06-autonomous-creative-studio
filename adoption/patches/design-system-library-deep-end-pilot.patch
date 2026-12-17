@@ -1,0 +1,32 @@
+From 58a9a84d52fe998b5d306c147da4632bdb17f67a Mon Sep 17 00:00:00 2001
+From: Benchmark 06 <benchmark06@local>
+Date: Thu, 17 Dec 2026 19:15:14 +0000
+Subject: [PATCH] Record Deep End immersive gallery pilot (Benchmark 06)
+
+---
+ .../2026-12-17-b06-deep-end-immersive-gallery.md    | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+ create mode 100644 research/2026-12-17-b06-deep-end-immersive-gallery.md
+
+diff --git a/research/2026-12-17-b06-deep-end-immersive-gallery.md b/research/2026-12-17-b06-deep-end-immersive-gallery.md
+new file mode 100644
+index 0000000..85e89c3
+--- /dev/null
++++ b/research/2026-12-17-b06-deep-end-immersive-gallery.md
+@@ -0,0 +1,13 @@
++# Deep End — immersive gallery website (Benchmark 06 pilot)
++
++Source: [https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio](https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio) · evidence: `reports/website.html`, `reports/critics.html`, `reports/adoption-b-website-production-workflow.html`.
++
++- **Fictional project:** Deep End gallery inside a drained Jubilee Lido; *Dry Spell* (21 Nov 2026 – 28 Feb 2027), four invented artists; not Saffron Gallery and not a real client.
++- **Concepts:** Deep End (selected), Static (neon broadcast), Storey (isometric wayfinding). Each static page had its own identity and real copy.
++- **Opus direction effect:** cut 7 bands/6,621 px to 5 bands/4,499 px; removed marquee, caption, table, band image and repeated cards; moved works into one 3D tour strip; reset the scene to winter 15:20 with 160 glazed shards, 62 floats, transmissive lenses, fringed towels; set exact copy/palette/type and performance budgets.
++- **Blind site critics (same-model, 85% weight coverage):** Stage A 83.50 → Stage B 88.59 → Stage C 88.67. Both ranked C first/tied and A last; main weakness left: pale/stylised 3D scene and missing labels inside canvas.
++- **Measured:** initial JS 5.9 KB gzip + lido chunk 168.2 KB gzip dynamic import; 60.2 fps, 126 draw calls sampled; 62 text elements/406 words, 0 uppercase-styled, min 14 px; 0 console errors; fallback/no-JS/deep links work.
++- **Stage C control edits worth reusing:** factual copy contradictions removed; sun disc moved off the hero sign; live scene key raised/ambient lowered/lower sun; whole-basin camera moved closer. Baked stills need re-rendering if scene controls change.
++- **Limits:** no physical phone/Safari/Firefox; stylised procedural 3D; static stills not re-rendered after C scene tweaks; no real booking backend.
++
++**Rule for future gallery/cultural sites:** run 3 concepts first; give Opus the real captures; one owning 3D image/space; integrate works into the 3D tour instead of separate cards; count text.
+-- 
+2.54.0 (Apple Git-157)
+

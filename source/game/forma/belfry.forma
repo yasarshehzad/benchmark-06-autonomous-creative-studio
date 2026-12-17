@@ -1,0 +1,129 @@
+# FENLIGHT - The Drowned Belfry (hero environment asset)
+# Forma 0.4.6, Z-up, metres. Front faces -Y (three.js +Z).
+
+# --- Stepped octagonal plinth -------------------------------------------------
+_p1 = cyl(5.0, 0.35, segs=8) | rot(0,0,22.5) | move(0,0,0.175)
+_p2 = cyl(4.45, 0.35, segs=8) | rot(0,0,22.5) | move(0,0,0.525)
+_p3 = cyl(3.9, 0.40, segs=8) | rot(0,0,22.5) | move(0,0,0.90)
+plinth = _p1 | add(_p2) | add(_p3) | bevel("top_rim", 0.06, 1) | mat("belfry_stone_dark", color=(0.20,0.25,0.27), roughness=0.9) | group("belfry/plinth")
+
+# stair treads to south porch
+_s1 = box(2.6, 0.7, 0.22) | move(0,-4.65,0.79)
+_s2 = box(2.9, 0.7, 0.22) | move(0,-5.05,0.57)
+_s3 = box(3.2, 0.7, 0.22) | move(0,-5.45,0.35)
+stairs = _s1 | add(_s2) | add(_s3) | bevel("all", 0.04, 1) | mat("belfry_stone_mid", color=(0.30,0.35,0.36), roughness=0.86) | group("belfry/stairs")
+
+# --- Corner piers ------------------------------------------------------------
+_pier = box(1.0, 1.0, 5.1) | bevel("vertical", 0.08, 1) | move(1.62,1.62,3.65)
+_plinth_cap = box(1.3, 1.3, 0.45) | bevel("all", 0.05, 1) | move(1.62,1.62,1.32)
+_cap = box(1.22, 1.22, 0.36) | bevel("all", 0.05, 1) | move(1.62,1.62,6.18)
+piers = _pier | add(_plinth_cap) | add(_cap) | rot(0,0,90) | add(_pier | rot(0,0,180) | add(_plinth_cap | rot(0,0,180)) | add(_cap | rot(0,0,180))) | add(_pier | rot(0,0,270) | add(_plinth_cap | rot(0,0,270)) | add(_cap | rot(0,0,270))) | add(_pier | add(_plinth_cap) | add(_cap)) | mat("belfry_stone_mid", color=(0.30,0.35,0.36), roughness=0.86) | group("belfry/piers")
+
+# --- Open arch walls on four faces (jambs + radial voussoirs) ------------------
+_jamb = box(0.72, 0.52, 2.35) | move(1.28, -1.78, 2.28)
+_jamb_cap = box(0.82, 0.62, 0.16) | move(1.28, -1.78, 3.50)
+_band = box(2.55, 0.50, 0.58) | move(0, -1.78, 5.95)
+_keystone = box(0.34, 0.64, 0.74) | bevel("all", 0.04, 1) | move(0, -1.80, 4.82)
+_face = _jamb | add(_jamb | mirror("x")) | add(_jamb_cap) | add(_jamb_cap | mirror("x")) | add(_band) | add(_keystone)
+_wall = _face | rot(0,0,90) | add(_face | rot(0,0,180)) | add(_face | rot(0,0,270)) | add(_face)
+walls = _wall | mat("belfry_stone_mid", color=(0.30,0.35,0.36), roughness=0.86) | group("belfry/walls")
+
+# voussoirs (shared prototype, instanced)
+_v = box(0.36, 0.58, 0.50) | bevel("all", 0.03, 1) | mat("belfry_stone_light", color=(0.40,0.44,0.42), roughness=0.84)
+inst(_v, at=[(-1.08,-1.80,3.72),(-0.86,-1.80,4.16),(-0.48,-1.80,4.48),(0.0,-1.80,4.58),(0.48,-1.80,4.48),(0.86,-1.80,4.16),(1.08,-1.80,3.72)], rot=[(0,0,-55),(0,0,-35),(0,0,-18),(0,0,0),(0,0,18),(0,0,35),(0,0,55)], group="belfry/voussoirs_east")
+inst(_v, at=[(-1.08,1.80,3.72),(-0.86,1.80,4.16),(-0.48,1.80,4.48),(0.0,1.80,4.58),(0.48,1.80,4.48),(0.86,1.80,4.16),(1.08,1.80,3.72)], rot=[(0,0,55),(0,0,35),(0,0,18),(0,0,0),(0,0,-18),(0,0,-35),(0,0,-55)], group="belfry/voussoirs_west")
+inst(_v, at=[(1.80,-1.08,3.72),(1.80,-0.86,4.16),(1.80,-0.48,4.48),(1.80,0.0,4.58),(1.80,0.48,4.48),(1.80,0.86,4.16),(1.80,1.08,3.72)], rot=[(0,0,35),(0,0,55),(0,0,72),(0,0,90),(0,0,108),(0,0,125),(0,0,145)], group="belfry/voussoirs_north")
+inst(_v, at=[(-1.80,-1.08,3.72),(-1.80,-0.86,4.16),(-1.80,-0.48,4.48),(-1.80,0.0,4.58),(-1.80,0.48,4.48),(-1.80,0.86,4.16),(-1.80,1.08,3.72)], rot=[(0,0,-35),(0,0,-55),(0,0,-72),(0,0,-90),(0,0,-108),(0,0,-125),(0,0,-145)], group="belfry/voussoirs_south")
+
+# --- Interior floor, bell frame, and the Great Bell -----------------------------
+_floor = cyl(2.35, 0.12, segs=16) | move(0,0,1.16)
+_altar = cyl(0.75, 0.55, segs=12) | bevel("top_rim", 0.05, 1) | move(0,0,1.49)
+_altar_top = cyl(0.92, 0.14, segs=12) | bevel("top_rim", 0.04, 0) | move(0,0,1.82)
+_charm = sphere(0.16, segs=16) | mat("glow_mint", color=(0.45,1.0,0.72), emissive=(0.25,0.95,0.55), roughness=0.3)
+inst(_charm, at=[(0.35,0.2,1.98),(-0.28,0.3,2.02),(0.05,-0.36,2.04)], group="belfry/altar_charms")
+interior_floor = _floor | add(_altar) | add(_altar_top) | mat("belfry_stone_dark", color=(0.20,0.25,0.27), roughness=0.9) | group("belfry/interior_floor")
+
+# timber bell frame (inside, visible through arches)
+_beam = box(3.5, 0.34, 0.36) | bevel("all", 0.04, 1) | move(0,0,6.05)
+_post = box(0.32, 0.32, 4.6) | move(1.35,0,3.7)
+bell_frame = _beam | add(_post) | add(_post | mirror("x")) | add(box(0.28,0.28,1.0) | move(0,-0.0,5.35)) | mat("belfry_timber", color=(0.22,0.14,0.09), roughness=0.82) | group("belfry/bell_frame")
+
+# bell profile via revolve: (radius, z)
+_bellprof = [(0.62,0.0),(0.74,0.06),(0.80,0.22),(0.72,0.50),(0.60,0.92),(0.52,1.22),(0.44,1.32),(0.30,1.36),(0.26,1.44)]
+_bellbody = revolve(_bellprof, segs=28) | move(0,0,3.62) | smooth(40) | mat("belfry_bell", color=(0.78,0.52,0.22), metallic=0.85, roughness=0.32)
+_belllip = torus(0.66, 0.075, segs=28) | move(0,0,3.68) | smooth(50) | mat("belfry_bell", color=(0.78,0.52,0.22), metallic=0.85, roughness=0.32)
+_bellband = torus(0.60, 0.045, segs=28) | move(0,0,4.30) | smooth(50) | mat("belfry_bell", color=(0.78,0.52,0.22), metallic=0.85, roughness=0.32)
+_yoke = box(1.55, 0.28, 0.26) | bevel("all", 0.04, 1) | move(0,0,5.16) | mat("belfry_timber", color=(0.22,0.14,0.09), roughness=0.82)
+_chain = cyl(0.07, 0.5, segs=8) | move(0,0,5.32) | mat("belfry_iron", color=(0.07,0.09,0.11), metallic=0.8, roughness=0.42)
+_clapper = sphere(0.17, segs=12) | move(0,0,3.42) | mat("belfry_iron", color=(0.07,0.09,0.11), metallic=0.8, roughness=0.42)
+_emblem = torus(0.24, 0.035, segs=20) | rot(90,0,0) | move(0,-0.79,4.08) | mat("glow_gold", color=(0.95,0.9,0.35), emissive=(0.9,0.8,0.2), roughness=0.35)
+bell = _bellbody | add(_belllip) | add(_bellband) | add(_yoke) | add(_chain) | add(_clapper) | add(_emblem) | group("belfry/bell")
+
+# --- Cornice, gallery, copper roof ---------------------------------------------
+_cornice1 = cyl(3.05, 0.30, segs=8) | rot(0,0,22.5) | move(0,0,6.56)
+_cornice2 = box(4.35, 4.35, 0.22) | bevel("all", 0.05, 1) | move(0,0,6.80)
+_cornice3 = box(3.85, 3.85, 0.24) | bevel("all", 0.05, 1) | move(0,0,7.02)
+cornice = _cornice1 | add(_cornice2) | add(_cornice3) | mat("belfry_stone_light", color=(0.40,0.44,0.42), roughness=0.84) | group("belfry/cornice")
+
+# open timber lantern gallery under the spire
+_gpost = box(0.22, 0.22, 1.35) | move(1.45,1.45,7.78)
+_gpost2 = box(0.22, 0.22, 1.35) | move(-1.45,1.45,7.78)
+_gpost3 = box(0.22, 0.22, 1.35) | move(-1.45,-1.45,7.78)
+_gpost4 = box(0.22, 0.22, 1.35) | move(1.45,-1.45,7.78)
+_gring = box(3.4, 0.16, 0.16) | move(0,1.45,8.35)
+_gring2 = box(0.16, 3.4, 0.16) | move(1.45,0,8.35)
+gallery = _gpost | add(_gpost2) | add(_gpost3) | add(_gpost4) | add(_gring) | add(_gring2) | add(_gring | rot(0,0,90)) | mat("belfry_timber", color=(0.22,0.14,0.09), roughness=0.82) | group("belfry/gallery")
+
+# glowing inner beacon (switched on at completion via material name)
+beacon = cyl(0.55, 1.0, segs=12) | move(0,0,8.0) | mat("glow_beacon", color=(1.0,0.78,0.42), emissive=(1.0,0.62,0.25), roughness=0.3) | group("belfry/beacon")
+
+_eaves = cone(3.9, 2.9, 0.55, segs=8) | rot(0,0,22.5) | move(0,0,9.12) | smooth(20) | mat("belfry_copper", color=(0.10,0.42,0.38), metallic=0.55, roughness=0.5)
+_roofmid = cone(3.05, 1.55, 1.9, segs=8) | rot(0,0,22.5) | move(0,0,10.30) | smooth(20) | mat("belfry_copper", color=(0.10,0.42,0.38), metallic=0.55, roughness=0.5)
+_roofup = cone(1.8, 0.55, 1.75, segs=8) | rot(0,0,22.5) | move(0,0,12.0) | smooth(20) | mat("belfry_copper", color=(0.10,0.42,0.38), metallic=0.55, roughness=0.5)
+_eave_trim = torus(3.55, 0.11, segs=8) | rot(0,0,22.5) | move(0,0,9.38) | smooth(30) | mat("belfry_brass", color=(0.78,0.55,0.24), metallic=0.8, roughness=0.35)
+_ridge = torus(1.5, 0.09, segs=8) | rot(0,0,22.5) | move(0,0,11.62) | mat("belfry_brass", color=(0.78,0.55,0.24), metallic=0.8, roughness=0.35)
+roof = _eaves | add(_roofmid) | add(_roofup) | add(_eave_trim) | add(_ridge) | group("belfry/roof")
+
+# crooked crozier finial
+_fin1 = cyl(0.13, 1.25, segs=10) | move(0,0,13.25)
+_fin2 = sphere(0.34, segs=16) | move(0,0,13.92)
+_fin3 = torus(0.52, 0.075, segs=24) | rot(90,0,0) | move(0.52,0,14.55)
+_fin4 = sphere(0.18, segs=12) | move(0,0,14.75)
+_fin5 = cone(0.3, 0.02, 1.15, segs=8) | move(0,0,15.25) | smooth(20)
+finial = _fin1 | add(_fin2) | add(_fin3) | add(_fin4) | add(_fin5) | mat("belfry_brass", color=(0.78,0.55,0.24), metallic=0.8, roughness=0.35) | group("belfry/finial")
+
+# --- Three progress lanterns hung on the south buttresses ----------------------
+_arm = box(0.12, 1.0, 0.12) | move(2.15,-2.55,4.55)
+_hook = torus(0.14, 0.035, segs=12) | rot(90,0,0) | move(2.15,-2.98,4.38)
+_bracket = box(0.14, 0.14, 0.9) | move(2.15,-2.25,4.3)
+_lant_top = cone(0.32, 0.14, 0.28, segs=8) | move(2.15,-2.98,4.05) | smooth(20) | mat("belfry_iron", color=(0.07,0.09,0.11), metallic=0.8, roughness=0.42)
+_lant_base = cyl(0.22, 0.10, segs=8) | move(2.15,-2.98,3.18) | mat("belfry_iron", color=(0.07,0.09,0.11), metallic=0.8, roughness=0.42)
+lantern_brackets = _arm | add(_hook) | add(_bracket) | add(_lant_top) | add(_lant_base) | mat("belfry_iron", color=(0.07,0.09,0.11), metallic=0.8, roughness=0.42) | group("belfry/lantern_brackets")
+
+_glass_c = sphere(0.25, segs=16) | move(0,-0.73,3.68) | mat("glow_lantern_coral", color=(1.0,0.42,0.26), emissive=(1.0,0.28,0.12), roughness=0.25)
+_glass_b = sphere(0.25, segs=16) | move(-0.73,0,3.68) | mat("glow_lantern_blue", color=(0.36,0.74,1.0), emissive=(0.2,0.55,1.0), roughness=0.25)
+_glass_g = sphere(0.25, segs=16) | move(0,0.73,3.68) | mat("glow_lantern_gold", color=(1.0,0.9,0.4), emissive=(0.95,0.78,0.2), roughness=0.25)
+lanterns = _glass_c | add(_glass_b) | add(_glass_g) | group("belfry/progress_lanterns")
+
+# four outer hanging lanterns (warm, always lit) at the corners
+_cage = torus(0.19, 0.035, segs=12) | rot(90,0,0)
+_cgl = sphere(0.2, segs=12) | mat("glow_warm", color=(1.0,0.68,0.34), emissive=(1.0,0.5,0.16), roughness=0.25)
+inst(_cgl, at=[(2.55,-2.55,3.95),(-2.55,-2.55,3.95),(2.55,2.55,3.95),(-2.55,2.55,3.95)], group="belfry/porch_glows")
+_ch = box(0.09,0.09,0.45) | mat("belfry_iron", color=(0.07,0.09,0.11), metallic=0.8, roughness=0.42)
+inst(_ch, at=[(2.55,-2.55,4.3),(-2.55,-2.55,4.3),(2.55,2.55,4.3),(-2.55,2.55,4.3)], group="belfry/porch_chains")
+
+# --- Moss, lichen, tufts (biome signature) -------------------------------------
+_moss1 = sphere(1.0, segs=14) | scale(1.5, 1.1, 0.16) | move(2.6,-2.5,1.12)
+_moss2 = sphere(1.0, segs=14) | scale(1.2, 0.8, 0.14) | move(-2.8,-1.5,1.12)
+_moss3 = sphere(1.0, segs=14) | scale(1.0, 0.9, 0.13) | move(-1.2,-3.3,0.72)
+_moss4 = sphere(1.0, segs=14) | scale(0.9, 1.3, 0.12) | move(1.4,3.0,1.52)
+_moss5 = sphere(1.0, segs=14) | scale(1.2, 0.7, 0.10) | move(-0.6,3.3,1.52)
+_moss6 = sphere(1.0, segs=14) | scale(1.6, 0.6, 0.12) | move(-2.9,2.2,0.72)
+moss = _moss1 | add(_moss2) | add(_moss3) | add(_moss4) | add(_moss5) | add(_moss6) | smooth(60) | mat("moss", color=(0.14,0.32,0.20), roughness=0.98) | group("belfry/moss")
+
+# ivy vines climbing the north-west pier
+_v1 = tube(bezier([(-1.9,-1.2,1.2),(-2.15,-1.55,2.6),(-1.95,-1.9,3.8),(-2.1,-1.75,5.2),(-1.8,-1.5,6.4)], 20), 0.055) | mat("moss_deep", color=(0.10,0.26,0.16), roughness=0.95)
+_v2 = tube(bezier([(-1.9,-1.2,1.4),(-2.3,-0.7,2.2),(-2.1,-0.2,3.0)], 12), 0.04) | mat("moss_deep", color=(0.10,0.26,0.16), roughness=0.95)
+_leaf = sphere(0.22, segs=8) | scale(1.0, 0.55, 0.22) | mat("moss_leaf", color=(0.20,0.42,0.24), roughness=0.9)
+vines = _v1 | add(_v2) | group("belfry/vines")
+inst(_leaf, at=[(-2.25,-1.45,2.2),(-2.32,-1.7,2.9),(-2.2,-1.82,3.6),(-2.15,-1.9,4.3),(-2.22,-1.72,5.0),(-2.0,-1.6,5.7),(-2.35,-0.9,2.3),(-2.45,-0.55,2.8),(-2.3,-0.2,3.1)], rot=[(30,20,10),(25,-15,40),(35,10,-20),(28,25,15),(30,-20,30),(25,15,-10),(20,-30,20),(30,20,50),(35,10,-25)], group="belfry/ivy_leaves")

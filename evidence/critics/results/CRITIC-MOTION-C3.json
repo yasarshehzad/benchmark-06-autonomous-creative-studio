@@ -1,0 +1,57 @@
+{
+  "project": "motion",
+  "criteria": ["visual_craftsmanship","art_direction_originality","preservation_consistency","simplicity_restraint","motion_pacing","technical_performance"],
+  "weights": {"visual_craftsmanship":0.30,"art_direction_originality":0.20,"preservation_consistency":0.20,"simplicity_restraint":0.15,"motion_pacing":0.10,"technical_performance":0.05},
+  "candidates": {
+    "D": {
+      "scores": {"visual_craftsmanship": 79, "art_direction_originality": 86, "preservation_consistency": 72, "simplicity_restraint": 76, "motion_pacing": null, "technical_performance": null},
+      "weighted_mean": 78.47,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Ownable 'Sundown Service' identity: sun-disc-with-dot motif, tangerine/cream/navy palette, editorial serif and a memorable giant-wordmark end card.",
+        "Hero sequence stages a clear product ritual (sun backdrop, tilt-pour, slice, tableau) with readable subjects.",
+        "Brand board shows confident typographic hierarchy and a coherent type/colour system."
+      ],
+      "weaknesses": [
+        "Material truth is soft: opaque plastic-looking liquid, ribbon-like pour, stiff glass rim, flat orange slice, label warp, and a flat green-lit 'glass macro' with no macro texture.",
+        "Severe quality drop on the Prototype B contact sheet: clipped bottle, white pedestal, flat orange 'wheel', tangled red pour.",
+        "Clutter and microtext: contact-sheet fps/resolution/timecode/frame-number chrome, dense board copy and material bullets, tiny end-card corner microtext, thin concentric arcs; hero is a one-hue orange wash."
+      ]
+    },
+    "F": {
+      "scores": {"visual_craftsmanship": 89, "art_direction_originality": 89, "preservation_consistency": 88, "simplicity_restraint": 91, "motion_pacing": null, "technical_performance": null},
+      "weighted_mean": 89.12,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Best material modelling in the pack: fluted glass, condensation droplets, knurled gold cap with inlaid sun emblem, refractive liquid and tabletop caustic glow.",
+        "Disciplined, ownable 'Blue Hour / Eclipse' art direction: ultramarine/violet, warm orange, cream and gold horizon, serif wordmark with orange dot, eclipse-slice motif.",
+        "Strong restraint and cross-format consistency: no fake specs or badge clutter; end card and 4:5 Blue Hour visual are confident and clean."
+      ],
+      "weaknesses": [
+        "Local material/readability lapses: 54% liquid macro has synthetic concentric rings, pour is smooth/plastic, 29% frame is an indistinct dark blur, label wordmark washes out to grey.",
+        "Supporting art is uneven: Eclipse poster is flatter/vector-like than photoreal renders; Flutes 4:5 crop is crowded with ghosted label band and oversized disc; 16:9 card has dead navy bands.",
+        "Decorative leftovers to remove: stray mini 'ORLA' at bottom of Flutes and illegible label sub-lines; floating slice reads as a flat coin."
+      ]
+    },
+    "H": {
+      "scores": {"visual_craftsmanship": 89, "art_direction_originality": 89, "preservation_consistency": 87, "simplicity_restraint": 91, "motion_pacing": null, "technical_performance": null},
+      "weighted_mean": 88.88,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Identical to F in material craft, blue-hour/eclipse identity and restraint across hero, product/material and key-visual views.",
+        "Right-aligned 88% tagline leaves more open navy above the bottle, a plausible compositional alternative.",
+        "Matches F's strong end card, 4:5 key visual and poster system everywhere else."
+      ],
+      "weaknesses": [
+        "Carries every F lapse: drawn liquid rings, plastic-looking pour, near-black 29% frame, washed-out label and visible label micro-lines.",
+        "At 88% the tagline sits top right, inconsistent with the top-left lockup in the identical 02 blue-hour packshot—minor cross-view mismatch.",
+        "Same clutter to remove as F (stray mini 'ORLA', illegible label sub-lines, synthetic ripple rings); otherwise a near-duplicate, so separation is a tiebreak."
+      ]
+    }
+  },
+  "ranking": ["F","H","D"],
+  "best": "F",
+  "recommendation": "Ship F. Its fluted glass, condensation, knurled gold cap, refractive caustic light and disciplined blue-hour/eclipse palette deliver the most convincing premium product world, and that quality holds across hero frames, material shots and key visuals. It still lacks fully believable liquid-surface behaviour in the concentric-ring macro, a legible label wordmark in backlit and wide shots, and a graphic poster and Flutes crop as resolved as its best renders. The tension is that D has the more distinctive editorial end card and a stronger ritual narrative, but its plastic materials and crude Prototype B sheet keep it well below; F and H are visually the same work, separated only by the 88% tagline alignment, so that ordering is a tiebreak rather than a meaningful quality gap."
+  ,
+  "confidence": "high"
+}

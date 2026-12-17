@@ -1,0 +1,66 @@
+{
+  "title": {
+    "wordmark": "Fenlight",
+    "tagline": "Three lost lights. One sleeping bell.",
+    "cta": "Enter the fen",
+    "foot": "Best with sound"
+  },
+  "loading": {
+    "wordmark": "Fenlight",
+    "phases": ["Kindling the wicks…", "Raising the belfry…", "Waking the willows…", "Filling the lanterns…"]
+  },
+  "objectives": {
+    "find": "Find the three lost lights",
+    "ring": "Ring the belfry bell",
+    "awake": "The fen is awake"
+  },
+  "prompts": {
+    "pell": "Talk to Old Pell",
+    "ember": "Take the ember",
+    "moth": "Take the moth light",
+    "moss": "Take the moss light",
+    "bell": "Ring the bell"
+  },
+  "verbs": {
+    "pell": "Talk",
+    "ember": "Take",
+    "moth": "Take",
+    "moss": "Take",
+    "bell": "Ring",
+    "idle": "Interact"
+  },
+  "hints": [
+    ["WASD", "move"],
+    ["Drag", "look"],
+    ["E", "interact"]
+  ],
+  "speaker": "Old Pell",
+  "speech": {
+    "welcome": "Evening, little wick. The bell has lost its three lights. Bring them home and the whole fen will wake.",
+    "intro": "Three lights are lost: an ember in the reeds, a moth at the rise, and a moss-light by the moonwell. Follow the beams — they will not hide from you.",
+    "one": "One light is home in the belfry. Two still wander the marsh — look for the coloured beams beyond the boardwalks.",
+    "two": "Two lights home, one still out there. You are nearly done, little wick.",
+    "all": "All three are home! Climb the belfry steps and wake the old bell. Ring it true, little wick.",
+    "done": "Hear that? The whole fen is singing now. Stay as long as you like."
+  },
+  "complete": {
+    "title": "The fen is awake.",
+    "copy": "Every lantern in the marsh remembers its light.",
+    "timeTemplate": "You woke it in {time}.",
+    "primary": "Wander the fen",
+    "secondary": "Play again"
+  },
+  "aria": {
+    "canvas": "Fenlight game view",
+    "mute": "Mute sound",
+    "unmute": "Unmute sound",
+    "interact": "Interact",
+    "pips": "Lost lights: {n} of 3"
+  },
+  "fallback": {
+    "wordmark": "Fenlight",
+    "title": "The fen cannot draw here.",
+    "copy": "This fable needs WebGL, which is switched off or unavailable in this browser. Turn on hardware acceleration or open the page in a current browser to wake the belfry.",
+    "noscript": "Fenlight needs JavaScript and WebGL to run."
+  }
+}

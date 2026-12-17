@@ -1,0 +1,102 @@
+{
+  "method": {
+    "hero": "per-frame mean abs RGB difference between the typography-free and branded 1080p masters (480\u00d7270 decode, threshold 0.6/255, 1-frame gaps merged); free master is identical picture with 0 overlay text",
+    "vertical": "bright cream text pixels (r>205,g>190,b>150, r-b 4..80, sum>560) counted per frame in the band y 14%\u201347%, \u226580 px threshold; 540\u00d7960 decode",
+    "cutdown": "frames whose mean RGB > 150 (cream poster card)"
+  },
+  "hero_free": {
+    "overlay_text_moments": 0,
+    "label_only": true,
+    "detected_windows_t": []
+  },
+  "hero_branded": {
+    "declared_from_copy_json": [
+      {
+        "id": "tagline_packshot",
+        "text": "The last light, poured.",
+        "on": 23.6,
+        "off": 25.8
+      },
+      {
+        "id": "endcard",
+        "text": "ORLA / APERITIVO",
+        "on": 26.0,
+        "off": 28.5
+      }
+    ],
+    "detected_windows_t": [
+      [
+        23.625,
+        25.833
+      ],
+      [
+        26.0,
+        28.5
+      ]
+    ],
+    "count": 2
+  },
+  "vertical": {
+    "declared_from_copy_json": [
+      {
+        "id": "signoff",
+        "text": "Bitter, beautifully.",
+        "on": 10.4,
+        "off": 12.4
+      },
+      {
+        "id": "endcard_lockup",
+        "text": "ORLA / APERITIVO",
+        "on": 12.6,
+        "off": 14.0
+      }
+    ],
+    "detected_windows_t": [
+      [
+        10.542,
+        12.333
+      ],
+      [
+        12.75,
+        14.0
+      ]
+    ],
+    "count": 2,
+    "note": "heuristic also fires on the bright gold cap / sun disc in beats 1\u20132 (0\u20135.6 s); type windows within the packshot beat (t \u2265 10.0 s) are the two listed",
+    "all_bright_windows_t": [
+      [
+        0.0,
+        1.292
+      ],
+      [
+        1.5,
+        5.542
+      ],
+      [
+        10.542,
+        12.333
+      ],
+      [
+        12.75,
+        14.0
+      ]
+    ]
+  },
+  "cutdown": {
+    "declared_from_copy_json": [
+      {
+        "id": "cream_card",
+        "text": "ORLA / Bitter, beautifully.",
+        "on": 4.4,
+        "off": 6.0
+      }
+    ],
+    "detected_windows_t": [
+      [
+        4.417,
+        6.0
+      ]
+    ],
+    "count": 1
+  }
+}

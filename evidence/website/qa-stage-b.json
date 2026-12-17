@@ -1,0 +1,1137 @@
+{
+  "measured_utc": "2026-12-17T18:37:10.656Z",
+  "console": {
+    "desktop": [],
+    "fallback": [],
+    "mobile": [],
+    "deeplink": [],
+    "desktopErrorCount": 0,
+    "fallbackErrorCount": 0,
+    "mobileErrorCount": 0,
+    "deeplinkErrorCount": 0
+  },
+  "pages": {
+    "desktop": {
+      "title": "Deep End — Dry Spell at the Jubilee Lido",
+      "domContentLoadedMs": 18,
+      "loadEventMs": 79,
+      "lcpMs": 124,
+      "lcpElement": "EM.",
+      "resources": 12,
+      "transferKBHero": 373,
+      "jsBytesAtHero": 14,
+      "heroHeight": 824,
+      "heroSunCount": 1,
+      "heroCaptionPresent": false,
+      "pageHeightAtHero": 4499,
+      "headerH": 76,
+      "canvasRect": {
+        "w": 1440,
+        "h": 824
+      },
+      "eyebrowText": "Dry Spell · 21 November 2026 – 28 February 2027",
+      "h1": "The poolis empty.",
+      "ctas": [
+        "Step into the basin",
+        "Plan a visit"
+      ],
+      "nav": [
+        "Dry Spell",
+        "The Basin",
+        "Plan a visit"
+      ],
+      "count": {
+        "ticker": 0,
+        "heroCaption": 0,
+        "exBand": 0,
+        "worksGrid": 0,
+        "viewButtons": 5,
+        "workCards": 4,
+        "heroImages": 1,
+        "suns": 1
+      },
+      "pageHeight": 4499,
+      "pageWidth": 1440,
+      "basinTopAtHero": 1521
+    }
+  },
+  "intro": {
+    "height": 621,
+    "quote": "“A pool is a machine for holding a single afternoon.”",
+    "attribution": "Ines Hartley, curator",
+    "bodyStart": "For most of the year, the Jubilee Lido holds salt water and noise. This winter it holds something quieter. Built in 1936",
+    "imageInIntro": 0
+  },
+  "hint": {
+    "before": "basin-hint",
+    "after": "basin-hint is-dismissed",
+    "dismissed": true
+  },
+  "views": {
+    "whole-basin": {
+      "pressed": [
+        [
+          "whole-basin",
+          "true"
+        ],
+        [
+          "shallow-water",
+          "false"
+        ],
+        [
+          "last-length",
+          "false"
+        ],
+        [
+          "heat-index",
+          "false"
+        ],
+        [
+          "towel-song",
+          "false"
+        ]
+      ],
+      "live": "Viewing the whole basin.",
+      "lidoView": "whole-basin",
+      "cam": {
+        "pos": [
+          -7.9,
+          4.75,
+          22.4
+        ],
+        "target": [
+          2.5,
+          3.1,
+          -7
+        ],
+        "fov": 38,
+        "zoom": 0,
+        "yaw": 0,
+        "pitch": 0,
+        "transitioning": false
+      },
+      "viewerTop": 76,
+      "headerH": 76,
+      "hash": "#basin/whole-basin"
+    },
+    "shallow-water": {
+      "pressed": [
+        [
+          "whole-basin",
+          "false"
+        ],
+        [
+          "shallow-water",
+          "true"
+        ],
+        [
+          "last-length",
+          "false"
+        ],
+        [
+          "heat-index",
+          "false"
+        ],
+        [
+          "towel-song",
+          "false"
+        ]
+      ],
+      "live": "Viewing Shallow Water by Odile Marchetti.",
+      "lidoView": "shallow-water",
+      "cam": {
+        "pos": [
+          6.55,
+          4.15,
+          -14.45
+        ],
+        "target": [
+          -1,
+          1.2,
+          -12.35
+        ],
+        "fov": 38,
+        "zoom": 0,
+        "yaw": 0,
+        "pitch": 0,
+        "transitioning": false
+      },
+      "viewerTop": 76,
+      "headerH": 76,
+      "hash": "#basin/shallow-water"
+    },
+    "last-length": {
+      "pressed": [
+        [
+          "whole-basin",
+          "false"
+        ],
+        [
+          "shallow-water",
+          "false"
+        ],
+        [
+          "last-length",
+          "true"
+        ],
+        [
+          "heat-index",
+          "false"
+        ],
+        [
+          "towel-song",
+          "false"
+        ]
+      ],
+      "live": "Viewing The Last Length by Tobias Fen.",
+      "lidoView": "last-length",
+      "cam": {
+        "pos": [
+          0.8,
+          1.6,
+          13.8
+        ],
+        "target": [
+          0,
+          5.2,
+          -10
+        ],
+        "fov": 38,
+        "zoom": 0,
+        "yaw": 0,
+        "pitch": 0,
+        "transitioning": false
+      },
+      "viewerTop": 76,
+      "headerH": 76,
+      "hash": "#basin/last-length"
+    },
+    "heat-index": {
+      "pressed": [
+        [
+          "whole-basin",
+          "false"
+        ],
+        [
+          "shallow-water",
+          "false"
+        ],
+        [
+          "last-length",
+          "false"
+        ],
+        [
+          "heat-index",
+          "true"
+        ],
+        [
+          "towel-song",
+          "false"
+        ]
+      ],
+      "live": "Viewing Heat Index by June Achterberg.",
+      "lidoView": "heat-index",
+      "cam": {
+        "pos": [
+          12.8,
+          4.8,
+          -1.6
+        ],
+        "target": [
+          20.3,
+          10.3,
+          -20
+        ],
+        "fov": 38,
+        "zoom": 0,
+        "yaw": 0,
+        "pitch": 0,
+        "transitioning": false
+      },
+      "viewerTop": 76,
+      "headerH": 76,
+      "hash": "#basin/heat-index"
+    },
+    "towel-song": {
+      "pressed": [
+        [
+          "whole-basin",
+          "false"
+        ],
+        [
+          "shallow-water",
+          "false"
+        ],
+        [
+          "last-length",
+          "false"
+        ],
+        [
+          "heat-index",
+          "false"
+        ],
+        [
+          "towel-song",
+          "true"
+        ]
+      ],
+      "live": "Viewing Towel Song by Sami Okoro.",
+      "lidoView": "towel-song",
+      "cam": {
+        "pos": [
+          2.8,
+          11.5,
+          7.02
+        ],
+        "target": [
+          -8.8,
+          4.9,
+          0.4
+        ],
+        "fov": 38,
+        "zoom": 0,
+        "yaw": 0,
+        "pitch": 0,
+        "transitioning": false
+      },
+      "viewerTop": 76,
+      "headerH": 76,
+      "hash": "#basin/towel-song"
+    }
+  },
+  "keyboard": {
+    "afterArrowLeft": {
+      "view": "heat-index",
+      "active": "heat-index"
+    },
+    "afterKey2": "shallow-water"
+  },
+  "zoomCollision": {
+    "whole-basin": {
+      "pos": [
+        -2.18,
+        3.843,
+        6.231
+      ],
+      "target": [
+        2.5,
+        3.1,
+        -7
+      ],
+      "dist": 14.05,
+      "zoom": 1,
+      "inPool": true,
+      "floorY": 0,
+      "clearOfFloor": true,
+      "clearOfCoping": true,
+      "outsideSolids": true,
+      "safe": true
+    },
+    "shallow-water": {
+      "pos": [
+        2.398,
+        2.528,
+        -13.295
+      ],
+      "target": [
+        -1,
+        1.2,
+        -12.35
+      ],
+      "dist": 3.77,
+      "zoom": 1,
+      "inPool": true,
+      "floorY": 1.92,
+      "clearOfFloor": true,
+      "clearOfCoping": true,
+      "outsideSolids": true,
+      "safe": true
+    },
+    "last-length": {
+      "pos": [
+        0.36,
+        3.58,
+        0.711
+      ],
+      "target": [
+        0,
+        5.2,
+        -10
+      ],
+      "dist": 10.84,
+      "zoom": 1,
+      "inPool": true,
+      "floorY": 0,
+      "clearOfFloor": true,
+      "clearOfCoping": true,
+      "outsideSolids": true,
+      "safe": true
+    },
+    "heat-index": {
+      "pos": [
+        16.925,
+        7.825,
+        -11.719
+      ],
+      "target": [
+        20.3,
+        10.3,
+        -20
+      ],
+      "dist": 9.28,
+      "zoom": 1,
+      "inPool": false,
+      "floorY": 3.2,
+      "clearOfFloor": true,
+      "clearOfCoping": true,
+      "outsideSolids": true,
+      "safe": true
+    },
+    "towel-song": {
+      "pos": [
+        -3.579,
+        7.87,
+        3.379
+      ],
+      "target": [
+        -8.8,
+        4.9,
+        0.4
+      ],
+      "dist": 6.7,
+      "zoom": 1,
+      "inPool": true,
+      "floorY": 0,
+      "clearOfFloor": true,
+      "clearOfCoping": true,
+      "outsideSolids": true,
+      "safe": true
+    }
+  },
+  "dragOrbit": {
+    "yawBefore": 0,
+    "yawAfter": 0.495
+  },
+  "fps": {
+    "seconds": 3,
+    "frames": 181,
+    "fps": 60.3,
+    "frameMsP50": 16.7,
+    "frameMsP95": 16.8,
+    "drawCalls": 128,
+    "triangles": 147816,
+    "geometries": 55,
+    "textures": 20,
+    "canvas": "1440x824",
+    "pixelRatio": 1
+  },
+  "text": {
+    "count": 62,
+    "words": 409,
+    "uppercaseStyled": 0,
+    "under14": [],
+    "minFontSize": 14,
+    "cutWordsVisible": [],
+    "cutWordsSource": [],
+    "items": [
+      {
+        "text": "Skip to content",
+        "tag": "a",
+        "cls": "skip-link",
+        "size": 15,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Deep",
+        "tag": "span",
+        "cls": "brand-deep",
+        "size": 31,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "End",
+        "tag": "span",
+        "cls": "brand-end",
+        "size": 38.4,
+        "family": "Instrument Serif",
+        "uppercase": false
+      },
+      {
+        "text": "Dry Spell",
+        "tag": "a",
+        "cls": "",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "The Basin",
+        "tag": "a",
+        "cls": "",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Plan a visit",
+        "tag": "a",
+        "cls": "btn btn-small header-cta",
+        "size": 15,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Dry Spell",
+        "tag": "em",
+        "cls": "",
+        "size": 24.8,
+        "family": "Instrument Serif",
+        "uppercase": false
+      },
+      {
+        "text": "The pool",
+        "tag": "span",
+        "cls": "line",
+        "size": 132.5,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "empty.",
+        "tag": "em",
+        "cls": "",
+        "size": 156.3,
+        "family": "Instrument Serif",
+        "uppercase": false
+      },
+      {
+        "text": "The afternoon is still here. Every winter the Jubilee Lido is drained. This winter, four artists have filled it with new work made for its tiles, its echo and its low light.",
+        "tag": "p",
+        "cls": "hero-lede",
+        "size": 19.4,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Step into the basin",
+        "tag": "span",
+        "cls": "",
+        "size": 16.5,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Plan a visit",
+        "tag": "span",
+        "cls": "",
+        "size": 16.5,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Jubilee Lido, Marchwater",
+        "tag": "span",
+        "cls": "",
+        "size": 15,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Wed–Sun, 10:00–16:00",
+        "tag": "span",
+        "cls": "",
+        "size": 15,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Dry",
+        "tag": "span",
+        "cls": "dry",
+        "size": 218.9,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Spell",
+        "tag": "span",
+        "cls": "spell",
+        "size": 223.3,
+        "family": "Instrument Serif",
+        "uppercase": false
+      },
+      {
+        "text": "“A pool is a machine for holding a single afternoon.”",
+        "tag": "p",
+        "cls": "",
+        "size": 51.8,
+        "family": "Instrument Serif",
+        "uppercase": false
+      },
+      {
+        "text": "Ines Hartley, curator",
+        "tag": "cite",
+        "cls": "",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "For most of the year, the Jubilee Lido holds salt water and noise. This winter it holds something quieter. Built in 1936 and closed to swimmers since the harbour wall moved, the li",
+        "tag": "p",
+        "cls": "intro-body",
+        "size": 18,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "empty pool.",
+        "tag": "em",
+        "cls": "",
+        "size": 62.9,
+        "family": "Instrument Serif",
+        "uppercase": false
+      },
+      {
+        "text": "Whole basin",
+        "tag": "span",
+        "cls": "",
+        "size": 16,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Shallow Water",
+        "tag": "span",
+        "cls": "work-title",
+        "size": 28.1,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Odile Marchetti",
+        "tag": "span",
+        "cls": "work-artist",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Glazed ceramic, 2026",
+        "tag": "span",
+        "cls": "work-medium",
+        "size": 15,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "A tide of fired clay spills down the shallow steps and stops just short of the deep end.",
+        "tag": "span",
+        "cls": "work-desc",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "The Last Length",
+        "tag": "span",
+        "cls": "work-title",
+        "size": 28.1,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Tobias Fen",
+        "tag": "span",
+        "cls": "work-artist",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Cable, floats, steel, 2026",
+        "tag": "span",
+        "cls": "work-medium",
+        "size": 15,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "One lane rope, enlarged and lifted across the basin, still dividing a pool that is no longer there.",
+        "tag": "span",
+        "cls": "work-desc",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Heat Index",
+        "tag": "span",
+        "cls": "work-title",
+        "size": 28.1,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "June Achterberg",
+        "tag": "span",
+        "cls": "work-artist",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Blown glass, brass, 2026",
+        "tag": "span",
+        "cls": "work-medium",
+        "size": 15,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Six lenses hold the afternoon at different temperatures on the pavilion wall.",
+        "tag": "span",
+        "cls": "work-desc",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Towel Song",
+        "tag": "span",
+        "cls": "work-title",
+        "size": 28.1,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Sami Okoro",
+        "tag": "span",
+        "cls": "work-artist",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Woven cotton, wind, 2026",
+        "tag": "span",
+        "cls": "work-medium",
+        "size": 15,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Oversized towels hang from the balconies like flags for a summer that has not arrived yet.",
+        "tag": "span",
+        "cls": "work-desc",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "slower",
+        "tag": "em",
+        "cls": "",
+        "size": 103.4,
+        "family": "Instrument Serif",
+        "uppercase": false
+      },
+      {
+        "text": "Come down the steps, take your time, and look at the pool from the inside. There is no wrong order, and no need to get wet.",
+        "tag": "p",
+        "cls": "visit-lede reveal is-in",
+        "size": 21.6,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Opening hours",
+        "tag": "h3",
+        "cls": "",
+        "size": 17,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Wednesday to Sunday, 10:00–16:00. Closed 24–26 December and 31 December–1 January. Late openings on Fridays 29 January and 26 February, until 19:00. Closed Mondays and Tuesdays.",
+        "tag": "p",
+        "cls": "",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Tickets",
+        "tag": "h3",
+        "cls": "",
+        "size": 17,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Pay what you can; suggested £9. Under-18s free. Timed entry every half hour, walk-ins welcome when the basin is quiet.",
+        "tag": "p",
+        "cls": "",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Finding us",
+        "tag": "h3",
+        "cls": "",
+        "size": 17,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Jubilee Lido, Lower Promenade, Marchwater. Twelve minutes on foot from Marchwater station; buses 4 and 7 stop at the Promenade.",
+        "tag": "p",
+        "cls": "",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Access",
+        "tag": "h3",
+        "cls": "",
+        "size": 17,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "A platform lift reaches the basin floor. Accessible WC, ear defenders and large-print guides at the desk. Quiet hour every Sunday, 10:00–11:00.",
+        "tag": "p",
+        "cls": "",
+        "size": 16,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Illustrated map of Marchwater",
+        "tag": "title",
+        "cls": "",
+        "size": 17,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "The Jubilee Lido sits on Lower Promenade beside the sea, a twelve minute walk from Marchwater station.",
+        "tag": "desc",
+        "cls": "",
+        "size": 17,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Marchwater station",
+        "tag": "text",
+        "cls": "",
+        "size": 17,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "12 min walk",
+        "tag": "text",
+        "cls": "",
+        "size": 24,
+        "family": "Instrument Serif",
+        "uppercase": false
+      },
+      {
+        "text": "Jubilee Lido",
+        "tag": "text",
+        "cls": "",
+        "size": 30,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "Marchwater",
+        "tag": "text",
+        "cls": "",
+        "size": 38,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "the sea",
+        "tag": "text",
+        "cls": "",
+        "size": 27,
+        "family": "Instrument Serif",
+        "uppercase": false
+      },
+      {
+        "text": "Jubilee Lido, Lower Promenade",
+        "tag": "span",
+        "cls": "",
+        "size": 15,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "A fictional gallery for a very real afternoon.",
+        "tag": "p",
+        "cls": "footer-note",
+        "size": 33.1,
+        "family": "Instrument Serif",
+        "uppercase": false
+      },
+      {
+        "text": "Visit",
+        "tag": "a",
+        "cls": "",
+        "size": 15.5,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Back to top ↑",
+        "tag": "a",
+        "cls": "",
+        "size": 15.5,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "Deep",
+        "tag": "span",
+        "cls": "",
+        "size": 282.2,
+        "family": "Bricolage Grotesque",
+        "uppercase": false
+      },
+      {
+        "text": "End",
+        "tag": "em",
+        "cls": "",
+        "size": 299.2,
+        "family": "Instrument Serif",
+        "uppercase": false
+      },
+      {
+        "text": "Deep End, Jubilee Lido, Marchwater, is a fictional gallery. All artists, artworks, opening hours and places on this site are invented for a design study.",
+        "tag": "p",
+        "cls": "",
+        "size": 14,
+        "family": "Instrument Sans",
+        "uppercase": false
+      },
+      {
+        "text": "© 2026 Deep End",
+        "tag": "p",
+        "cls": "",
+        "size": 14,
+        "family": "Instrument Sans",
+        "uppercase": false
+      }
+    ]
+  },
+  "fallback": {
+    "className": "basin-band is-fallback",
+    "fallbackDisplay": "block",
+    "stageDisplay": "none",
+    "heading": "The lido, in two dimensions.",
+    "fallbackImgLoaded": 1600,
+    "headingVisible": true,
+    "imageVisible": true,
+    "stripVisible": true,
+    "stripTop": 738,
+    "viewerHeight": 504
+  },
+  "mobile": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "heroTitlePx": "67.86px",
+    "heroHeight": 1011,
+    "archAspect": 0.8,
+    "firstViewportHasHeadlineLedeCtAs": true,
+    "menuButtonVisible": true,
+    "menuOpen": {
+      "expanded": "true",
+      "hidden": false,
+      "links": [
+        "Dry Spell21 November – 28 February",
+        "The BasinFour works, one room",
+        "Plan a visitPlan a slower afternoon"
+      ]
+    },
+    "strip": {
+      "snap": "x mandatory",
+      "cardBasis": "82%",
+      "cardWidth": 287,
+      "stripScrollWidth": 1230,
+      "stripClientWidth": 390,
+      "overflowX": false
+    },
+    "tapCard": {
+      "view": "shallow-water",
+      "pressed": [
+        [
+          "whole-basin",
+          "false"
+        ],
+        [
+          "shallow-water",
+          "true"
+        ],
+        [
+          "last-length",
+          "false"
+        ],
+        [
+          "heat-index",
+          "false"
+        ],
+        [
+          "towel-song",
+          "false"
+        ]
+      ],
+      "live": "Viewing Shallow Water by Odile Marchetti.",
+      "viewerTop": 64,
+      "headerH": 64,
+      "hash": "#basin/shallow-water"
+    },
+    "canvas": {
+      "viewerTop": 64,
+      "viewerBottom": 654,
+      "viewerH": 591,
+      "canvasW": 390,
+      "canvasH": 591,
+      "stageW": 390,
+      "stageH": 591,
+      "innerH": 844,
+      "fullyVisible": true
+    },
+    "fps": {
+      "seconds": 3,
+      "frames": 181,
+      "fps": 60.2,
+      "frameMsP50": 16.7,
+      "frameMsP95": 16.8,
+      "drawCalls": 126,
+      "triangles": 147808,
+      "geometries": 54,
+      "textures": 20,
+      "canvas": "390x591",
+      "pixelRatio": 1
+    },
+    "lcp": {
+      "lcpMs": 120,
+      "lcpElement": "P.hero-lede"
+    },
+    "lcpNote": "LCP observed at initial unthrottled mobile load; perf fps sampled separately with 4x CPU throttle."
+  },
+  "deepLink": {
+    "hash": "#basin/towel-song",
+    "view": "towel-song",
+    "pressed": [
+      [
+        "whole-basin",
+        "false"
+      ],
+      [
+        "shallow-water",
+        "false"
+      ],
+      [
+        "last-length",
+        "false"
+      ],
+      [
+        "heat-index",
+        "false"
+      ],
+      [
+        "towel-song",
+        "true"
+      ]
+    ],
+    "active": "towel-song"
+  },
+  "noJs": {
+    "fallbackDisplay": "block",
+    "stageDisplay": "none",
+    "heading": "Four works for an empty pool.",
+    "workCards": 4,
+    "fallbackImgVisible": true
+  },
+  "bundles": {
+    "built_utc": "2026-12-17T18:36:59.236Z",
+    "files": {
+      "projects/website/stage-b/prototype/dist/app.js": {
+        "bytes": 14021,
+        "gzip": 5920,
+        "entryPoint": "projects/website/stage-b/prototype/src/app.js",
+        "imports": [],
+        "dynamicImports": [
+          "projects/website/stage-b/prototype/dist/lido.js"
+        ]
+      },
+      "projects/website/stage-b/prototype/dist/lido.js": {
+        "bytes": 641991,
+        "gzip": 168212,
+        "entryPoint": "projects/website/stage-b/prototype/src/lido.js",
+        "imports": [],
+        "dynamicImports": []
+      }
+    },
+    "initial": {
+      "files": [
+        "projects/website/stage-b/prototype/dist/app.js"
+      ],
+      "raw": 14021,
+      "gzip": 5920
+    },
+    "lido": {
+      "files": [
+        "projects/website/stage-b/prototype/dist/lido.js"
+      ],
+      "raw": 641991,
+      "gzip": 168212,
+      "sharedWithInitial": []
+    },
+    "totalJsGzip": 174132,
+    "copyDefaultsGzip": 2904
+  },
+  "images": {
+    "basin-fallback.webp": {
+      "bytes": 58602,
+      "kb": 57.2
+    },
+    "exhibition-band.webp": {
+      "bytes": 227006,
+      "kb": 221.7
+    },
+    "hero-lido.webp": {
+      "bytes": 56790,
+      "kb": 55.5
+    },
+    "og-lido.jpg": {
+      "bytes": 130999,
+      "kb": 127.9
+    },
+    "work-heat.webp": {
+      "bytes": 19290,
+      "kb": 18.8
+    },
+    "work-length.webp": {
+      "bytes": 24498,
+      "kb": 23.9
+    },
+    "work-shallow.webp": {
+      "bytes": 28642,
+      "kb": 28
+    },
+    "work-towels.webp": {
+      "bytes": 16848,
+      "kb": 16.5
+    }
+  }
+}

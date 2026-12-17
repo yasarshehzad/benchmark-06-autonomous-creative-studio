@@ -1,0 +1,253 @@
+{
+  "lighting": {
+    "exposure": 1.5,
+    "moon": {
+      "color": "#cfe3ff",
+      "intensity": 1.75,
+      "pos": [
+        1.2,
+        12.7,
+        -36.6
+      ]
+    },
+    "hemi": {
+      "sky": "#1c3550",
+      "ground": "#0b1a14",
+      "intensity": 0.85
+    },
+    "rim": {
+      "color": "#ffb070",
+      "intensity": 1.15,
+      "pos": [
+        9,
+        8,
+        4.5
+      ],
+      "target": [
+        0,
+        5,
+        -10.5
+      ]
+    },
+    "nearWick": {
+      "color": "#a8d0e4",
+      "intensity": 0.9,
+      "distance": 6
+    },
+    "fog": {
+      "color": "#0d2229",
+      "density": 0.018
+    },
+    "bloom": {
+      "threshold": 0.85,
+      "strength": 0.3,
+      "radius": 0.45
+    },
+    "waking": {
+      "exposure": 0.12,
+      "moon": 0.06,
+      "hemi": 0.06,
+      "lantern": 1.4,
+      "waterWarm": 0.4,
+      "glow": 1.4
+    },
+    "sky": {
+      "zenith": "#08121f",
+      "horizon": "#173840",
+      "mid": "#0e2531",
+      "moonDisc": "#eef3df",
+      "moonHalo": "#9fc7c0",
+      "moonHaloAlpha": 0.18,
+      "moonDir": [
+        0.0355,
+        0.3724,
+        -0.927
+      ],
+      "moonRadius": 0.052,
+      "auroraBase": 0.07
+    },
+    "water": {
+      "base": "#05141a",
+      "reflection": "#2a5560",
+      "warm": "#6a4a2e",
+      "chop": 0.06,
+      "rippleSpeed": 1,
+      "moonStreak": 1,
+      "poolStrength": 0.42
+    }
+  },
+  "camera": {
+    "fov": 50,
+    "title": {
+      "fov": 38,
+      "x": -10.5,
+      "y": 2.6,
+      "z": 17,
+      "tx": -7.85,
+      "ty": 7.9,
+      "tz": -10.5
+    },
+    "distance": 15.4,
+    "distanceMin": 6,
+    "distanceMax": 20,
+    "pitchMin": 12,
+    "pitchMax": 28,
+    "pitchDefault": 18,
+    "pitchDefaultCoarse": 24,
+    "lookHeight": 1.2,
+    "lookAhead": 1.2,
+    "dampingPos": 0.12,
+    "dampingLook": 0.08,
+    "vista": {
+      "radius": 14,
+      "pitch": 10,
+      "lookLift": 6.2,
+      "distanceBoost": 1.5
+    },
+    "cine": {
+      "radius": 26,
+      "radiusCoarse": 40,
+      "height": 10.5,
+      "heightCoarse": 13.5,
+      "targetY": 6.8,
+      "targetYCoarse": 7.6,
+      "fov": 46,
+      "angle": -0.5
+    }
+  },
+  "player": {
+    "speed": 3.2,
+    "accel": 0.12,
+    "decel": 0.18,
+    "turn": 12
+  },
+  "timings": {
+    "introBlend": 1.7,
+    "pickup": {
+      "lift": 1.2,
+      "hitstop": 0.08,
+      "wisp": 1.6,
+      "sparks": 0.8
+    },
+    "bell": {
+      "pullback": 1.5,
+      "strike": 1.5,
+      "rings": 2,
+      "ripple": 2.5,
+      "aurora": 3,
+      "card": 6.5,
+      "embers": 7
+    },
+    "hudFadeAfter": 6,
+    "wanderHud": 4.5,
+    "pellPoint": 1.5
+  },
+  "particles": {
+    "fireflies": 300,
+    "firefliesWaking": 450,
+    "embers": 72,
+    "socketSparks": 14
+  },
+  "glow": {
+    "values": {
+      "glow_warm": 1.55,
+      "glow_lamp": 1.6,
+      "glowcap_gills": 1,
+      "glowcap_warm": 0.85,
+      "glow_mint": 1.25,
+      "glow_moonwater": 0.9,
+      "glow_moonstar": 1.35,
+      "glow_coral": 1.6,
+      "glow_ember": 1.45,
+      "glow_willowpod": 0.35,
+      "glow_willowteal": 0.32,
+      "glow_gold": 1.2,
+      "glow_lantern_coral": 0.1,
+      "glow_lantern_blue": 0.1,
+      "glow_lantern_gold": 0.1,
+      "glow_beacon": 0.02
+    },
+    "lit": {
+      "glow_lantern_coral": 2.2,
+      "glow_lantern_blue": 2.2,
+      "glow_lantern_gold": 2.2,
+      "glow_beacon": 1.85
+    },
+    "waking": 1.4
+  },
+  "materials": {
+    "colors": {
+      "cottage_timber": "#5e3c2c",
+      "belfry_timber": "#6a4433",
+      "dock_timber": "#4b2f24",
+      "post_wood": "#5a3a2c",
+      "willow_bark": "#6a4736",
+      "skiff_trim": "#4b2f24",
+      "pier_wood": "#5a3a2c",
+      "ash_driftwood": "#5e4636",
+      "pier_plank": "#7a6650",
+      "pier_pile": "#3d2c22",
+      "skiff_plank": "#6f5a45",
+      "reed_stalk": "#6a6a3a",
+      "reed_cattail": "#4a2e1c",
+      "belfry_stone_dark": "#4a585e",
+      "belfry_stone_mid": "#5a6a70",
+      "belfry_stone_light": "#6c7c82",
+      "belfry_copper": "#2e7a6c",
+      "belfry_bell": "#b0742f",
+      "belfry_brass": "#b98335",
+      "belfry_iron": "#2a3136",
+      "cottage_stone": "#4a565a",
+      "cottage_plaster": "#8a8168",
+      "cottage_trim": "#3d4a4a",
+      "cottage_door": "#1c5b57",
+      "cottage_clay": "#b85a42",
+      "shrine_stone": "#56656a",
+      "ash_stone": "#4f5a5e",
+      "ash_bronze": "#6b4a2a",
+      "ash_rock": "#47555a",
+      "perch_brass": "#b98a3a",
+      "perch_timber": "#553528",
+      "perch_rock": "#4a575c",
+      "islet_rock": "#33424a",
+      "path_stone": "#5c6a6a",
+      "path_stone_dark": "#48565a",
+      "shore_pebble": "#4d5b5b",
+      "post_iron": "#2a3136",
+      "dock_iron": "#2a3136",
+      "dock_rope": "#7a5a34",
+      "skiff_hull": "#1f4a4a",
+      "cap_coral": "#c25a44",
+      "cap_gold": "#c9933f",
+      "cap_teal": "#2f7a72",
+      "stem_pale": "#b8c0a0",
+      "moss": "#234436",
+      "moss_deep": "#1a3328",
+      "moss_leaf": "#27503c",
+      "islet_moss": "#1f4237",
+      "islet_moss_hi": "#2c5443",
+      "willow_leaf": "#27503c",
+      "willow_strand": "#2a4a34",
+      "reed_green": "#3d6b45",
+      "glow_willowpod": "#3d4718",
+      "glow_willowteal": "#143f35",
+      "glow_lantern_coral": "#4a1a12",
+      "glow_lantern_blue": "#12324f",
+      "glow_lantern_gold": "#4d3d16",
+      "glow_beacon": "#4a2c12"
+    },
+    "kindColors": {
+      "boardwalk|__default": "#8a7a63",
+      "moonwell|__default": "#56656a",
+      "glowcaps|__default": "#9fe8c0",
+      "stilt_cottage|__default": "#b8b09a"
+    },
+    "roughness": {
+      "islet_moss": 0.98,
+      "islet_moss_hi": 0.98,
+      "islet_rock": 0.9
+    },
+    "glowcapScale": 1,
+    "glowcapReedmereScale": 0.6
+  }
+}

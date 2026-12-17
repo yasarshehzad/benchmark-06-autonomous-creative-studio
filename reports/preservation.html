@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preservation &amp; publication audit — Benchmark 06</title>
+<meta name="description" content="Preservation &amp; publication audit — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Preservation &amp; publication audit</h1>
+<p><strong>Scope:</strong> prove that Benchmarks 02–05 (repositories, trees and live pages), existing production repositories and the frozen B06 stages were not silently modified; audit the new publication before and after push.</p>
+<h2>1. Previous benchmarks (before publication)</h2>
+<p>Method: <code>preservation/baseline.sh</code> records each remote HEAD (<code>git ls-remote</code>), a SHA-256 digest of the sorted <code>git/trees/main?recursive=1</code> blob list (path + blob SHA) and HTTP status for the published root and known subpaths. Raw files: <code>preservation/github-heads-before.txt</code>, <code>tree-digests-before.txt</code>, <code>http-status-before.txt</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Repository</th>
+<th>HEAD (before)</th>
+<th>Tree digest (before)</th>
+<th>Live root</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>benchmark-02-creative-studio-v2</td>
+<td>489240158c1a…</td>
+<td>f49853029394… (174 blobs)</td>
+<td>HTTP 200</td>
+</tr>
+<tr>
+<td>benchmark-03-creative-studio-v3</td>
+<td>3c5af0cfe6cd…</td>
+<td>33450c0256cf… (282 blobs)</td>
+<td>HTTP 200</td>
+</tr>
+<tr>
+<td>benchmark-04-beyond-the-expected</td>
+<td>4105b4bda2f5…</td>
+<td>7b9875ef3aa6… (247 blobs)</td>
+<td>HTTP 200</td>
+</tr>
+<tr>
+<td>benchmark-05-the-art-of-restraint</td>
+<td>798f552b42de…</td>
+<td>4909555b1f50… (248 blobs)</td>
+<td>HTTP 200</td>
+</tr>
+</tbody></table>
+<p>After-push values, verification verdicts and local manifest checks are appended in §4 once publication completes. Nested subpaths that legitimately do not exist (e.g. <code>/site/</code>) returned 404 and are recorded as baseline, not treated as failures.</p>
+<h2>2. Previous workspaces</h2>
+<ul>
+<li>B01–B05 production workspaces on the Micron Crucial X8 SSD and SANDISK512 were read only. No writes, moves, deletes, git operations or re-renders were performed there.</li>
+<li>B05&#39;s own <code>preservation</code> manifests covered B01–B04. B06&#39;s baseline adds remote/tree/HTTP evidence that remains verifiable without copying tens of thousands of files into the new repo.</li>
+<li>Raw reference clones of five knowledge repositories used to prepare adoption patches live under <code>/Volumes/Micron Crucial X8 SSD Media/B06-raw-2026-12-17/existing-repos/</code>; patches are generated from local branches (<code>studio/b06-*</code>) in those clones and exported to <code>adoption/patches/</code>. Nothing was pushed, merged or opened as a PR.</li>
+</ul>
+<h2>3. Publication audit</h2>
+<ul>
+<li>New isolated repository: <code>benchmark-06-autonomous-creative-studio</code>; initial commit only on <code>main</code>; GitHub Pages enabled after content push.</li>
+<li><code>scripts/audit_publish.py repo --fix-personal-paths</code> scans all text files for GitHub/OpenAI/Anthropic/AWS tokens, private keys, bearer/password assignments, personal paths/emails; flags files &gt;95 MB. Report written to <code>evidence/audit/publish-audit.json</code>.</li>
+<li>Fictional notices: root showcase, every project page and reports state fictional status; ORLA/Deep End/Fenlight do not claim affiliation with Saffron Gallery, I Am Muslim or any real product.</li>
+<li>No music, stock assets, third-party art or paid API outputs are included. Original code/assets are by DeepSeek specialist sessions/producer; fonts are OFL Fontsource; libraries are MIT/Apache-2.0.</li>
+</ul>
+<h2>4. After publication verification</h2>
+<p><em>(filled by producer after push)</em></p>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/preservation.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

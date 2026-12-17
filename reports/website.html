@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project A — Deep End · Immersive gallery website — Benchmark 06</title>
+<meta name="description" content="Project A — Deep End · Immersive gallery website — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Project A — Deep End · Immersive gallery website</h1>
+<p><strong>Stage A:</strong> <code>projects/website/stage-a/</code> (DeepSeek independent; frozen) · <strong>Stage B:</strong> <code>projects/website/stage-b/</code> (Opus direction + DeepSeek build; frozen) · <strong>Stage C:</strong> <code>projects/website/stage-c/</code> (Opus control edits + re-captured QA; frozen).
+<strong>Live outputs:</strong> <a href="../website/index.html">Stage C site</a> · <a href="../website/stage-a/prototype/index.html">Stage A prototype</a> · Stage A concepts 1–3 in <code>website/stage-a/concepts/</code>.
+<strong>Controls exercised by Opus in Stage C:</strong> <code>prototype/control/theme.css</code>, <code>copy.json</code>, <code>scene.json</code> (read at runtime; no code edits).
+<strong>Direction:</strong> <a href="direction-website-stage-b.html">Opus Stage B direction</a> · <strong>Refinement:</strong> <a href="web-stage-c-refinement.html">Stage C notes</a> · <strong>Critics:</strong> <a href="critics.html">blind pack</a> · <strong>Evidence:</strong> <a href="../evidence/index.html">hub</a>.</p>
+<hr>
+<h2>1. Result</h2>
+<p>Deep End is a fictional contemporary gallery in the drained Jubilee Lido, Marchwater. Its winter exhibition <em>Dry Spell</em> (21 November 2026 – 28 February 2027) commissions four invented artists to measure an empty seaside pool. The website carries a complete brand world — coral field, cream italic serif, butter sun, arch crop, illustrated map and a giant footer wordmark — and integrates a live Three.js basin as the exhibition tour.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Stage A — DeepSeek independent</th>
+<th>Stage B — Opus direction + DeepSeek</th>
+<th>Stage C — Opus limited controls</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Idea</strong></td>
+<td>Three distinct concepts; Deep End selected</td>
+<td>Same concept, radically edited</td>
+<td>Same concept; factual/visual polish</td>
+</tr>
+<tr>
+<td><strong>Page</strong></td>
+<td>7 bands, 6,621 px; separate Works cards; marquee, caption, intro table, band image</td>
+<td>5 bands, 4,499 px; works strip integrated under a single 3D tour</td>
+<td>4,446 px after copy trimmed</td>
+</tr>
+<tr>
+<td><strong>3D scene</strong></td>
+<td>Bright pastel summer lido; foam-bar “slabs”; toy-like staging</td>
+<td>15:20 winter sun, pale basin paint + lane stripes, 160 glazed shards, 62 floats, physical lenses, fringed towels, 5 views</td>
+<td>Stronger key-to-ambient ratio, lower sun, deeper zenith, closer whole-basin camera</td>
+</tr>
+<tr>
+<td><strong>Text</strong></td>
+<td>128 elements / 845 words across V4 lineage; selected Stage A page 62 elements</td>
+<td>62 elements / 409 words, 0 uppercase-styled, min 14 px</td>
+<td>62 elements / 406 words</td>
+</tr>
+<tr>
+<td><strong>JS</strong></td>
+<td>622 KB single bundle</td>
+<td>5.9 KB gzip initial + 168.2 KB gzip dynamic lido chunk</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td><strong>Measured runtime</strong></td>
+<td>60.2 fps · 619 draw calls · 142,711 tris</td>
+<td>60.3 fps · 128 calls · 236,436 tris (sampled)</td>
+<td>60.2 fps · 126 calls · 147,768 tris (sampled)*</td>
+</tr>
+<tr>
+<td><strong>QA</strong></td>
+<td>Desktop + mobile; fallback <code>?fallback=1</code>; mobile helper framing quirks</td>
+<td>0 errors; 5 views; work strip, keyboard, zoom clamp, drag; no-JS + fallback; deep links</td>
+<td>0 errors; same interaction suite re-run on fresh captures</td>
+</tr>
+<tr>
+<td><strong>Blind weighted mean</strong></td>
+<td><strong>83.50</strong> (83.71 / 83.29)</td>
+<td><strong>88.59</strong> (87.53 / 89.65)</td>
+<td><strong>88.67</strong> (87.53 / 89.82)</td>
+</tr>
+</tbody></table>
+<p>* Triangle counts come from <code>renderer.info.render.triangles</code> at the sample moment; they vary with view/shadow pass. The Stage B builder recorded 236,436 at the sampled gameplay view; Stage C QA recorded 147,768 at its sample after click-through. Both are below the 200k director target on the Stage C sample; all draw-call measurements meet the ≤260 target.</p>
+<hr>
+<h2>2. Stage A — independent production</h2>
+<p>Three concepts were built as working static pages before selection:</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Identity &amp; idea</th>
+<th>Direction</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Deep End</strong></td>
+<td>Gallery inside the drained Jubilee Lido; <em>Dry Spell</em></td>
+<td>Sun-bleached Lido Maximalism: coral field, Bricolage 800 + Instrument Serif italic, cream disc, arch render</td>
+<td><strong>Selected</strong> — the building is the exhibition; scales from poster to live 3D</td>
+</tr>
+<tr>
+<td><strong>Static</strong></td>
+<td>Members-of-the-public gallery open 22:00–05:00 in a disused telephone exchange; <em>Dead Air</em></td>
+<td>Broadcast test-card brutalism, signal green/black/red, live clock, tuner</td>
+<td>Kept as alternative; more graphic/audio, less architectural</td>
+</tr>
+<tr>
+<td><strong>Storey</strong></td>
+<td>Gallery climbing four decks of an old car park; <em>Holding Pattern</em></td>
+<td>Wayfinding isometric, cobalt panel, yellow highlighter, lift selector</td>
+<td>Kept as alternative; strong diagram UX, less atmospheric room</td>
+</tr>
+</tbody></table>
+<p>Stage A&#39;s Deep End prototype already included a working Three.js lido with four camera views, keyboard/drag/zoom, mobile, fallback and a full illustrated visit section. Its weaknesses were recorded honestly: over-saturated orange/teal toy look, foam-like “ceramic” slabs, repeated imagery, 6,621 px page, 619 draw calls, stale dates (exhibition already closed relative to 17 Dec 2026), second rendered sun on the hero, mobile helper framing bugs and 622 KB in one JS bundle.</p>
+<hr>
+<h2>3. Opus Stage B direction (what changed)</h2>
+<p>Opus read the brief, Stage A report and real captures, then issued a concrete direction (<code>docs/directions/website-stage-b.md</code>). Its verdict: keep Deep End and the coral/cream poster identity; the exhibition scene was what still read as a clever AI prototype.</p>
+<p><strong>Cut / simplify.</strong> Removed the uppercase marquee, hero caption, intro metadata table, wide band image + caption, separate Works cards and repeated “The lido, up close” title; removed map microtext and prototype disclaimers; removed the scene&#39;s cartoon sun ball and stray sphere. Out of scope: booking, CMS, audio, avatars, hotspots, changes to concepts 2/3.</p>
+<p><strong>Reset facts.</strong> <em>Dry Spell</em> moved to 21 November 2026 – 28 February 2027, Wed–Sun 10:00–16:00, closures 24–26 Dec and 31 Dec–1 Jan, lates 29 Jan and 26 Feb, quiet hour Sundays 10–11.</p>
+<p><strong>Art direction.</strong></p>
+<ul>
+<li>Palette: paper <code>#F7EBD3</code>, coral <code>#F45D41</code>, ink <code>#0A2629</code>, teal <code>#1C9A9B</code> (visit only), butter <code>#FFC24D</code> (sun/active/progress only). Ink on coral; cream only for display serif ≥96 px.</li>
+<li>Bricolage Grotesque 700/800 + Instrument Serif Italic accent + Instrument Sans; body ≥16 px, nothing below 14 px.</li>
+<li>Five bands: Hero → Intro (ink, no image) → Basin (full-bleed live scene + four-work strip) → Visit (teal + map) → Footer. Works strip replaces the cards and drives the camera; exactly five view buttons (Whole basin + four works).</li>
+<li>Scene: 15:20 winter sun low from the south-west behind the tower; raking shadows; pale sky <code>#C9DFE2 → #F4CDA0</code>; cold sea; pale basin <code>#8CCBC6</code> with lane stripes <code>#1D5D69</code>, waterline tile frieze, tidemark and deep-end puddle; lime plaster <code>#EAD9B8</code>; 160 irregular glazed shards (celadon/cream/cobalt) descending the steps and stopping short of the deep end; thick transmissive lenses; fringed woven towels; furled parasols and stacked loungers.</li>
+<li>Interaction/loading: 1.2 s ease camera moves, zoom clamp/collision, hero-still loader with 2 px butter line, one fading helper line, canvas chrome limited to three icon buttons. Deep links optional.</li>
+<li>Performance: split lido into a dynamic chunk, merge geometry, share materials; budgets initial JS ≤60 KB gzip, lido ≤190 KB gzip, ≤260 draw calls, ≤200k tris, desktop ≥58 fps, mobile 4× CPU throttle ≥40 fps.</li>
+</ul>
+<hr>
+<h2>4. Stage B build — measured result</h2>
+<p><strong>Delivered:</strong> <code>projects/website/stage-b/prototype/</code> (index, styles, <code>src/{app,lido,textures}.js</code>, rebuilt <code>dist/app.js</code> + <code>dist/lido.js</code>, re-rendered <code>assets/img/*</code>, runtime control copies) + tools, QA and report.</p>
+<ul>
+<li><strong>Page:</strong> 4,499 px desktop (target &lt;4,800); five bands; 62 visible text elements / 409 words; zero uppercase-styled labels; minimum rendered size 14 px; no <code>spring</code>, <code>August</code>, <code>prototype</code> or marquee strings.</li>
+<li><strong>JS split:</strong> initial <code>app.js</code> <strong>14,021 B raw / 5,920 B gzip</strong>; dynamic <code>lido.js</code> <strong>641,991 B raw / 168,212 B gzip</strong>; total JS 174.1 KB gzip. Initial hero transfer 373 KB (Stage B QA).</li>
+<li><strong>3D:</strong> 128 draw calls at sampled view, 236,436 tris, <strong>60.3 fps</strong> (1440×900, p95 16.8 ms) after warm-up; 126 calls, 60.2 fps mobile 390×844 sample; lido initialises lazily near viewport and pauses off-screen/hidden.</li>
+<li><strong>Images:</strong> re-rendered from the new scene: hero arch (55 KB WebP), basin fallback (57 KB), four work detail crops (16–28 KB each), OG 128 KB.</li>
+<li><strong>Interaction/QA:</strong> 0 console/page/request errors; 5 view buttons with <code>aria-pressed</code>; work-strip buttons update view/title/description and focus the scene; keyboard ←/→ and 1–5; zoom clamp and camera collision (max-zoom capture shows no geometry slicing); drag orbit; helper fades after first drag; fallback <code>?fallback=1</code> shows heading/still/works strip; no-JS fallback works; deep links <code>#basin/&lt;view&gt;</code> restore view.</li>
+<li><strong>Mobile:</strong> <code>scrollWidth 390 = innerWidth</code>; hero stacks headline/lede/CTAs then 4:5 arch; 70 svh canvas; works strip becomes horizontal snap cards; mobile basin fully framed after helper fix.</li>
+</ul>
+<p><strong>Honest gaps at Stage B:</strong> the 3D scene remained pale/flat in plaster/foreground; baked stills were not re-rendered after later control edits; triangle count exceeded Opus&#39;s 200k target in the builder sample; Stage A report&#39;s script citation not carried forward; QA capture helper used a forced scroll for the basin top (documented in report).</p>
+<hr>
+<h2>5. Stage C — Opus direct refinements</h2>
+<p>Opus edited only <code>stage-c/prototype/control/{copy.json, theme.css, scene.json}</code> (six changes; full text in <a href="web-stage-c-refinement.html">REFINEMENT</a>):</p>
+<ol>
+<li><strong>Hero lede</strong> — “Every winter … This winter” stutter removed: “The Jubilee Lido is drained for winter, and four artists have filled it…”</li>
+<li><strong>Intro paragraph</strong> — fixed two factual contradictions: removed “closed to swimmers since the harbour wall moved” (it drains every winter), changed “heat … at six in the evening” to “warmth a tiled wall still holds at four o&#39;clock” (closing time 16:00 &amp; 15:20 concept); kept required sentences and curator.</li>
+<li><strong>Works/visit copy</strong> — “water that is no longer there”; Heat Index now “Six glass lenses on the east wall…” (not pavilion); opening hours deduplicated.</li>
+<li><strong>Hero sun disc</strong> — reduced and moved up/right (<code>--hero-sun-size/right/top</code>; mobile size) so it sits in the sky and stops hiding the DEEP END sign.</li>
+<li><strong>Live-scene light</strong> — sun altitude 16.5° → 15°, colour <code>#FFCD98</code>, intensity 2.9 → 3.3; environment 0.34 → 0.28; hemisphere 0.26 → 0.21; zenith <code>#B9D5DB</code>; exposure left 0.95.</li>
+<li><strong>Whole-basin cameras</strong> — desktop moved closer along the sightline <code>[-7.4, 4.75, 21.0]</code>; mobile moved <code>[-8.6, 5.2, 24.6]</code>.</li>
+</ol>
+<p><strong>Stage C QA (fresh browser run after control edits):</strong> 0 console/page/request errors across desktop, mobile, fallback, deep-link; 60.2 fps; 126 calls; 147,768 tris sample; 62 elements / 406 words; no overflow; five views, work strip, keyboard, zoom clamp, drag, fallback, no-JS and deep link all pass. Page height 4,446 px.</p>
+<p><strong>Observation from matched B/C sheet:</strong> the sun-disc move is clear in the hero; deep-basin frames are slightly more contrasty/closer, though the scene still reads stylised and pale. Because controls are live, static hero/work-strip images remain Stage B&#39;s 15:20 renders; this is intentional and stated, not a hidden mismatch.</p>
+<hr>
+<h2>6. Blind critics (same-model, fresh, neutral labels)</h2>
+<p>Pack: 3 candidates, 4 boards each (desktop hero, full-page overview, 3D/fallback/zoom, mobile). Mappings hidden; motion/interaction and technical performance marked unassessed (85% weight coverage). Full quotes and scores: <a href="critics.html">Blind critics</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th align="right">C1</th>
+<th align="right">C2</th>
+<th align="right">Mean</th>
+<th align="right">Spread</th>
+<th>Craft / Direction / Consistency / Restraint means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A</strong></td>
+<td align="right">83.71</td>
+<td align="right">83.29</td>
+<td align="right"><strong>83.50</strong></td>
+<td align="right">0.42</td>
+<td>85.5 / 88.5 / 78.5 / 79.5</td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td align="right">87.53</td>
+<td align="right">89.65</td>
+<td align="right"><strong>88.59</strong></td>
+<td align="right">2.12</td>
+<td>88.0 / 88.5 / 88.5 / 90.0</td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td align="right">87.53</td>
+<td align="right">89.82</td>
+<td align="right"><strong>88.67</strong></td>
+<td align="right">2.29</td>
+<td>88.0 / 88.5 / 88.5 / 90.5</td>
+</tr>
+</tbody></table>
+<p>Both critics ranked Stage C (tied with B on C1, ahead on C2) at the top and Stage A last. Their reasons: Stage A was more ambitious in raw 3D atmosphere (“the most atmospheric, materially resolved 3D scene”) but fell on consistency — clipped mobile basin overlay, cut-off fallback caption, a blank foreground slab in zoom — plus clutter (marquee, repeated card links, two suns). B/C won on finish, consistency and editing. C2&#39;s only edge for C over B was copy economy; C1 called them tied. Critically, both still name the 3D scene as the visual weak link: pale/flat-shaded geometry, “pool-noodle → shard” read on Shallow Water, truncated DEEP END sign from the disc/arch overlap, and missing work labels inside the canvas.</p>
+<hr>
+<h2>7. Quality gates &amp; evidence index</h2>
+<table>
+<thead>
+<tr>
+<th>Gate</th>
+<th>Result</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Originality / no Saffron impersonation</td>
+<td>Fictional brand, artists, venue, dates clearly disclosed</td>
+<td>site footer, report</td>
+</tr>
+<tr>
+<td>Three concepts before selection</td>
+<td>Deep End / Static / Storey</td>
+<td><code>stage-a/concepts/*/index.html</code>, <code>evidence/website/stage-a/concept-*.png</code></td>
+</tr>
+<tr>
+<td>Stage freezes</td>
+<td>A/B/C manifests</td>
+<td><code>evidence/freezes/website-stage-{a,b,c}.json</code></td>
+</tr>
+<tr>
+<td>Matched comparisons</td>
+<td>A→B→C + B→C sheets</td>
+<td><code>assets/sheets/web-stage-a-b-c.jpg</code>, <code>web-stage-b-c.jpg</code>, <code>web-stage-a-b.jpg</code></td>
+</tr>
+<tr>
+<td>Subtraction</td>
+<td>128→62 elements across lineage; 845→409 words; 0 uppercase/tiny; cut list</td>
+<td><a href="subtraction.html">Subtraction</a></td>
+</tr>
+<tr>
+<td>Real browser QA</td>
+<td>0 errors, 390/1440, fallback/no-JS/deep link, keyboard</td>
+<td><code>evidence/website/qa-stage-c.json</code>, <code>qa-stage-b.json</code></td>
+</tr>
+<tr>
+<td>Performance</td>
+<td>60.2 fps, 126 calls, bundle split</td>
+<td><code>evidence/website/qa-stage-c.json</code>, <code>build-metrics-b.json</code>, <a href="performance.html">Performance</a></td>
+</tr>
+<tr>
+<td>Critics / owner gate</td>
+<td>2 fresh same-model blind critics; owner acceptance open</td>
+<td><a href="critics.html">Critics</a></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>8. Honest limitations</h2>
+<ol>
+<li><strong>Scene realism ceiling.</strong> The 3D lido is hand-built procedural geometry and canvas textures; even after the winter rebuild it reads stylised and pale compared with the graphic design. Plaster, deck and distant props share similar values; Shallow Water&#39;s glass-ceramic shards still read flat in close-up. Opus&#39;s Stage C live-scene tweak helps the view contrast but does not reach photoreal architectural visualisation.</li>
+<li><strong>Baked stills vs live controls.</strong> Opus&#39;s Stage C scene edits apply to the live Three.js basin; the hero image and work-strip crops were not re-rendered from those edits. A production follow-up should regenerate them and test whether the deeper contrast matches the stills.</li>
+<li><strong>Residual UI/copy.</strong> Stage C did not change the structural overlay (“Whole basin” pill remains heavy for a reset; works strip sits below rather than inside the canvas; mobile basin frames still show substantial pavement). No booking/ticketing backend; visitor info is fictional.</li>
+<li><strong>Testing scope.</strong> Chromium headless on Apple Silicon only; no physical phone, Safari/Firefox, VoiceOver/NVDA or real network throttling. Mobile is emulated 390×844; fps is desktop M4 Pro. 3D helper labels and map micro-typography are limited to 14 px, not full W3C text-resize testing.</li>
+<li><strong>Critic limits.</strong> Same-model critics judged stills/boards only; they could not feel drag, camera easing, loading or performance. B/C are within 0.08 points in aggregate and 2.1–2.3 spread — treat them as a tie in perceived quality, with C preferred only because it fixed visible contradictions and composition. Owner review is the decisive gate.</li>
+</ol>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/website.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

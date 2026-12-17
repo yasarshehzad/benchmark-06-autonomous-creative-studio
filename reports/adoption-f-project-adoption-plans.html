@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>F · Project-specific adoption plans — Benchmark 06</title>
+<meta name="description" content="F · Project-specific adoption plans — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>F · Project-specific adoption plans</h1>
+<p><strong>Rule for every plan:</strong> no production branch, database, deployment or active app is changed by this benchmark. Each plan enters through an isolated branch/PR in the owning repository or project, keeps existing requirements, and stops at the owner approval gate. <code>The First Time</code> competition submission remains untouched and restricted development does not resume before the competition permits it.</p>
+<p>Existing infrastructure reviewed (shallow clones, 17 Dec 2026): <code>ai-development-playbook</code>, <code>design-system-library</code>, <code>game-development-framework</code>, <code>3d-asset-production</code>, <code>video-motion-production</code>; plus repository trees/READMEs for <code>salam-city-game</code>, <code>padel-coach-ai</code>, <code>my-portfolio</code>, <code>the-first-time</code>. Findings: those repositories are <strong>knowledge/skill libraries</strong>, not runtime engines — so B06 integrates as research records, skill updates and small generic scripts, not as a parallel framework.</p>
+<h2>F1. I am Muslim — Salam City</h2>
+<p><strong>Existing state to respect</strong></p>
+<ul>
+<li><code>game-development-framework/WORKFLOW.md</code> (10 stages), <code>skills/game-dev-orchestration</code>, <code>graphics-rendering</code>, <code>locomotion-quality</code>, <code>modular-environment-kit</code>, <code>game-ui-ux</code>, <code>game-testing</code>, <code>mobile-performance</code>.</li>
+<li><code>3d-asset-production/skills/forma</code>: Forma pinned for Salam City new/redesigned assets (skill text names 0.4.2; do not silently upgrade the pin — B06 used 0.4.6 only in its isolated lab). Blender only for inspection/conversion unless owner-approved; organic character pipeline experiments tracked separately.</li>
+<li><code>game-development-framework/briefs/salam-city.md</code> already queues low-risk work packages (asset optimisation, postprocessing presets, lighting, conditional BVH, QA) with Forma-first, no-music, no production edits.</li>
+<li>Active game: <code>salam-city-game</code> (Phaser/Three? source under <code>src/</code>, tests + <code>scripts/report-shots.mjs</code>, <code>tests/perf.test.mjs</code>, Astrocade packaging). Preserve approved art direction, gameplay, saves, Arabic/English legibility and <code>The First Time</code> freeze.</li>
+</ul>
+<p><strong>What transfers from B06 (SUNKEEPER)</strong></p>
+<ol>
+<li><strong>Dual character pipeline:</strong> scripted Blender sculpt → armature → Idle/Walk/Interact clips → GLB export + round-trip + rig/clip evidence. Pilot on one existing/new NPC or player skin in a lab branch before touching shipped characters; if the project&#39;s character rules require Forma, keep Forma geometry and use Blender only for rig/animation as permitted.</li>
+<li><strong>Forma kit with close-range hero asset + authored ground:</strong> one authored landmark/prop upgrade at a time, 4-view previews, in-game play-distance check; no scope expansion that lowers fps.</li>
+<li><strong>Lighting/time-of-day + environment movement budget:</strong> measured baseline captures at fixed cameras, uncapped frame time, draw calls/triangles before/after; adopt only if Enhanced ≤ baseline +10% and Mobile draws/frame time improve or stay flat.</li>
+<li><strong>HUD subtraction &amp; text inventory:</strong> run the leaf-text inventory on the real HUD; remove decorative/duplicated labels; keep only functional controls, objective and diegetic text. This is a low-risk, high-clarity pilot.</li>
+<li><strong>Recording + stage gates:</strong> scripted gameplay recording, baseline/after contact sheets, blind fresh critic on neutral labels (same-model disclosed), owner acceptance.</li>
+</ol>
+<p><strong>Proposed isolated work (after owner approval):</strong> branch <code>studio/b06-salam-pipeline-pilot</code> in <code>salam-city-game</code>; 3 bounded PRs: (a) HUD text inventory + subtraction report/captures, (b) one Forma landmark/prop upgrade with perf evidence, (c) character pilot in lab only. No engine fork; add findings as a research note + skill links in <code>game-development-framework</code> and <code>3d-asset-production</code>. <strong>Status:</strong> ready with constraints; awaiting owner approval.</p>
+<h2>F2. Future immersive websites</h2>
+<p><strong>Existing state:</strong> <code>design-system-library/skills/web-art-direction</code> + <code>design-review</code>; <code>ai-development-playbook/skills/creative-web-production</code> + <code>motionsites-first-concept-site</code> + <code>visual-quality-gate</code>; <code>design-system-library/research/website-concept-library-*</code> (TERCET, CLATTER approved for creative quality; device/performance tests outstanding). These cover 2D/motion concept sites; they lack a documented Stage A/B/C art-direction handoff for real-time 3D gallery experiences and a counted text gate.</p>
+<p><strong>Adoption plan</strong></p>
+<ul>
+<li>Add B06 website workflow (doc B) as a research record + links from <code>design-system-library/skills/web-art-direction</code> and <code>ai-development-playbook/skills/creative-web-production</code> (patch prepared in <code>adoption/patches/</code>, not merged).</li>
+<li>Default route for an immersive 3D website: 3 distinct concepts as static prototypes first → select one → Opus art-direction packet (keep/cut/add, palette/type/copy, 3D choreography) → DeepSeek implementation → counted subtraction + real-browser QA + fallback + perf → Opus limited final edits → blind fresh critic + owner gate.</li>
+<li>Reuse <code>adoption/shared-kit/</code> scripts (<code>text_inventory.mjs</code>, <code>shot.mjs</code>, <code>compare_sheet.py</code>, <code>freeze_stage.py</code>, <code>perf_measure</code> pattern). Do not create a new design-system repo.</li>
+</ul>
+<p><strong>Pilot:</strong> next genuinely new immersive site brief (not a prior benchmark iteration); preserve existing project rules and no-music policy. <strong>Status:</strong> production-ready for workflow; 3D scene code is project-specific, not a reusable template.</p>
+<h2>F3. Saffron Gallery exploratory project</h2>
+<p><strong>Relationship to HALDE:</strong> HALDE (Project A) is a fictional contemporary gallery created only for Benchmark 06. It is <strong>not</strong> Saffron Gallery, is not presented as Saffron&#39;s official site, and its brand assets/copy/imagery must not be reused for Saffron. What transfers is the process: brand/art-direction exploration (3 concepts), original architectural/exhibition imagery, a purposeful real-time 3D experience, responsive/accessible build, fallback, subtraction gate and measured QA.</p>
+<p><strong>Exploratory plan (owner approval first):</strong></p>
+<ol>
+<li><strong>Brief &amp; constraints:</strong> confirm Saffron&#39;s real identity, audience, location/exhibition content, any existing brand guidelines, accessibility and hosting constraints. Do not invent claims about Saffron; use clearly labelled concept copy until approved.</li>
+<li><strong>Three concepts (Stage A):</strong> original directions rooted in Saffron&#39;s actual programme/space; for each, a one-sentence idea, signature moment, type/colour, original 3D-room or exhibition-visualisation test, and static prototype; no generic editorial template.</li>
+<li><strong>Premium art direction:</strong> Opus reviews the three concepts and writes keep/cut/add direction focused on composition, type, copy, 3D integration and restraint (this is where B06 website art direction improved most).</li>
+<li><strong>Production:</strong> DeepSeek builds the selected direction in an isolated branch of the gallery project, with original Three.js/Blender imagery, mobile recomposition, keyboard/touch, reduced motion, loading/fallback, self-hosted fonts, no external trackers unless approved.</li>
+<li><strong>QA gate:</strong> text inventory (zero decorative microtext), real-browser desktop/mobile QA, 3D fallback test, performance sample, matched before/after sheets, fresh critic + owner acceptance. Release only after owner sign-off and content verification.
+<strong>Status:</strong> exploratory; awaiting owner brief. Do not touch until Saffron requirements are supplied.</li>
+</ol>
+<h2>F4. Website Concept Library</h2>
+<p><strong>Existing state:</strong> concept experiments live as research records in <code>design-system-library/research/</code> (<code>website-concept-library-pilot-01</code>, <code>…-motionsites-exp-01/02</code>) with owner approval status tracked separately from device/performance gaps; <code>ai-development-playbook/skills/creative-web-production</code> is the umbrella. B06&#39;s HALDE is a new concept family: <strong>art-directed 3D gallery/cultural site</strong>.</p>
+<p><strong>Adoption plan:</strong> isolated branch <code>concept-library/b06-halde</code> (not merged): add one research entry summarising HALDE (fictional gallery; three concepts; Stage A/B/C evidence; counts, perf, limits), plus links to the new hybrid-direction skill and shared-kit scripts. Add a “3D gallery / cultural institution” row to the design-references skill if owner agrees. The published HALDE build can be linked as a case study, but no HALDE brand/imagery copied into other concept sites. Apply the same owner-approval and pending-device-test labels used for TERCET/CLATTER. <strong>Status:</strong> ready with constraints; patch prepared.</p>
+<h2>F5. Personal portfolio (<code>my-portfolio</code>)</h2>
+<p><strong>Existing state:</strong> static portfolio under <code>dev portfolio site/</code> (deployed via <code>.github/workflows/deploy.yml</code>; project case studies with images/videos; README absent from API). It is a working production site — no benchmark edits.</p>
+<p><strong>Adoption plan:</strong> isolated branch <code>studio/b06-case-study</code>:</p>
+<ul>
+<li>Add a concise case study for Benchmark 06 (or individual HALDE/SUNKEEPER/SORREL pages) using <strong>compressed, web-optimised</strong> images and embedded films/recording (poster images, <code>preload=&quot;metadata&quot;</code>), linking to the public showcase rather than duplicating heavy 3D.</li>
+<li>Apply B06 subtraction and typography discipline to new sections only: no chips, no fake specs, sentence-case labels, real outcomes/limits, 15–30 s reel or embedded film. Keep the existing site&#39;s design system and navigation; do not redesign the whole portfolio in this pass.</li>
+<li>If a live 3D embed is wanted, use a lightweight labelled poster + click-to-load iframe of HALDE (user-initiated WebGL) to protect LCP; measure load/perf before/after with the existing deploy workflow.
+<strong>Status:</strong> ready with constraints; owner decides whether to add case study.</li>
+</ul>
+<h2>F6. PADEL Coach and other app marketing</h2>
+<p><strong>Existing state:</strong> PADEL Coach is an Expo/React Native app (<code>padel-coach-ai</code>; web via Expo; Firebase AI Logic video analysis; paywall, coaching, routines, learn). <code>video-motion-production/skills/product-explainers</code> + <code>code-based-motion</code> + <code>video-quality</code> govern app promos; existing tools <code>motion-director</code> (raw clip → 9:16 with captions) and <code>product-launch-video</code>/HyperFrames. No production app changes.</p>
+<p><strong>What transfers from B06 (SORREL motion pipeline)</strong></p>
+<ol>
+<li><strong>Canonical app + real UI proof:</strong> capture actual app screens/flow (onboarding, analysis result, drill/routine) from a real build; never fabricate features or fake numbers. B06&#39;s product factory becomes an app-screen motion kit (crisp 2D/2.5D recreations only where pixel-faithful to the real UI).</li>
+<li><strong>Three prototypes before committing:</strong> (A) “See the shot” — pause/zoom/trace on a real analysis frame; (B) “From clip to plan” — disciplined UI choreography through result → drill; (C) “Six weeks” — progress/routine motion using real product states. Prototype 4–6 s each, evaluate motion not stills.</li>
+<li><strong>Deliverable system:</strong> 12–15 s vertical 1080×1920 (social), 6 s cutdown, 3 key visuals, typography-free picture master + captioned/branded cut; minimal purposeful text, captions only where muted viewers need them; safes zones; no decorative labels/charts. Non-musical foley/SFX; no music. Use truthful copy; privacy: no identifiable user footage without consent.</li>
+<li><strong>Tooling:</strong> keep HyperFrames/product-launch-video default for code/UI motion; reuse B06&#39;s deterministic frame capture + ffprobe/loudness/contact-sheet gates and templates only for 3D/product-style scenes (e.g. padel racket/ball materials if a brand film needs them).
+<strong>Other own-app marketing:</strong> same kit (real proof → one outcome → brand end-card; ≤3 text moments beyond required captions). <strong>Status:</strong> production-ready workflow with product-specific constraints; app changes not required.</li>
+</ol>
+<h2>F7. Freelance commercial production</h2>
+<p><strong>Offer:</strong> fixed-scope “hybrid creative sprint” — DeepSeek V4.1 Flash 1214 produces concepts, 3D/Forma/Blender assets, implementation, motion and QA; Claude Opus (existing subscription session) gives independent art direction after Stage A and a limited Stage C refinement; client/owner remains final approver. Measured B06 time/cost data goes into the proposal only as evidence, not a guarantee.</p>
+<p><strong>Standard scope (adapt per client):</strong></p>
+<ul>
+<li>Website: 3 concept prototypes → art direction → production build (hero/sections/3D if it earns its place) → responsive/accessibility QA, fallback, text inventory, perf, matched captures, source handover.</li>
+<li>Game/interactive: design brief → Forma environment kit + Blender characters (if needed) → playable vertical slice → touch/keyboard → audio → automated checks → recording → source and asset masters.</li>
+<li>Product film: 3 animated prototypes → canonical product model/shots → hero 20–30 s + vertical 10–15 s + 6 s cutdown, typography-free + branded masters, 3 key visuals, non-musical sound, frame sheets and probes.</li>
+</ul>
+<p><strong>Commercial rules learned:</strong> never grant exclusivity on unverified third-party assets; all fonts/tools must be OFL/licensed for client use; keep source files and canonical assets in the client handover; disclose AI model/human approval process honestly; budget owner review cycles and a physical-device test; no new paid API/asset spend without written approval; fixed client deliverables are frozen with manifests. <strong>Status:</strong> ready for pilot clients; pricing/turnaround to be set by owner from B06 measured time.</p>
+<h2>F8. Explicit exclusions</h2>
+<ul>
+<li><code>The First Time</code> (submitted competition entry): untouched; no development, no reuse, no merge until competition rules permit.</li>
+<li>MARGINE, CALA LUME, AUBE and all previous benchmark repos/workspaces: unchanged (verified after publication).</li>
+<li>No automated merges, no production deploys, no paid services or subscriptions from benchmark work.</li>
+</ul>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Adoption package</p>
+<p><b>Source</b><code>adoption/F-project-adoption-plans.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

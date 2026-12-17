@@ -1,0 +1,134 @@
+[
+  {
+    "file": "out/orla-hero-typography-free-1080p.mp4",
+    "bytes": 49221119,
+    "duration_s": 28.5,
+    "video": "h264/High 1920x1080 24/1 fps yuvj420p frames=684",
+    "audio": "aac 48000 Hz 2 ch 189.8 kbps dur=28.5 s",
+    "loudness": {
+      "integrated_lufs": -16.5,
+      "lra_lu": 20.0,
+      "true_peak_dbfs": -1.5
+    }
+  },
+  {
+    "file": "out/orla-hero-branded-1080p.mp4",
+    "bytes": 49305005,
+    "duration_s": 28.5,
+    "video": "h264/High 1920x1080 24/1 fps yuvj420p frames=684",
+    "audio": "aac 48000 Hz 2 ch 189.8 kbps dur=28.5 s",
+    "loudness": {
+      "integrated_lufs": -16.5,
+      "lra_lu": 20.0,
+      "true_peak_dbfs": -1.5
+    }
+  },
+  {
+    "file": "out/orla-vertical-1080x1920.mp4",
+    "bytes": 27868571,
+    "duration_s": 14.0,
+    "video": "h264/High 1080x1920 24/1 fps yuvj420p frames=336",
+    "audio": "aac 48000 Hz 2 ch 186.5 kbps dur=14.0 s",
+    "loudness": {
+      "integrated_lufs": -16.5,
+      "lra_lu": 10.6,
+      "true_peak_dbfs": -2.1
+    }
+  },
+  {
+    "file": "out/orla-cutdown-6s-1080p.mp4",
+    "bytes": 12017925,
+    "duration_s": 6.0,
+    "video": "h264/High 1920x1080 24/1 fps yuvj420p frames=144",
+    "audio": "aac 48000 Hz 2 ch 178.2 kbps dur=6.0 s",
+    "loudness": {
+      "integrated_lufs": -16.7,
+      "lra_lu": 6.9,
+      "true_peak_dbfs": -1.9
+    }
+  },
+  {
+    "file": "out/web/orla-hero-typography-free-720p.mp4",
+    "bytes": 12747941,
+    "duration_s": 28.5,
+    "video": "h264/High 1280x720 24/1 fps yuvj420p frames=684",
+    "audio": "aac 48000 Hz 2 ch 189.8 kbps dur=28.5 s",
+    "loudness": {
+      "integrated_lufs": -16.5,
+      "lra_lu": 20.0,
+      "true_peak_dbfs": -1.5
+    }
+  },
+  {
+    "file": "out/web/orla-hero-branded-720p.mp4",
+    "bytes": 12915375,
+    "duration_s": 28.5,
+    "video": "h264/High 1280x720 24/1 fps yuvj420p frames=684",
+    "audio": "aac 48000 Hz 2 ch 189.8 kbps dur=28.5 s",
+    "loudness": {
+      "integrated_lufs": -16.5,
+      "lra_lu": 20.0,
+      "true_peak_dbfs": -1.5
+    }
+  },
+  {
+    "file": "out/web/orla-vertical-720x1280.mp4",
+    "bytes": 6863761,
+    "duration_s": 14.0,
+    "video": "h264/High 720x1280 24/1 fps yuvj420p frames=336",
+    "audio": "aac 48000 Hz 2 ch 186.5 kbps dur=14.0 s",
+    "loudness": {
+      "integrated_lufs": -16.5,
+      "lra_lu": 10.6,
+      "true_peak_dbfs": -2.1
+    }
+  },
+  {
+    "file": "out/web/orla-cutdown-6s-720p.mp4",
+    "bytes": 3024049,
+    "duration_s": 6.0,
+    "video": "h264/High 1280x720 24/1 fps yuvj420p frames=144",
+    "audio": "aac 48000 Hz 2 ch 178.2 kbps dur=6.0 s",
+    "loudness": {
+      "integrated_lufs": -16.7,
+      "lra_lu": 6.9,
+      "true_peak_dbfs": -1.9
+    }
+  },
+  {
+    "file": "sound/orla-hero-28_5s.wav",
+    "bytes": 5472044,
+    "duration_s": 28.5,
+    "video": null,
+    "audio": "pcm_s16le 48000 Hz 2 ch 1536.0 kbps dur=28.5 s",
+    "loudness": {
+      "integrated_lufs": -16.1,
+      "lra_lu": 20.3,
+      "true_peak_dbfs": -1.1
+    }
+  },
+  {
+    "file": "sound/orla-vertical-14s.wav",
+    "bytes": 2688044,
+    "duration_s": 14.0,
+    "video": null,
+    "audio": "pcm_s16le 48000 Hz 2 ch 1536.0 kbps dur=14.0 s",
+    "loudness": {
+      "integrated_lufs": -16.0,
+      "lra_lu": 10.3,
+      "true_peak_dbfs": -4.7
+    }
+  },
+  {
+    "file": "sound/orla-cutdown-6s.wav",
+    "bytes": 1152044,
+    "duration_s": 6.0,
+    "video": null,
+    "audio": "pcm_s16le 48000 Hz 2 ch 1536.0 kbps dur=6.0 s",
+    "loudness": {
+      "integrated_lufs": -16.2,
+      "lra_lu": 7.3,
+      "true_peak_dbfs": -2.1
+    }
+  }
+]

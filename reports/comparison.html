@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What changed between stages — and who changed it — Benchmark 06</title>
+<meta name="description" content="What changed between stages — and who changed it — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>What changed between stages — and who changed it</h1>
+<p>This report separates three things that are easy to blur: <strong>Opus&#39;s direction (Stage B)</strong>, <strong>extra DeepSeek production and iteration (Stage B)</strong>, and <strong>Opus&#39;s own limited control edits (Stage C)</strong>. Blind scores and measured numbers are from the same frozen packs and QA runs described in <a href="critics.html">Critics</a>, <a href="performance.html">Performance</a> and <a href="qa.html">QA</a>.</p>
+<h2>1. Score movement and what it can/cannot mean</h2>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th align="right">Stage A</th>
+<th align="right">Stage B</th>
+<th align="right">Stage C</th>
+<th align="right">A → B</th>
+<th align="right">B → C</th>
+<th>Critic agreement</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Deep End</strong> (website)</td>
+<td align="right">83.50</td>
+<td align="right">88.59</td>
+<td align="right">88.67</td>
+<td align="right"><strong>+5.09</strong></td>
+<td align="right"><strong>+0.08</strong></td>
+<td>Both rank C first/tied, A last; C&gt;B near tie</td>
+</tr>
+<tr>
+<td><strong>Fenlight</strong> (game)</td>
+<td align="right">80.62</td>
+<td align="right">85.56</td>
+<td align="right">86.53</td>
+<td align="right"><strong>+4.94</strong></td>
+<td align="right"><strong>+0.97</strong></td>
+<td>Both rank C&gt;B; split on A (C1 A first, C2 A last)</td>
+</tr>
+<tr>
+<td><strong>ORLA</strong> (motion)</td>
+<td align="right">73.85</td>
+<td align="right">84.27</td>
+<td align="right">84.61</td>
+<td align="right"><strong>+10.42</strong></td>
+<td align="right"><strong>+0.34</strong></td>
+<td>Both rank A last; split B vs C by 0.24 / 0.94</td>
+</tr>
+</tbody></table>
+<p>Weighted means cover 0.85 of the rubric; motion/pacing/interaction and technical performance were unassessed (<code>null</code>) because critics saw stills/contact sheets. Scores are not owner acceptance.</p>
+<h2>2. Stage A → B: direction plus extra production time</h2>
+<p>Stage B was not only “same work with Opus advice”. It also received:</p>
+<ul>
+<li>more wall-clock and usually more specialist sessions than Stage A (website 1 + resume + report ≈ 51 min vs 35 min; game parallel environment + character + integration ≈ 60+ agent-minutes vs 35; motion build + resume + report ≈ 55 min plus a 6 min final render batch vs 35 min);</li>
+<li>explicit art-direction documents written after seeing actual Stage A captures;</li>
+<li>specialist file ownership (website 3D + QA; game environment vs character vs integration; motion product/material/timeline/sound/evidence).</li>
+</ul>
+<p>Therefore <strong>A→B gains cannot be attributed to model choice alone</strong>. The evidence does show what Opus&#39;s direction <em>caused</em>:</p>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>Direction-specific changes (traceable to the Opus document)</th>
+<th>DeepSeek production that realised them (not direction alone)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Deep End</strong></td>
+<td>Cut 2 bands and 4 repeated cards; reset winter dates/hours; 5-view tour with works strip; winter 15:20 sun/sky; 160 glazed shards instead of foam bars; 15 cm waterline tile frieze; dynamic JS split; exact copy/CTA rules; budget targets</td>
+<td>Rebuilt <code>lido.js</code> (82 KB), procedural textures, five camera rigs, collision/zoom, dynamic <code>import()</code>, 5.9 KB initial + 168 KB gzip 3D chunk, full QA and re-render</td>
+</tr>
+<tr>
+<td><strong>Fenlight</strong></td>
+<td>Cut 6 UI strings/device; near-black water + moon disc/streak; local light columns/no screen wash; warm embers instead of snow; 116-mesh merge + shadow limits; rewrite Wick/Pell anatomy and clips; exact HUD/copy; expose tuning/copy/theme</td>
+<td>Forma material overrides, custom water/sky/aurora shaders, static merge tooling, 60 fps hold, charge 6 animation clips and rigs in Blender, QA beats, 47 s recording</td>
+</tr>
+<tr>
+<td><strong>ORLA</strong></td>
+<td>Reject one-hue orange wash; ink→dusk→amber world; refractive liquid with glow; shoulder-pivot pour in air; 9-shot 28.5 s timeline; 14 s vertical + 6 s cutdown; non-musical cue sheet; 3 key visuals; text budgets</td>
+<td>New procedural product/material code, glass/sun/sky/stone shaders, pour/ripple/bubble/slice geometry, 0.5× slow-motion, 4 sound beds and sync QC, 1080p render pipeline, 4 key visuals, frame probes</td>
+</tr>
+</tbody></table>
+<p>What the blind critics independently noticed in B supports causal direction rather than just “more work”:</p>
+<ul>
+<li>Website critics flagged exactly the <strong>removed</strong> items (marquee, repeated links, overlay clutter, two suns, mobile/fallback collapse) and credited B/C for restraint/consistency — the cut list came from Opus&#39;s §3.</li>
+<li>Game critics flagged the <strong>HUD cleanup and lighting shift</strong>; however one still preferred Stage A&#39;s range/atmosphere, and both criticised the <strong>elevated camera</strong> that Opus&#39;s “distance 7” instruction became at 15.4 m. That camera outcome is an implementation compromise (to keep Wick at 12–16% height), not a clean Opus win.</li>
+<li>Motion critics saw the blue-hour world, cap macro, refractive liquid and end-card restraint as the decisive leap (A&#39;s orange wash and opaque liquid were the named causes of its last place) — those were Opus&#39;s central direction and DeepSeek&#39;s largest engineering effort.</li>
+</ul>
+<h2>3. Stage B → C: cleanest attribution to Opus</h2>
+<p>Stage C is the most controlled comparison in the benchmark:</p>
+<ul>
+<li>Opus had <strong>no shell/code tools</strong> — only <code>Read</code>, <code>Edit</code>, <code>Write</code>, <code>Glob</code>, <code>Grep</code>.</li>
+<li>It edited <strong>only three pre-exposed control files</strong> per project; no HTML, JS, Blender, shader or asset code.</li>
+<li>DeepSeek/agent/producer then re-captured (website/game) or fully re-rendered (motion) the result and ran QA.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>Opus edits</th>
+<th>Measured/visual effect</th>
+<th align="right">Score movement</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Deep End</strong></td>
+<td>6 edits to <code>copy.json</code>, <code>theme.css</code>, <code>scene.json</code>: factual copy fixes (winter drain contradiction, 16:00/15:20, east wall, hours), lede tightening, sun disc moved up/off sign, live scene sun 15°/key up/ambient down/zenith deeper, whole-basin camera closer</td>
+<td>Hero sign now visible; live basin slightly more contrast; page 4,499→4,446 px; words 409→406; 126 calls, 60.2 fps, 0 errors; 3D still pale</td>
+<td align="right">+0.08 (tie; both critics prefer or tie C over B)</td>
+</tr>
+<tr>
+<td><strong>Fenlight</strong></td>
+<td>6 edits to <code>tuning.json</code>, <code>copy.json</code>, <code>theme.css</code>: dimmer pods/pools, lower moon key &amp; halo, hold back pre-waking aurora, reduce beacon, Pell progress copy, completion title one line</td>
+<td>Cleaner moon halo, darker foreground pools, unclipped beacon; “The fen is awake.” single line on desktop; both critics specifically saw the card fix; 60 fps holds</td>
+<td align="right">+0.97 (both critics C&gt;B)</td>
+</tr>
+<tr>
+<td><strong>ORLA</strong></td>
+<td>6 value edits to <code>theme.json</code>, <code>copy.json</code>, <code>timeline.json</code>: tagline moved into sky, horizon band narrowed, dusk horizon cooled, glow curve staggered, bloom tightened, cutdown dusk deepened; all finals + key visuals re-rendered</td>
+<td>Tagline no longer crosses bottle; bluer hand-off; less bloom whiteout; final probes/text/sync unchanged; warm share still above strict target</td>
+<td align="right">+0.34 (C4 C&gt;B; C3 B&gt;C by 0.24; treat as tie)</td>
+</tr>
+</tbody></table>
+<p><strong>Attribution conclusion.</strong> Stage C improvements are directly attributable to Opus&#39;s edits because no other actor changed creative values, and DeepSeek only re-rendered/captured. The magnitudes are small and mostly confirm what Opus had already directed in Stage B — but they fix real, visible defects (sign occlusion, copy contradictions, card wrap, tagline collision). Stage B gains are larger but confounded with extra time/specialists; they show the <em>combination</em> of premium art direction and DeepSeek production works, not that Opus alone or DeepSeek alone caused them.</p>
+<h2>4. Contribution ledger (by project)</h2>
+<table>
+<thead>
+<tr>
+<th>Work</th>
+<th>Stage A (DeepSeek)</th>
+<th>Stage B Opus</th>
+<th>Stage B DeepSeek</th>
+<th>Stage C Opus</th>
+<th>Stage C DeepSeek</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Deep End concept/identity</td>
+<td>3 concepts, Deep End selected, style system</td>
+<td>Keep/cut/reframe, winter direction, 5-view edit</td>
+<td>Rebuilt page/scene, textures, cameras, QA</td>
+<td>6 control edits</td>
+<td>QA/recapture</td>
+</tr>
+<tr>
+<td>Fenlight world/characters/loop</td>
+<td>Premise, 17 Forma assets, Blender prototype cast, loop</td>
+<td>Darkness discipline, cut list, cast/clip direction, HUD/copy</td>
+<td>Env merge/shaders/audio/choreography; full Wick/Pell rebuild; recording</td>
+<td>6 control edits</td>
+<td>QA/recapture</td>
+</tr>
+<tr>
+<td>ORLA campaign</td>
+<td>Brand, bottle, 3 animated directions, 8.6 s hero, probes</td>
+<td>Blue-hour world, material/campaign/shot/sound/key-visual direction</td>
+<td>Product/material rebuild, 3 cuts + sound + KVs + render</td>
+<td>6 control edits</td>
+<td>Re-render all finals/KVs + evidence</td>
+</tr>
+</tbody></table>
+<h2>5. What did <em>not</em> come from Opus or model magic</h2>
+<ul>
+<li>Every modelled mesh, shader, rig, texture, sound and render was authored by DeepSeek specialist sessions (or the DeepSeek producer); Opus never wrote production code or assets.</li>
+<li>DeepSeek&#39;s existing orchestration lessons (freeze stages, matched evidence, text counting, resumable frames, GPU queue) came from prior benchmarks and were implemented by the producer.</li>
+<li>Some failures survived all stages and are documented (pale website 3D, distant game camera / roof specular, motion warm share, stale Stage C preview stills in a critic board).</li>
+<li>Same-model critics are not independent human experts; owner acceptance is pending for all three projects.</li>
+</ul>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/comparison.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

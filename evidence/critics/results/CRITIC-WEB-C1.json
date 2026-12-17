@@ -1,0 +1,56 @@
+{
+  "project": "website",
+  "criteria": ["visual_craftsmanship","art_direction_originality","preservation_consistency","simplicity_restraint","motion_interaction","technical_performance"],
+  "weights": {"visual_craftsmanship":0.30,"art_direction_originality":0.20,"preservation_consistency":0.20,"simplicity_restraint":0.15,"motion_interaction":0.10,"technical_performance":0.05},
+  "candidates": {
+    "K": {
+      "scores": {"visual_craftsmanship": 87, "art_direction_originality": 85, "preservation_consistency": 89, "simplicity_restraint": 90, "motion_interaction": null, "technical_performance": null},
+      "weighted_mean": 87.53,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Poster-like hero with exact typographic hierarchy: oversized dark sans against cream italic, a bold yellow disc, and an arched lido crop in a disciplined coral, cream and teal system.",
+        "Quality holds across the presented states; the mobile hero and basin views are clean, and the WebGL fallback is a deliberately composed editorial state rather than an error screen.",
+        "Strong restraint: two nav links, concise copy, plain four-work index, minimal 3D controls and no ticker or decorative spec labels."
+      ],
+      "weaknesses": [
+        "The 3D scene is the clear weak link: flat, low-contrast geometry, an undetailed pool and faceted basin forms that read as polygon shards; the zoom test is a shapeless close-up heap.",
+        "The hero's yellow disc and arch crop obscure the start of the DEEP END sign, leaving it visibly truncated.",
+        "3D views carry no work names or captions, so the sculptural intervention is hard to identify; the 'Whole basin' pill is a somewhat heavy control for an edge-case reset."
+      ]
+    },
+    "M": {
+      "scores": {"visual_craftsmanship": 86, "art_direction_originality": 86, "preservation_consistency": 80, "simplicity_restraint": 81, "motion_interaction": null, "technical_performance": null},
+      "weighted_mean": 83.71,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "The most atmospheric and materially resolved 3D lido: sunset gradient, dark tiled pool, floats, high board and labelled stops with artwork captions.",
+        "A fuller editorial exhibition story, moving from a rotating-name ticker and long-form Dry Spell section to staggered colour-blocked work cards, 3D basin, visit map and footer.",
+        "Confident colour range and a richer scene image in the hero, with the full DEEP END sign visible and a useful 'installed in the basin' caption."
+      ],
+      "weaknesses": [
+        "Mobile basin view has visible text overflow and clipping: the bottom caption runs past the right edge and is cut off below the viewport, with a dark pill half-hidden under the header.",
+        "Fallback and zoom states are unresolved as presented: the fallback panel looks like a mid-scroll fragment with chopped cards and a cropped heading, while the zoom test is blocked by a huge blank beige poolside plane.",
+        "Less restrained than K/P: the ticker repeats names, dates and venue; extra nav links, repeated 'See it in the basin' links, helper sentences and a repeated 3D title add bulk. Remove the ticker and repeated card CTAs first, and resolve the competing cream-disc and rendered-sun motifs in the hero."
+      ]
+    },
+    "P": {
+      "scores": {"visual_craftsmanship": 87, "art_direction_originality": 85, "preservation_consistency": 89, "simplicity_restraint": 90, "motion_interaction": null, "technical_performance": null},
+      "weighted_mean": 87.53,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Visually indistinguishable from K apart from one body-copy sentence: the same poised coral/cream/teal poster system, exact hierarchy and confident arched hero composition.",
+        "Consistent finish across hero, full page, fallback and mobile; no presented mobile clipping, and the designed two-dimensional fallback remains the cleanest of the three.",
+        "Economical content model: two nav links, two hero actions, four plain work entries and minimal 3D chrome, with no filler labels."
+      ],
+      "weaknesses": [
+        "Shares K's weakest element: the pale, flat 3D scene with faceted basin forms and a crude polygon-heap zoom view.",
+        "Shares the truncated DEEP END sign in the hero crop, and the 3D views lack work labels or captions.",
+        "The copy is marginally plainer than K's ('Every winter... This winter'), and its desktop body paragraph leaves the possessive 'its' hanging at the end of line two; no decorative microtext needs removing."
+      ]
+    }
+  },
+  "ranking": ["K","P","M"],
+  "best": "K",
+  "recommendation": "Ship K (or its near-twin P): its editorial system is disciplined, its mobile and fallback states hold up, and every string earns its place. It still lacks a 3D scene with the material richness and narrative legibility of M's tiled sunset lido, and its zoom view needs real artwork and camera work rather than a pile of low-poly slabs. The tension in the ranking is that K and P are effectively tied—their scores are identical, and K takes first only on a slight edge in copy rhythm and desktop line breaks. M is the more ambitious visual world, but visible mobile overflow, an unresolved fallback view and extra ticker/CTA chrome make it the less finished product.",
+  "confidence": "high"
+}

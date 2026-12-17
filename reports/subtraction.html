@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Creative subtraction evidence — Benchmark 06</title>
+<meta name="description" content="Creative subtraction evidence — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Creative subtraction evidence</h1>
+<p>The owner&#39;s recurring finding across Benchmarks 02–05 was that DeepSeek fills empty space with decorative microtext unless explicitly stopped and counted. Benchmark 06 made subtraction a gate in all three projects and counted before/after. <a href="quality_gates.html">Quality gates</a>.</p>
+<h2>1. Deep End (website)</h2>
+<p><strong>Stage A → B structural subtraction (Opus direction §3):</strong></p>
+<ul>
+<li>Removed the uppercase tracked marquee (artist/venue/hours ticker).</li>
+<li>Removed the hero image caption “<em>Dry Spell</em> installed in the basin”.</li>
+<li>Removed the intro metadata table (“On view / Where / Artists”).</li>
+<li>Removed the wide exhibition-band image and its pill caption.</li>
+<li>Removed the separate four-card Works section and its four repeated “See it in the basin” links; merged works into the 3D tour strip.</li>
+<li>Removed the persistent “The lido, <em>up close.</em>” title over every 3D view; one helper line (“Drag to look around…”) fades after first drag.</li>
+<li>Removed “Explore Dry Spell” button, the “Works” nav item, map microtext (“A small town with one long promenade”, “Facing the sea, weather permitting”, “LOWER PROMENADE”), and the prototype disclaimer paragraph.</li>
+<li>Removed the second rendered sun from the hero still and the stray teal sphere from the 3D step.</li>
+<li>Replaced the two-line hero lede and long intro paragraph in Stage C with tighter copy; corrected factual contradictions.</li>
+</ul>
+<p><strong>Measured DOM/text inventory:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th align="right">Stage B</th>
+<th align="right">Stage C</th>
+<th>Target / note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Desktop page height</td>
+<td align="right">4,499 px (Stage A: 6,621 px)</td>
+<td align="right"><strong>4,446 px</strong></td>
+<td>&lt;4,800 px; −33% vs A</td>
+</tr>
+<tr>
+<td>Visible leaf text elements</td>
+<td align="right">62</td>
+<td align="right">62</td>
+<td>includes nav, works strip, visit, footer</td>
+</tr>
+<tr>
+<td>Words</td>
+<td align="right">409</td>
+<td align="right"><strong>406</strong></td>
+<td>−38% vs prior-lineage 845-word page; real copy only</td>
+</tr>
+<tr>
+<td>Uppercase-styled elements</td>
+<td align="right"><strong>0</strong></td>
+<td align="right"><strong>0</strong></td>
+<td>excludes display logo crafted in CSS mixed case</td>
+</tr>
+<tr>
+<td>Rendered text under 14 px</td>
+<td align="right"><strong>0</strong> (min 14 px)</td>
+<td align="right"><strong>0</strong> (min 14 px)</td>
+<td>map labels included</td>
+</tr>
+<tr>
+<td>Decorative / fake-spec / coordinate / chip strings</td>
+<td align="right"><strong>0</strong></td>
+<td align="right"><strong>0</strong></td>
+<td>grep for <code>spring</code>, <code>August</code>, <code>prototype</code>, marquee = 0</td>
+</tr>
+<tr>
+<td>Separate sections</td>
+<td align="right">5 bands</td>
+<td align="right">5 bands</td>
+<td>Hero / Intro / Basin+works / Visit / Footer</td>
+</tr>
+<tr>
+<td>Repeated hero-scene renders</td>
+<td align="right">1 hero + fallback + 4 detail crops; live scene distinct</td>
+<td align="right">unchanged</td>
+<td>A used the same scene about 7 times</td>
+</tr>
+</tbody></table>
+<p><strong>What remains by design:</strong> brand wordmark; nav (Dry Spell, The Basin, Plan a visit); exhibition dates; H1 + lede; 2 CTAs; curator pull line + attribution; one intro paragraph; basin heading + helper; “Whole basin” reset; four work titles/artists/medium/two-line descriptions + image alts; visit heading/lede/four blocks + map labels; footer fiction/legal line; control aria-labels. Nothing is uppercase-styled and no decorative label remains.</p>
+<h2>2. Fenlight (game)</h2>
+<p><strong>Removed in Stage B (Opus direction §3):</strong></p>
+<ul>
+<li>Title eyebrow “A FIVE-MINUTE MARSH FABLE”.</li>
+<li>HUD kicker “FENLIGHT” above the objective.</li>
+<li>Completion eyebrow “THE BELL HAS SPOKEN”.</li>
+<li>“OLD PELL” eyebrow (speaker name now inline in the speech card).</li>
+<li>“LIGHTS GATHERED 3 / 3” stat block (always 3/3, told the player nothing).</li>
+<li>Objective “Carry the lights home” (misleading because wisps fly home themselves) → “Ring the belfry bell”.</li>
+<li>“Mote” jargon in prompts/objectives → “Take the ember / moth light / moss light”.</li>
+<li>Persistent bottom key-legend bar → compact hints that fade after the player has moved and interacted once.</li>
+<li>Full-screen colour wash after pickups (not text, but visual clutter) → localized light columns, 0° hue change outside the pickup islet.</li>
+<li>Giant Reedmere glowcap clusters scaled 0.6×; cartoon style dots reduced.</li>
+</ul>
+<p><strong>Stage C copy refinements:</strong> Pell&#39;s post-pickup lines no longer say “in your lantern / carried / carry them”; they now describe lights being home in the belfry and tell the player to climb the steps. Completion title size set to fit one line.</p>
+<p><strong>Measured checks (Stage C):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th align="right">Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Mote</code> in source/copy/DOM</td>
+<td align="right"><strong>0</strong></td>
+</tr>
+<tr>
+<td><code>Carry the lights home</code></td>
+<td align="right"><strong>0</strong></td>
+</tr>
+<tr>
+<td><code>FIVE-MINUTE</code> / <code>BELL HAS SPOKEN</code> / <code>LIGHTS GATHERED</code> / eyebrow</td>
+<td align="right"><strong>0</strong></td>
+</tr>
+<tr>
+<td><code>text-transform: uppercase</code> declarations</td>
+<td align="right"><strong>0</strong></td>
+</tr>
+<tr>
+<td>Default visible HUD</td>
+<td align="right">functional only: 3-pip objective pill, contextual prompt, speech card, sound icon, touch joystick/interact on coarse pointers</td>
+</tr>
+<tr>
+<td>Title</td>
+<td align="right"><code>Fenlight</code> / <code>Three lost lights. One sleeping bell.</code> / <code>Enter the fen</code> / <code>Best with sound</code></td>
+</tr>
+<tr>
+<td>Completion</td>
+<td align="right"><code>The fen is awake.</code> / <code>Every lantern in the marsh remembers its light.</code> / <code>You woke it in M:SS.</code> / <code>Wander the fen</code> / <code>Play again</code></td>
+</tr>
+<tr>
+<td>Residual verbosity (critics)</td>
+<td align="right">Speech card body is still two dense lines on desktop; “Talk to Old Pell” prompt remains visible under the open dialogue; dimmed HUD headline repeats behind the completion card — recorded for the next pass</td>
+</tr>
+</tbody></table>
+<h2>3. ORLA Aperitivo (motion)</h2>
+<p><strong>Text budget by cut (declared in <code>control/copy.json</code>, detected from frames):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Cut</th>
+<th>Stage A</th>
+<th>Stage B / C</th>
+<th>Detected text windows</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Typography-free master</td>
+<td>did not exist</td>
+<td><strong>0 overlay moments</strong></td>
+<td>none (label type only)</td>
+</tr>
+<tr>
+<td>Branded hero 28.5 s</td>
+<td>Stage A hero held a tableau lockup at 5.6 s + brand card (2 moments) + brand-board specs</td>
+<td><strong>2 moments</strong></td>
+<td>23.625–25.833 s (“The last light, poured.”); 26.0–28.5 s (ORLA / APERITIVO end card)</td>
+</tr>
+<tr>
+<td>Vertical 14 s</td>
+<td>did not exist</td>
+<td><strong>2 moments</strong></td>
+<td>10.542–12.333 s (“Bitter, beautifully.”); 12.75–14.0 s (ORLA / APERITIVO)</td>
+</tr>
+<tr>
+<td>6 s cutdown</td>
+<td>did not exist</td>
+<td><strong>1 moment</strong></td>
+<td>4.417–6.0 s (cream card ORLA + “Bitter, beautifully.”)</td>
+</tr>
+</tbody></table>
+<p><strong>Removed in Stage B:</strong> tableau lockup in A/C/hero; bottom-corner <code>ORLA · APERITIVO</code> colophon; material stamps, specification labels, fake numbers and stage labels from brand board/end cards; C&#39;s floating bokeh dots and 2D bloom; B&#39;s orbiting ring and slice planet in the hero; label microtext above readable size (flavour line enlarged 1.6×). Default particle counts reduced; grain 2.4%, bloom ≤0.17, no corner watermark, no running header.</p>
+<p><strong>Remaining text:</strong> label type (<code>ORLA</code>, <code>APERITIVO</code>, flavour line), two campaign lines, 3 end-card wordmark/descriptor setups, key-visual copy (≤2 elements each). Stage C did not add text; it moved the hero line and left budgets unchanged.</p>
+<h2>4. Pattern summary</h2>
+<table>
+<thead>
+<tr>
+<th>Failure from Benchmark 05</th>
+<th>Benchmark 06 gate/result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Website micro-labels, chips, numbered plates</td>
+<td>Direction cut list + DOM inventory: 0 uppercase-styled, 0 sub-14 px, 0 fake specs; 62 real text elements</td>
+</tr>
+<tr>
+<td>Game HUD label walls/stats</td>
+<td>All 7 named clutter devices removed; grep 0; critics still note two minor redundancies (prompt under dialogue, repeated HUD headline)</td>
+</tr>
+<tr>
+<td>Film captions/running headers/temperature rails</td>
+<td>Free master 0 moments; branded/vertical/cutdown 2/2/1; critics noted no fake specs in B/C, only leftover label fine print and Flutes small ORLA</td>
+</tr>
+<tr>
+<td>“Restraint” mistaken for bareness</td>
+<td>Stage C kept copy real and improved hierarchy; subtraction removed noise, not product/story</td>
+</tr>
+</tbody></table>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/subtraction.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

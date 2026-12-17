@@ -1,0 +1,592 @@
+{
+  "stage": "Stage A \u2014 FENLIGHT (game, DeepSeek independent)",
+  "frozen_utc": "2026-12-17T17:36:33.153192Z",
+  "directory": "stage-a",
+  "producer_model": "opencode-go/deepseek-v4.1-flash (DeepSeek V4.1 Flash 1214)",
+  "file_count": 116,
+  "total_bytes": 42552609,
+  "note": "Frozen after session GAME-A + GAME-A-resume; no Opus direction received.",
+  "tree_sha256": "7085d18e20cfa11f8409daed1d40e99cab0d79490dfa8ac36a700ad7a0eaacb4",
+  "files": [
+    {
+      "path": "REPORT.md",
+      "bytes": 24306,
+      "sha256": "940390bc8a71614a59ab2fb7abe348380a2c5462309104715b0414df21bec2e9"
+    },
+    {
+      "path": "blender/build_pell.py",
+      "bytes": 14143,
+      "sha256": "59f7e76b3dc16ce06d1f880386e5dcf2d3c05f105d83173c4f37ebffe2090704"
+    },
+    {
+      "path": "blender/build_wick.py",
+      "bytes": 13849,
+      "sha256": "b3f214a5b469ae38583086b1ea66d5dac982baaaabb5c8f79c965601b64b05d1"
+    },
+    {
+      "path": "blender/charlib.py",
+      "bytes": 5766,
+      "sha256": "0aad83f6cb54323113ae33832a2880f93c9d7c53960ca8b53d066d80cb432360"
+    },
+    {
+      "path": "blender/pell.glb",
+      "bytes": 2479984,
+      "sha256": "00a6825c2b2392113e07b30d28099c2c2423a44a8ec3c4d20078e72b03e6e7ec"
+    },
+    {
+      "path": "blender/pell_preview.png",
+      "bytes": 719381,
+      "sha256": "6890de72bd5de62c5143a890de0315e3920c7f73f096d16e1c7e24096a2a4d3f"
+    },
+    {
+      "path": "blender/render_preview.py",
+      "bytes": 1848,
+      "sha256": "ef378aee90e9ef37aa4e1f1b4c2a0b77408719e0a28dae8e500a3dc84264df2a"
+    },
+    {
+      "path": "blender/wick.glb",
+      "bytes": 1725620,
+      "sha256": "45ac666b16dc1f1f37073ff99a0f73c6f81af363dabdafd729e4a9e7534a0a26"
+    },
+    {
+      "path": "blender/wick_preview.png",
+      "bytes": 749776,
+      "sha256": "ec2a3d1211d1aed12876fe0f2b2ccaedfcdc8af7de68fc2c8939a98a396440fc"
+    },
+    {
+      "path": "evidence/01_overview_hero_1440.png",
+      "bytes": 1209183,
+      "sha256": "9093656974af195821d46305a96c00da9efa1353f4c8f847cbd5f5d310c4a260"
+    },
+    {
+      "path": "evidence/02_start_dock_pell_1440.png",
+      "bytes": 1404393,
+      "sha256": "177b98117dc4b8fb75c2aab04aa39c0574d1d78a0eb553fc206f4567ff234e37"
+    },
+    {
+      "path": "evidence/03_characters_wick_pell_1440.png",
+      "bytes": 1323644,
+      "sha256": "8ead7c535bde56992c85cd8ec43616e749ddefbb6553c72ef2fd7a67d07a78e0"
+    },
+    {
+      "path": "evidence/03b_pell_talk_1440.png",
+      "bytes": 1297440,
+      "sha256": "2f6c9e2aa0a2d8d2358772fbab78d37114bb2fb4afd35389cbee33bb8639136c"
+    },
+    {
+      "path": "evidence/04_bridge_exploration_1440.png",
+      "bytes": 1330691,
+      "sha256": "c8dd8b178e55fb88b1e91193494b7f09042aac36365228a19ffe7bc0beb5bb05"
+    },
+    {
+      "path": "evidence/05_belfry_ground_level_1440.png",
+      "bytes": 1206263,
+      "sha256": "a656cb5ca8bfea466d7943b36c03db6a8c26d3a10b26ea30804a53d7f7c7c715"
+    },
+    {
+      "path": "evidence/06_ember_shrine_prompt_1440.png",
+      "bytes": 1324309,
+      "sha256": "6711570c29f4384398138f6e545b151707fa32df5eacc4be6a6fa9f6e47b6189"
+    },
+    {
+      "path": "evidence/07_ember_collected_progress_1440.png",
+      "bytes": 1339876,
+      "sha256": "10fcb20b5293d003229fec13ff8867f003d1d5ea43a644b9c9747beb62dbe351"
+    },
+    {
+      "path": "evidence/08_mothrise_moth_prompt_1440.png",
+      "bytes": 1340534,
+      "sha256": "9d5454db01fff23b316d82260a08bb9cc47ddd3c85ca46c5a0567323ada129d6"
+    },
+    {
+      "path": "evidence/09_moth_collected_progress_1440.png",
+      "bytes": 1337144,
+      "sha256": "7e66238a3a6622969aa02ab7dc4d2f646fc358243c9c11aa30eb09066175b004"
+    },
+    {
+      "path": "evidence/10_moonwell_moss_prompt_1440.png",
+      "bytes": 1414748,
+      "sha256": "a90a3c0fb7417d4e5e35b7079c6b35938a9e7a8acff1723f428da297ed60af55"
+    },
+    {
+      "path": "evidence/11_all_lights_gathered_1440.png",
+      "bytes": 1424450,
+      "sha256": "77741ff7b9619d6206b7954831843b882325380774e3716efdb01b6141999435"
+    },
+    {
+      "path": "evidence/12_belfry_bell_ready_1440.png",
+      "bytes": 1152700,
+      "sha256": "566a003d71daeae1dbc4c1abb416eff4c9c265ccac0176735b973e6b634a450a"
+    },
+    {
+      "path": "evidence/13_completion_cinematic_1440.png",
+      "bytes": 1332334,
+      "sha256": "88b81041bcc1d4e566d9232319e9a05c4fba6ea77d07c4244d71f17448659fa9"
+    },
+    {
+      "path": "evidence/14_completion_card_1440.png",
+      "bytes": 1108219,
+      "sha256": "aa89dd903bcc5861637002d53b5826ca5ea07cd76081cd45c09222a8a2ef9bcc"
+    },
+    {
+      "path": "evidence/15_waking_fen_explore_1440.png",
+      "bytes": 1204098,
+      "sha256": "236b01160fe56f7d4e62a0fc5597dea9a6c9506171abf7cda475c7eff49c4516"
+    },
+    {
+      "path": "evidence/contact_sheet.png",
+      "bytes": 1951376,
+      "sha256": "744e75539c323e1091d3c9e0daf01ecb680c8b0f41f21f789e146940736381b3"
+    },
+    {
+      "path": "evidence/m01_title_390.png",
+      "bytes": 338262,
+      "sha256": "20a515db6ed98dda7c54e3ad2d3982e6e5e71c8963dedb93727b14b2fa0801e7"
+    },
+    {
+      "path": "evidence/m02_touch_controls_start_390.png",
+      "bytes": 367953,
+      "sha256": "326dde3c0ec938e4630ee77d25d47f9eafb98af68051fa1d407c3d9996b1b14d"
+    },
+    {
+      "path": "evidence/m03_joystick_explore_390.png",
+      "bytes": 368178,
+      "sha256": "aa98255e21e181c0a83c819ce35b7aeb990d1b7d6beb17deecbe293c30380117"
+    },
+    {
+      "path": "evidence/m04_mote_prompt_390.png",
+      "bytes": 386371,
+      "sha256": "a7005abd56259491122c45436bf19848acb2a61c1d2af0e481f271fcc76d1471"
+    },
+    {
+      "path": "evidence/m05_progress_hud_390.png",
+      "bytes": 389678,
+      "sha256": "4f423f6f1b792fccfa33c2fa1571a08926cbbade31d796c17cc38b9075229415"
+    },
+    {
+      "path": "evidence/m06_bell_ready_390.png",
+      "bytes": 353171,
+      "sha256": "0ee87c0a46fef324ad654a2254eec1c43edb42be18189e9da2788296b2437c52"
+    },
+    {
+      "path": "evidence/m07_completion_card_390.png",
+      "bytes": 301999,
+      "sha256": "e79f8f981b14e7973d1d4e4f194f833661d9fa3868de834321eed4ea84653b44"
+    },
+    {
+      "path": "evidence/qa_results.json",
+      "bytes": 8096,
+      "sha256": "2ee140845a6ccf834a2dfc680223f131bee95a38c3d4191aaae978b5dc4c4c45"
+    },
+    {
+      "path": "forma/_gen_islets.py",
+      "bytes": 5216,
+      "sha256": "defd330727617496c4b7cef03a897264b009e02dc038eee9e38de170a51696f5"
+    },
+    {
+      "path": "forma/arrival_pier.forma",
+      "bytes": 4209,
+      "sha256": "f1bc06121c290fe55123bae322fac1565e28c336d38e25557f9ac885fb6bb596"
+    },
+    {
+      "path": "forma/arrival_pier.glb",
+      "bytes": 132828,
+      "sha256": "41650791fc84b8787f1dd77001bccf03acd2a8dd935ea857b26b243ef44c8e0b"
+    },
+    {
+      "path": "forma/arrival_pier_preview.png",
+      "bytes": 162692,
+      "sha256": "e0887f48652c234f412528106ef7afc3527678348a702ab40f2fd20425a51b3f"
+    },
+    {
+      "path": "forma/ash_shrine.forma",
+      "bytes": 2105,
+      "sha256": "69ecf8a5a09bd42f206fbd18a2b2a7272da14ce55dffcd6e86b64e2d796d8ae6"
+    },
+    {
+      "path": "forma/ash_shrine.glb",
+      "bytes": 78752,
+      "sha256": "f27f083820600099f53567dddae400006bf112eee5de66cf7f21e7a46279e308"
+    },
+    {
+      "path": "forma/ash_shrine_preview.png",
+      "bytes": 190592,
+      "sha256": "e1e088da5022f59982c6784082c45167a390f5cb07566e409d223a75499d0d06"
+    },
+    {
+      "path": "forma/belfry.forma",
+      "bytes": 11659,
+      "sha256": "7c4cc38cafb79fd0f1c48e3be85144b6618ee309b0c621ad4025f9dea85ab9b0"
+    },
+    {
+      "path": "forma/belfry.glb",
+      "bytes": 314096,
+      "sha256": "b5cb9c883c56931fcfe47c8f756952a44259e43c28e4b16acb2ec86cd1006353"
+    },
+    {
+      "path": "forma/belfry_preview.png",
+      "bytes": 139512,
+      "sha256": "d1c7f02447a518ca0e797fee857928869d63d00a698674e7f2a348c5668838ca"
+    },
+    {
+      "path": "forma/boardwalk.forma",
+      "bytes": 2624,
+      "sha256": "bc1d3010aa1bdf8ef56e7c8528dc4d4152db07ff667d4bb8b9449d4d51c8f108"
+    },
+    {
+      "path": "forma/boardwalk.glb",
+      "bytes": 73024,
+      "sha256": "0eaffbcfd0ec31f8397a61d10ee36d0c8a5892e358968556605b5a012942a61e"
+    },
+    {
+      "path": "forma/boardwalk_preview.png",
+      "bytes": 184147,
+      "sha256": "160615c5c74b0ffd4fa240c1de22e4aff5a78c101bd5399149b80e2275b1e0fb"
+    },
+    {
+      "path": "forma/glowcaps.forma",
+      "bytes": 3711,
+      "sha256": "545315cd726013fd89442caca7cec2763229248887f208b8b95d5af7fd32a3b2"
+    },
+    {
+      "path": "forma/glowcaps.glb",
+      "bytes": 71632,
+      "sha256": "41892dc8f6256832c137e0648dfda321f93daee15a66f13a7156f2159bbaed4a"
+    },
+    {
+      "path": "forma/glowcaps_preview.png",
+      "bytes": 306150,
+      "sha256": "f66ddd343c4d926cab4fadcd178e485d003bf7216194cf02f893ba35a02c2605"
+    },
+    {
+      "path": "forma/islet_main.forma",
+      "bytes": 5060,
+      "sha256": "8c880faee19d1fc7a34a529f1b8e15e5b11f5f6adfa5d696e5263670acd5fe41"
+    },
+    {
+      "path": "forma/islet_main.glb",
+      "bytes": 51708,
+      "sha256": "b620de82541160535d03682c3cb44a67960f0d3cf9a9828659770e2995c28c54"
+    },
+    {
+      "path": "forma/islet_main_preview.png",
+      "bytes": 144470,
+      "sha256": "7ac4bcca8cfb1425239d605d42df515b92c67ab26ab53f6f6531f595ea219e99"
+    },
+    {
+      "path": "forma/islet_moonwell.forma",
+      "bytes": 3107,
+      "sha256": "fbf2f5bc2bd1ec2f4519cf953f3abc55c14ca46da16dbfb110f14ef8161027b8"
+    },
+    {
+      "path": "forma/islet_moonwell.glb",
+      "bytes": 37364,
+      "sha256": "718952f6809b407c6454689459983286dc6fe476681d771b543ecb485d3341e9"
+    },
+    {
+      "path": "forma/islet_moonwell_preview.png",
+      "bytes": 155848,
+      "sha256": "1100eab855dd509c8afecf8b4a6f1a7f6bd3abf4671cb490debb80b73f56cde5"
+    },
+    {
+      "path": "forma/islet_mothrise.forma",
+      "bytes": 3199,
+      "sha256": "1509329cc46a80d70e53ea7602ec7f906ae360c126e688648077b08882ca37f8"
+    },
+    {
+      "path": "forma/islet_mothrise.glb",
+      "bytes": 38632,
+      "sha256": "497d549aac53b10fd0156ae542a3cfccf3f9d0d303a1a81ac8484706951716b9"
+    },
+    {
+      "path": "forma/islet_mothrise_preview.png",
+      "bytes": 154203,
+      "sha256": "5c425d61b3cdcf6f9181b87366b17ca375cdefa4cf1a54ef2a65b6afad7732d2"
+    },
+    {
+      "path": "forma/islet_reedmere.forma",
+      "bytes": 3159,
+      "sha256": "4d6bdf7f8e7072e6c15c2af9414e7f9222e8b644d58650fc5aabddad01780dbc"
+    },
+    {
+      "path": "forma/islet_reedmere.glb",
+      "bytes": 37700,
+      "sha256": "83f8d859890f4cfb59ac5cfee00b7d42fcdacbd2c0c330542e405178e99628e5"
+    },
+    {
+      "path": "forma/islet_reedmere_preview.png",
+      "bytes": 165053,
+      "sha256": "5a6dcdf3ef15807b199852466b7e9c43130d183a1207453b7cc0b7f979cf72fc"
+    },
+    {
+      "path": "forma/islet_start.forma",
+      "bytes": 3396,
+      "sha256": "2237b7d04e83664f4545c52a9f62548d0225094bcfa934f3280d0054853a6249"
+    },
+    {
+      "path": "forma/islet_start.glb",
+      "bytes": 40528,
+      "sha256": "360ab2081d9537b23de972ea582b33e6a7aa7fe4d87aa44fac4819e569714bb0"
+    },
+    {
+      "path": "forma/islet_start_preview.png",
+      "bytes": 160706,
+      "sha256": "ad3124d8d0c8f3f64e0a676f77c9423f93e17c2cf8caba1068f9ce250698ff08"
+    },
+    {
+      "path": "forma/lantern_post.forma",
+      "bytes": 1970,
+      "sha256": "c5de2d2797e17df7d81f9f8ef4df250374d5a4bab169689bb091b0cf509e677f"
+    },
+    {
+      "path": "forma/lantern_post.glb",
+      "bytes": 77924,
+      "sha256": "003a32a4d30d0810755679a15016e9ae64e9eca1d84498281373f052eb193533"
+    },
+    {
+      "path": "forma/lantern_post_preview.png",
+      "bytes": 70265,
+      "sha256": "7432ea069909d4fb4c7c484a3b75200dbed9b1f215b1e2b880465be190d445f2"
+    },
+    {
+      "path": "forma/lantern_willow.forma",
+      "bytes": 5479,
+      "sha256": "420d02187d2fb5e7b4b017159514e9501b3fad4b6db5c4e8829e488dfb7e5698"
+    },
+    {
+      "path": "forma/lantern_willow.glb",
+      "bytes": 181016,
+      "sha256": "b726b2ea522a8a18530a41414a45e99cab26602ed92f711327195b89347d69c0"
+    },
+    {
+      "path": "forma/lantern_willow_preview.png",
+      "bytes": 340170,
+      "sha256": "f26745b64ec20da4ae860dccffa3a5cd244c9ef418191b7a2b98496cfdd2d991"
+    },
+    {
+      "path": "forma/moonwell.forma",
+      "bytes": 2152,
+      "sha256": "d1dbf15a92a37cfd20941d4c59984e7ff9cc21a90f7982d9d006b94dd30b4b76"
+    },
+    {
+      "path": "forma/moonwell.glb",
+      "bytes": 55176,
+      "sha256": "0a370118e09e4fd06ff852528fb1d24a8c736795263b0bb077e646d9266a6799"
+    },
+    {
+      "path": "forma/moonwell_preview.png",
+      "bytes": 148653,
+      "sha256": "895da803875c570b1ccf0e69b48a21bb02885a0d08795f5a00fe69d60c307b8a"
+    },
+    {
+      "path": "forma/moth_armillary.forma",
+      "bytes": 2824,
+      "sha256": "a3a6f25dfe51aaed69670cc67e5fd3212d5c96527fd3ac1e928a5b427caf30d6"
+    },
+    {
+      "path": "forma/moth_armillary.glb",
+      "bytes": 113756,
+      "sha256": "fb85a20ada76a9708349dc3ba203eef2eb1838b6ff91b866693eda39f3b15a6f"
+    },
+    {
+      "path": "forma/moth_armillary_preview.png",
+      "bytes": 201401,
+      "sha256": "4aaa5b269d40069c0b113d55fc1403dc25bbf73f4e9ce9f26f9012bc0b53a4ce"
+    },
+    {
+      "path": "forma/reeds.forma",
+      "bytes": 1280,
+      "sha256": "5a5a789168ad4e48f1e3496380cbe2f39025e716ff1645fabe6a5155aebee604"
+    },
+    {
+      "path": "forma/reeds.glb",
+      "bytes": 21036,
+      "sha256": "e6c08982ac5b43f664da3dafb8db4708c9b740164b6632f423bac6e13afeddc6"
+    },
+    {
+      "path": "forma/reeds_preview.png",
+      "bytes": 157563,
+      "sha256": "083bccd2af3788e817a541f427150b8609507972d3119c09a996c0beae7047fd"
+    },
+    {
+      "path": "forma/skiff.forma",
+      "bytes": 2239,
+      "sha256": "f80734507427af80da35ae8f6ab9a30f180b74e6a98bbaf5f775010544226b63"
+    },
+    {
+      "path": "forma/skiff.glb",
+      "bytes": 86412,
+      "sha256": "90c6de4b1b70bbf7ef1a06920dd575e22d7671c9f552fed96781d668c2cf343a"
+    },
+    {
+      "path": "forma/skiff_preview.png",
+      "bytes": 196788,
+      "sha256": "e9b44da1980005692babf3d12685d8a7c4ffb88bbca088322010cff613b976f7"
+    },
+    {
+      "path": "forma/stilt_cottage.forma",
+      "bytes": 8289,
+      "sha256": "9a4872132d30ebd264828692c9137a57160d9bb173393f1014a47ce501e0bbf0"
+    },
+    {
+      "path": "forma/stilt_cottage.glb",
+      "bytes": 149108,
+      "sha256": "d9406fca27516058b373a45d0cf75eb43c2815a9357e823dd8b89031781b5ac5"
+    },
+    {
+      "path": "forma/stilt_cottage_preview.png",
+      "bytes": 177605,
+      "sha256": "94a8cec0a561898ece5d2fd9856ec19878cd8d5f131cd90a30bf4ad378f6b4f9"
+    },
+    {
+      "path": "prototype/README.md",
+      "bytes": 976,
+      "sha256": "63b57d2c2c5a9bc30b88bf9453c2e06c65062885ee9004881a34e393f07f9ea7"
+    },
+    {
+      "path": "prototype/index.html",
+      "bytes": 6712,
+      "sha256": "d03e3c7a888b38e1a65e1632fdf98e459f40096509b887840d2e4f46517b9288"
+    },
+    {
+      "path": "prototype/assets/fonts/fraunces-latin-full-italic.woff2",
+      "bytes": 149720,
+      "sha256": "04a14ea380db53a35a3ec651934b21061234685bb604d30aac82663b5d9e539b"
+    },
+    {
+      "path": "prototype/assets/fonts/fraunces-latin-full-normal.woff2",
+      "bytes": 121016,
+      "sha256": "7e744849028e2219e2aa1bc467dc4032980dc4487c9c3da3010081cd72d3b103"
+    },
+    {
+      "path": "prototype/assets/fonts/hanken-grotesk-latin-wght-normal.woff2",
+      "bytes": 34704,
+      "sha256": "e9201eddf1d41d0b62253295d869ce3cf65768f7102b797f02c7f8c876b4a9d5"
+    },
+    {
+      "path": "prototype/assets/models/arrival_pier.glb",
+      "bytes": 132828,
+      "sha256": "41650791fc84b8787f1dd77001bccf03acd2a8dd935ea857b26b243ef44c8e0b"
+    },
+    {
+      "path": "prototype/assets/models/ash_shrine.glb",
+      "bytes": 78752,
+      "sha256": "f27f083820600099f53567dddae400006bf112eee5de66cf7f21e7a46279e308"
+    },
+    {
+      "path": "prototype/assets/models/belfry.glb",
+      "bytes": 314096,
+      "sha256": "b5cb9c883c56931fcfe47c8f756952a44259e43c28e4b16acb2ec86cd1006353"
+    },
+    {
+      "path": "prototype/assets/models/boardwalk.glb",
+      "bytes": 73024,
+      "sha256": "0eaffbcfd0ec31f8397a61d10ee36d0c8a5892e358968556605b5a012942a61e"
+    },
+    {
+      "path": "prototype/assets/models/glowcaps.glb",
+      "bytes": 71632,
+      "sha256": "41892dc8f6256832c137e0648dfda321f93daee15a66f13a7156f2159bbaed4a"
+    },
+    {
+      "path": "prototype/assets/models/islet_main.glb",
+      "bytes": 51708,
+      "sha256": "b620de82541160535d03682c3cb44a67960f0d3cf9a9828659770e2995c28c54"
+    },
+    {
+      "path": "prototype/assets/models/islet_moonwell.glb",
+      "bytes": 37364,
+      "sha256": "718952f6809b407c6454689459983286dc6fe476681d771b543ecb485d3341e9"
+    },
+    {
+      "path": "prototype/assets/models/islet_mothrise.glb",
+      "bytes": 38632,
+      "sha256": "497d549aac53b10fd0156ae542a3cfccf3f9d0d303a1a81ac8484706951716b9"
+    },
+    {
+      "path": "prototype/assets/models/islet_reedmere.glb",
+      "bytes": 37700,
+      "sha256": "83f8d859890f4cfb59ac5cfee00b7d42fcdacbd2c0c330542e405178e99628e5"
+    },
+    {
+      "path": "prototype/assets/models/islet_start.glb",
+      "bytes": 40528,
+      "sha256": "360ab2081d9537b23de972ea582b33e6a7aa7fe4d87aa44fac4819e569714bb0"
+    },
+    {
+      "path": "prototype/assets/models/lantern_post.glb",
+      "bytes": 77924,
+      "sha256": "003a32a4d30d0810755679a15016e9ae64e9eca1d84498281373f052eb193533"
+    },
+    {
+      "path": "prototype/assets/models/lantern_willow.glb",
+      "bytes": 181016,
+      "sha256": "b726b2ea522a8a18530a41414a45e99cab26602ed92f711327195b89347d69c0"
+    },
+    {
+      "path": "prototype/assets/models/moonwell.glb",
+      "bytes": 55176,
+      "sha256": "0a370118e09e4fd06ff852528fb1d24a8c736795263b0bb077e646d9266a6799"
+    },
+    {
+      "path": "prototype/assets/models/moth_armillary.glb",
+      "bytes": 113756,
+      "sha256": "fb85a20ada76a9708349dc3ba203eef2eb1838b6ff91b866693eda39f3b15a6f"
+    },
+    {
+      "path": "prototype/assets/models/pell.glb",
+      "bytes": 2479984,
+      "sha256": "00a6825c2b2392113e07b30d28099c2c2423a44a8ec3c4d20078e72b03e6e7ec"
+    },
+    {
+      "path": "prototype/assets/models/reeds.glb",
+      "bytes": 21036,
+      "sha256": "e6c08982ac5b43f664da3dafb8db4708c9b740164b6632f423bac6e13afeddc6"
+    },
+    {
+      "path": "prototype/assets/models/skiff.glb",
+      "bytes": 86412,
+      "sha256": "90c6de4b1b70bbf7ef1a06920dd575e22d7671c9f552fed96781d668c2cf343a"
+    },
+    {
+      "path": "prototype/assets/models/stilt_cottage.glb",
+      "bytes": 149108,
+      "sha256": "d9406fca27516058b373a45d0cf75eb43c2815a9357e823dd8b89031781b5ac5"
+    },
+    {
+      "path": "prototype/assets/models/wick.glb",
+      "bytes": 1725620,
+      "sha256": "45ac666b16dc1f1f37073ff99a0f73c6f81af363dabdafd729e4a9e7534a0a26"
+    },
+    {
+      "path": "prototype/dist/main.css",
+      "bytes": 14857,
+      "sha256": "d2ff383f6b49822a9666f29550d663aeeb7d58970baa3edb92f863d97c24ddd1"
+    },
+    {
+      "path": "prototype/dist/main.js",
+      "bytes": 713654,
+      "sha256": "248e128b307037a071213655b89daa4e790ba349ab9a288efb42ee0609f4b7e2"
+    },
+    {
+      "path": "prototype/src/audio.js",
+      "bytes": 9470,
+      "sha256": "bb953b54ae304b966bbc90c19b2b0bed8df27aa769f57794e81eab2829e975e3"
+    },
+    {
+      "path": "prototype/src/main.js",
+      "bytes": 66560,
+      "sha256": "ac5fa354691ad40129a134251936b6adad5c6f22e045418af021fa479f726db4"
+    },
+    {
+      "path": "prototype/src/style.css",
+      "bytes": 18134,
+      "sha256": "ee6befccd264766b971a9785a4e598ea512aef446e83cde89e74fd7aa865446a"
+    },
+    {
+      "path": "qa/capture.cjs",
+      "bytes": 12539,
+      "sha256": "402fd08e4df302429543e0a6cc28c0f1a2317df2b4f3b13ad670472ab24a9737"
+    }
+  ]
+}

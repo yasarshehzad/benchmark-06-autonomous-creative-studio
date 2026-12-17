@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B · Website production workflow (HALDE-tested) — Benchmark 06</title>
+<meta name="description" content="B · Website production workflow (HALDE-tested) — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>B · Website production workflow (HALDE-tested)</h1>
+<p><strong>Use when:</strong> an original brand website, gallery/cultural site, immersive 3D landing page or concept site must feel art-directed rather than templated.
+<strong>Canonical homes:</strong> <code>design-system-library</code> (<code>web-art-direction</code>, <code>design-review</code>, <code>visual-identity</code>), <code>ai-development-playbook</code> (<code>creative-web-production</code>, <code>visual-quality-gate</code>), with hybrid stage gates from this package.
+<strong>Evidence:</strong> Project A (HALDE) Stage A/B/C, <code>evidence/website/</code>, <code>evidence/critics/</code>, <code>docs/reports/website.md</code>.</p>
+<h2>B1. Reference-led design process</h2>
+<p>References are for <strong>jobs and standards</strong>, never for copied layouts, logos or copy.</p>
+<ol>
+<li><strong>Name the job and the cliché to avoid.</strong> E.g. “contemporary gallery site; avoid the beige-serif editorial-monograph template and the dark glassy SaaS landing page.”</li>
+<li><strong>Collect a small reference board</strong> (3–5 live sites/projects) and record for each: what job it does (composition, type behaviour, imagery treatment, 3D integration, motion pacing), what to take as a principle, what not to copy. Store links/notes in the report, not screenshots of proprietary pages.</li>
+<li><strong>Fix constraints:</strong> original fictional/real brand facts, exhibition/programme content, languages, accessibility level, hosting target, performance budget, no-music rule, asset provenance.</li>
+<li><strong>Write the slot list before making images:</strong> hero, story/exhibition section, 3D experience, selected works/programme, visit/contact — every image commissioned for one slot/aspect.</li>
+</ol>
+<h2>B2. Three concepts → premium art-direction handoff (Stages A → B)</h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Owner</th>
+<th>Output</th>
+<th>Gate</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A — Independent concept prototypes</strong></td>
+<td>DeepSeek website designer</td>
+<td>3 genuinely different identities/directions as static clickable pages; each with name, idea, type/colour, layout, imagery logic, real copy; selected concept gets a representative working 3D prototype</td>
+<td>Frozen <code>stage-a/</code> + report + real captures at 1440×900 and 390×844; no Opus input</td>
+</tr>
+<tr>
+<td><strong>B — Premium creative direction</strong></td>
+<td>Claude Opus (verified session) + producer packet</td>
+<td>Direction doc: keep/cut/add; one-sentence concept + signature moment; palette hex roles; type roles; composition rules; copy (hero/CTA); imagery/light direction; 3D choreography; 8–12 prioritized testable instructions; Stage C focus</td>
+<td>Opus inspected actual Stage A images + report; directions reference concrete files/strings; no code written by Opus</td>
+</tr>
+<tr>
+<td><strong>B — Production build</strong></td>
+<td>DeepSeek website + implementation specialist (and architectural visualisation specialist for imagery/3D)</td>
+<td>Complete responsive site, original imagery, live 3D gallery, fallback, loading/perf, QA</td>
+<td>Frozen <code>stage-b/</code> + matched A/B captures + text inventory + QA/perf + honest gaps</td>
+</tr>
+<tr>
+<td><strong>C — Limited refinement</strong></td>
+<td>Claude Opus edits designated controls (<code>theme.css</code>, copy/controls) + DeepSeek rebuild/capture</td>
+<td>≤6 surgical edits; no scope expansion; <code>REFINEMENT.md</code></td>
+<td>Frozen <code>stage-c/</code> + matched B/C captures + regression QA; revert any failing edit with note</td>
+</tr>
+</tbody></table>
+<p><strong>Opus packet contents:</strong> project brief, Stage A report, 3-image labelled contact sheet (hero/full-page/mobile per concept), selected prototype key frames, constraints. Always tell Opus to open the images with Read; ask for specific visual decisions and exact copy, not adjectives.</p>
+<h2>B3. DeepSeek implementation workflow</h2>
+<ol>
+<li><strong>Keep the product&#39;s own design</strong> if one exists; for a new brand, create the identity from the direction (wordmark, type pair, palette roles, grid, imagery rules).</li>
+<li><strong>Typography restraint (hard rules):</strong><ul>
+<li>Display face + text face (one or two families), self-hosted WOFF2 (OFL or licensed), local <code>@font-face</code>.</li>
+<li>Clear scale (e.g. mobile body ≥ 16 px, no text under 12.5 px in UI; labels sentence case).</li>
+<li>Zero decorative microtext: no eyebrow slogans, coordinates, fake specs, plate/figure numbers, chips, running labels, “scroll to explore” hints except genuinely needed functional hints.</li>
+<li>Uppercase only when a real wordmark/functional nav requires it; prefer sentence case.</li>
+<li>Every visible string is assigned a job in the copy deck (navigation, exhibition fact, body, CTA, visit info, legal).</li>
+</ul>
+</li>
+<li><strong>Composition:</strong> one signature composition idea carried through hero, sections and 3D; generous negative space; strong crops; intentionally composed mobile layouts (not merely stacked desktop); no card grid reflex; avoid pure decorative gradients/shadows.</li>
+<li><strong>Original imagery:</strong> generate from your own scene/Blender/code for named slots at 1600–2400 px wide; export AVIF/WebP/JPEG at sensible quality; set width/height + <code>loading=&quot;lazy&quot;</code> below fold; keep a manifest of source scene/camera/light and output file.</li>
+<li><strong>3D integration:</strong> the 3D experience must serve the story (building, exhibition, artwork, place). Build the space with authored architecture/exhibits, motivated light, materials and camera; define interaction verbs (drag/look, view switch, scroll progress, hotspot); ensure one clear default composition and 2–3 curated views; no free-roam bloat unless gameplay is the point.</li>
+<li><strong>Performance:</strong> bundle with esbuild/Vite; lazy-load the 3D scene only when its section is near/in view or on “Enter” click; render only while visible (IntersectionObserver pause); cap DPR (e.g. <code>Math.min(devicePixelRatio, 1.5–2)</code>); reuse geometries/materials, merge static meshes, limit lights/shadow casters; compile shaders before reveal; preload poster image.</li>
+<li><strong>Accessibility &amp; input:</strong> semantic landmarks, one <code>h1</code>, skip link, visible <code>:focus-visible</code>, alt text on imagery, 44 px minimum tap targets, keyboard-operable view/state controls (<code>button</code> + <code>aria-pressed</code>/labels), drag interaction has button alternatives, <code>prefers-reduced-motion</code> disables parallax/auto-camera and calms transitions, contrast AA, <code>lang</code>, page title/meta description.</li>
+<li><strong>Fallback &amp; loading:</strong> static poster/designed fallback is present in DOM and activated on WebGL failure (<code>window.WebGLRenderingContext</code> probe, <code>webglcontextlost</code>, forced <code>?fallback=1</code> test mode); clear loading state; retry button; content readable with scripts off where practical. Respect <code>?qa=1</code> or similar hook to skip loader/capture state.</li>
+</ol>
+<h2>B4. 3D gallery/architectural scene production notes (transferable)</h2>
+<ul>
+<li><strong>Space first:</strong> one memorable architectural move (oculus light, reflecting pool, rotunda, doorway threshold) and one artwork/object with a silhouette readable from the default camera.</li>
+<li><strong>Light is the subject:</strong> one motivated key source (oculus/sun), visible light cone/dust, wall shadow, reflective floor/pool, warm/cool contrast; avoid flat ambient light. Build a custom environment/PMREM map or <code>RoomEnvironment</code> + authored key lights.</li>
+<li><strong>Materials need variation:</strong> procedural CanvasTextures (concrete/plaster speckle/board-formed joints, stone grid, floor flecks), roughness variation, subtle normal/bump, metallic strips/torus trims. Do not leave large surfaces as flat constant colour.</li>
+<li><strong>Camera choreography:</strong> default hero view → curated views on click; smooth critically damped/eased transitions (not linear); clamp orbit so the scene cannot be lost; subtle idle motion; pause when off-screen/reduced-motion; no scroll-jacking beyond the viewer.</li>
+<li><strong>Real captures:</strong> render screenshots from the live scene at larger scale (<code>deviceScaleFactor</code>/bigger viewport) for site imagery, and keep the camera parameters in a manifest so later fixes can be matched.</li>
+<li><strong>Image honesty:</strong> these are digital architectural visualisations for a fictional project; label the gallery/brand as fictional in the footer/showcase.</li>
+</ul>
+<h2>B5. QA &amp; acceptance checklist</h2>
+<p>Run before freezing Stage B and again after Stage C (everything scripted into <code>evidence/website/</code>):</p>
+<ul>
+<li><input disabled="" type="checkbox"> <strong>Real Chrome</strong> 1440×900 + 390×844 (coarse pointer) + optional 1920×1080: 0 console errors, 0 page errors, 0 failed local requests.</li>
+<li><input disabled="" type="checkbox"> <strong>No horizontal overflow</strong> at all tested widths; full-page screenshots taken; all images loaded; 1 <code>h1</code>; <code>lang</code>/title/meta; alt text present.</li>
+<li><input disabled="" type="checkbox"> <strong>Text inventory:</strong> leaf text count/words, uppercase-styled = 0 (or justified list), sub-12.5 px = 0, no monospace default; manual removal list recorded; copy real.</li>
+<li><input disabled="" type="checkbox"> <strong>Navigation:</strong> all menu/anchor links resolve; mobile menu opens/closes via button + Esc, focus moves sensibly; skip link works.</li>
+<li><input disabled="" type="checkbox"> <strong>3D interaction:</strong> canvas mounts, default view rendered; drag/orbit changes view; view-switch buttons update <code>aria-pressed</code> and camera; keyboard activation works; scene pauses off-screen; resizing desktop → mobile keeps framing.</li>
+<li><input disabled="" type="checkbox"> <strong>Fallback:</strong> <code>?fallback=1</code> shows designed static fallback at desktop + mobile, retry present, no overflow; context-loss path wired; test mode documented as test hook, not fake.</li>
+<li><input disabled="" type="checkbox"> <strong>Reduced motion:</strong> emulation shows animations/auto camera disabled, content/state intact.</li>
+<li><input disabled="" type="checkbox"> <strong>Performance:</strong> 6 s rAF sample after warm-up on M4 Pro (<code>perf_generic.mjs</code>): fps, p95 frame, renderer tris/calls, initial transfer/image/video bytes; WebGL scene lazy-loads. No physical-phone claim from emulation.</li>
+<li><input disabled="" type="checkbox"> <strong>Matched comparisons:</strong> native-aspect sheets for concept explorations, Stage A vs B, B vs C, desktop + mobile.</li>
+<li><input disabled="" type="checkbox"> <strong>Independent critic + owner gate:</strong> fresh read-only same-model critics on neutral labels (2 if possible); spread reported; owner acceptance recorded separately.</li>
+</ul>
+<h2>B6. Common failure modes and fixes</h2>
+<table>
+<thead>
+<tr>
+<th>Failure</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Looks like a generic editorial template</td>
+<td>Force three different concept prototypes; pick a signature architectural/typographic idea; let Opus make concrete composition/type calls; build the 3D scene around one owning image</td>
+</tr>
+<tr>
+<td>Micro-label creep</td>
+<td>Keep a copy deck with a job per string; run text inventory; delete anything that only “looks designed”</td>
+</tr>
+<tr>
+<td>3D bolted on</td>
+<td>Make the 3D section the place/story the copy talks about; one default camera, 2–3 views, loading/fallback integrated with art direction</td>
+</tr>
+<tr>
+<td>3D hurts LCP/perf</td>
+<td>Poster/click-to-load or lazy section, pause off-screen, DPR cap, merged geometry, limited lights/shadows, measure</td>
+</tr>
+<tr>
+<td>Weak mobile</td>
+<td>Recompose: separate type sizes/order/crops, tap targets 44 px, no tiny 3D controls, test 390×844 with coarse pointer</td>
+</tr>
+<tr>
+<td>Scope reduces finish</td>
+<td>Cut sections before lowering craft; keep hero, exhibition, 3D and visit information first; no extra micro-interactions without evidence</td>
+</tr>
+</tbody></table>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Adoption package</p>
+<p><b>Source</b><code>adoption/B-website-production-workflow.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

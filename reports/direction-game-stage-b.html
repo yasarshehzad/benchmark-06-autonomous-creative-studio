@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FENLIGHT: Stage B creative direction — Benchmark 06</title>
+<meta name="description" content="FENLIGHT: Stage B creative direction — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>FENLIGHT: Stage B creative direction</h1>
+<h2>1. Verdict</h2>
+<p>The world is worth keeping. A belfry half-sunk in a night marsh, a lamplighter mouse and a heron ferryman is an ownable premise, and the cottages, shrines and Wick&#39;s portrait already have real charm. It doesn&#39;t feel premium yet, for four reasons:</p>
+<ul>
+<li><strong>The water is too bright.</strong> The pale teal water with a visible diamond tiling is brighter than the sky, so the night reads as dusk-in-fog.</li>
+<li><strong>Bloom is in the wrong places.</strong> The willow pods are the brightest objects on screen, and the objective lights compete with props for attention.</li>
+<li><strong>Pickup feedback looks like a filter.</strong> After the Ember pickup the whole screen turns pink.</li>
+<li><strong>The ending reads as weather.</strong> The completion &quot;sparks&quot; look like snowfall and the aurora is a grey smear.</li>
+</ul>
+<p>The characters read as stacked rings rather than creatures, and the game is close to a long-exposure screenshot that never got its moon. <strong>The single strongest opportunity is darkness discipline:</strong> a near-black mirror marsh under one big moon, where the only saturated things are the three lights, the lanterns and Wick&#39;s coat. That makes the three lights flying home and the bell waking the fen land as the moment players remember.</p>
+<h2>2. Keep (do not lose)</h2>
+<ul>
+<li>The concept, names, loop and story beats exactly as built. That covers title → Pell → three shrines → wisps → bell → waking → wander.</li>
+<li>All 17 Forma assets, especially <code>belfry</code>, <code>stilt_cottage</code> (the round yellow windows and clay roofs are the best silhouettes in the game), <code>ash_shrine</code>, <code>moth_armillary</code>, <code>moonwell</code> and <code>boardwalk</code>.</li>
+<li>The Wick design language: lantern-bud hat, coral coat, teal scarf, staff lantern and big glossy eyes (<code>blender/wick_preview.png</code> is the reference).</li>
+<li>Pell&#39;s straw hat, coral sash, ferry pole and mint lantern.</li>
+<li>The wisp-to-socket mechanic and the three belfry sockets.</li>
+<li>The Fraunces + Hanken Grotesk pairing, the coral pill CTA and the dark glass panels.</li>
+<li>All synthesised audio, the fallback panel, the <code>window.__fen</code> QA hooks, <code>qa/capture.cjs</code>, reduced motion and safe-area handling.</li>
+</ul>
+<h2>3. Cut or simplify</h2>
+<ul>
+<li><strong>Decorative microlabels:</strong><ul>
+<li>&quot;A FIVE-MINUTE MARSH FABLE&quot; (title eyebrow)</li>
+<li>&quot;FENLIGHT&quot; above the HUD objective</li>
+<li>&quot;THE BELL HAS SPOKEN&quot; (completion eyebrow)</li>
+<li>&quot;OLD PELL&quot; eyebrow, replaced by the speaker&#39;s name inline in the speech card</li>
+</ul>
+</li>
+<li><strong>The &quot;LIGHTS GATHERED 3 / 3&quot; stat block.</strong> It is always 3/3, so it tells the player nothing.</li>
+<li><strong>The objective &quot;Carry the lights home&quot;.</strong> It&#39;s misleading because lights fly home on their own.</li>
+<li><strong>&quot;Mote&quot; in prompts.</strong> It&#39;s jargon.</li>
+<li><strong>The full-screen colour wash from light columns.</strong> Columns must tint only their own islet.</li>
+<li><strong>Snow-like sparks:</strong> 280 white points falling everywhere.</li>
+<li><strong>The persistent key-hint bar.</strong> It can&#39;t stay on screen all game.</li>
+<li><strong>Excess bloom.</strong> Willow-pod emissive drops about 60%, and the belfry lantern room must stop clipping to white.</li>
+<li><strong>Visible water tiling.</strong> Remove the lattice look entirely.</li>
+<li><strong>The grey blur sprite at the top left of the title.</strong></li>
+<li><strong>Giant glowcaps on Reedmere.</strong> Scale them down to 0.6× so the shrine leads.</li>
+<li><strong>Scope:</strong> no new islets, NPCs, collectibles, photo mode, save system or best-time feature.</li>
+</ul>
+<h2>4. Art direction</h2>
+<p><strong>Direction:</strong> a lamplit toy-diorama marsh at true midnight, where darkness is the canvas and every warm light is earned.</p>
+<p><strong>Signature moment:</strong> the bell strikes, three coloured wisps spiral up the spire, and a gold ring expands across black mirror water under a big moon while every lantern in the fen ignites in a ripple outward from the belfry.</p>
+<h3>Palette</h3>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Hex</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sky zenith</td>
+<td><code>#08121f</code></td>
+</tr>
+<tr>
+<td>Sky horizon</td>
+<td><code>#173840</code></td>
+</tr>
+<tr>
+<td>Moon disc</td>
+<td><code>#eef3df</code></td>
+</tr>
+<tr>
+<td>Moon halo</td>
+<td><code>#9fc7c0</code> at 25%</td>
+</tr>
+<tr>
+<td>Water base</td>
+<td><code>#05141a</code> (must stay darker than the horizon)</td>
+</tr>
+<tr>
+<td>Water reflections</td>
+<td><code>#2a5560</code></td>
+</tr>
+<tr>
+<td>Stone</td>
+<td><code>#56656a</code></td>
+</tr>
+<tr>
+<td>Moss</td>
+<td><code>#2c5443</code></td>
+</tr>
+<tr>
+<td>Timber</td>
+<td><code>#4b2f24</code></td>
+</tr>
+<tr>
+<td>Clay roof</td>
+<td><code>#a84e39</code></td>
+</tr>
+<tr>
+<td>Cottage window</td>
+<td><code>#ffcf7a</code></td>
+</tr>
+<tr>
+<td>Hero coat</td>
+<td><code>#ff7457</code></td>
+</tr>
+<tr>
+<td>Hat</td>
+<td><code>#f0a548</code></td>
+</tr>
+<tr>
+<td>Scarf</td>
+<td><code>#2fa39a</code></td>
+</tr>
+<tr>
+<td>Pell plumage</td>
+<td><code>#3d5a8c</code></td>
+</tr>
+<tr>
+<td>Pell neck and face (contrast)</td>
+<td><code>#ebe3cf</code></td>
+</tr>
+<tr>
+<td>Lantern warm</td>
+<td><code>#ffb25c</code></td>
+</tr>
+<tr>
+<td>Ember</td>
+<td><code>#ff6236</code></td>
+</tr>
+<tr>
+<td>Moth</td>
+<td><code>#8cd0ff</code></td>
+</tr>
+<tr>
+<td>Moss light</td>
+<td><code>#ffe07a</code></td>
+</tr>
+<tr>
+<td>Waking aurora</td>
+<td><code>#5fe0b0</code> → <code>#7a8cff</code></td>
+</tr>
+<tr>
+<td>Danger</td>
+<td>none</td>
+</tr>
+</tbody></table>
+<h3>Lighting and atmosphere</h3>
+<ul>
+<li><strong>Key:</strong> a cool moon directional light (<code>#cfe3ff</code>, 0.9).</li>
+<li><strong>Fill:</strong> hemisphere light, sky <code>#1c3550</code> / ground <code>#0b1a14</code>, 0.35.</li>
+<li><strong>Rim:</strong> one warm directional light (<code>#ffb070</code>, 0.4) from behind the belfry, so arch edges and Wick&#39;s hat read against the sky.</li>
+<li><strong>Moon:</strong> a real billboard disc, about 6° of view, with halo and a long broken reflection streak on the water.</li>
+<li><strong>Fog:</strong> exponential, <code>#0d2229</code>, density 0.018. It is a horizon haze, not a veil over gameplay.</li>
+<li><strong>Lantern pools:</strong> point lights with decay 2. Each lantern also gets a cheap additive ground decal so warm pools read without extra shadowed lights.</li>
+<li><strong>Bloom:</strong> threshold 0.85, strength 0.30. Only emissives above 1.0 bloom: the lights, lantern glass and the waking spire.</li>
+<li><strong>Title/hero state:</strong> moon visible, maximum contrast, warm rim on the belfry.</li>
+<li><strong>Gameplay state:</strong> add +15% ambient within 6 m of Wick. This fixes the dark wood without lifting the whole scene.</li>
+<li><strong>Waking state:</strong> exposure +0.12, crisp aurora ribbons (two scrolling noise bands with sharp lower edges), every lantern +40%, water reflections warmed.</li>
+</ul>
+<h3>Hero composition</h3>
+<ul>
+<li><strong>Title camera:</strong> low over the water south-west of the belfry (y ≈ 2.5, FOV 38).<ul>
+<li>The belfry fills the right 40% of the frame, with the finial at 12% from the top.</li>
+<li>The moon sits upper-centre, just left of the spire and never behind the wordmark.</li>
+<li>The left 45% of the frame is dark water under a left gradient scrim, and that is where the text sits.</li>
+</ul>
+</li>
+<li><strong>Gameplay camera:</strong> FOV 50, distance 7 (zoom 5–10), pitch 12–28° with a default of 18°.<ul>
+<li>Look-at point is 1.2 m above Wick, leading 1.2 m in the direction of travel.</li>
+<li>Wick should occupy 12–16% of frame height.</li>
+</ul>
+</li>
+<li><strong>Belfry vista:</strong> within 14 m of the belfry while facing it, pitch eases to 10° so the finial and sockets stay in frame.</li>
+</ul>
+<h3>Environment craft priorities (top 4)</h3>
+<ol>
+<li><strong>Water shader.</strong> Remove the tiling with two scrolling normal octaves at non-integer ratios. Add a darker base, a moon streak and lantern reflections. Fresnel only at grazing angles.</li>
+<li><strong>Material pass by name.</strong> Lift timber and stone albedo about 20%. Willow pods drop to emissive 0.6. Bridge planks go from near-white to <code>#8a7a63</code> so the foreground stops blowing out.</li>
+<li><strong>Light columns.</strong> Use a soft additive cylinder only, with fog colour kept global. Columns fade to 0 within 25 m of the camera.</li>
+<li><strong>Waking particles.</strong> Replace the snow with 60–80 warm embers that rise from the belfry in a helix, plus fireflies that go from 300 to 450 and shift to the mint/gold palette.</li>
+</ol>
+<h3>Characters (Blender)</h3>
+<p><strong>Wick:</strong></p>
+<ul>
+<li>Merge the stacked coat rings into one tapered coat with a capelet.</li>
+<li>Narrow the hat brim to 1.25× head width and tilt it back 8° so the eyes read from a 3/4-behind view.</li>
+<li>Pull the ears out through the brim.</li>
+<li>Use blended weights on the spine, hips and shoulders.</li>
+<li>Add an eyelid blink every 3–5 s.</li>
+<li>Walk: foot plant, 2–3 cm hip bob, 6° lean into motion, staff tip touching the ground every second step.</li>
+<li>Add one new clip, &quot;LiftLantern&quot; (1.2 s), raising the staff overhead on pickup. The wisp launches from the lantern.</li>
+</ul>
+<p><strong>Old Pell:</strong></p>
+<ul>
+<li>Smooth the neck into one continuous S-curve skinned across neck1/neck2. No beads.</li>
+<li>Lighten the neck to <code>#ebe3cf</code>.</li>
+<li>Add a jaw bone so the beak opens on Talk.</li>
+<li>Add a blink.</li>
+<li>Head tracks Wick within 8 m.</li>
+<li>Add one new clip, &quot;Point&quot; (1.5 s): on talk, he points his pole toward the nearest uncollected light.</li>
+<li>His pole lantern takes on the colour of each light Wick collects.</li>
+<li>At the bell he bows (Talk clip reversed or a Point variant), and his lantern flares gold.</li>
+</ul>
+<p><strong>Both:</strong> decimate to about 18k triangles each (Wick) and about 22k (Pell).</p>
+<h3>Motion and game feel</h3>
+<ul>
+<li><strong>Movement:</strong> walk 3.2 m/s, acceleration time 0.12 s, deceleration 0.18 s. Turns slerp at 12 rad/s.</li>
+<li><strong>Camera:</strong> damping 0.12 s on position and 0.08 s on look-at. Add a lightweight camera collision against the belfry.</li>
+<li><strong>Crossfades:</strong> 0.18 s between Idle and Walk, 0.1 s into one-shot clips.</li>
+<li><strong>Pickup beats:</strong><ol>
+<li>Prompt.</li>
+<li>LiftLantern.</li>
+<li>Hitstop 80 ms.</li>
+<li>Chime.</li>
+<li>Wisp arcs for 1.6 s; the camera holds on Wick.</li>
+<li>The socket ignites with a small spark burst.</li>
+<li>The pip fills.</li>
+</ol>
+</li>
+<li><strong>Bell beats:</strong><ol>
+<li>Interact.</li>
+<li>Camera pulls back and up over 1.5 s.</li>
+<li>Bell strike.</li>
+<li>Ring expands across the water over 2 s.</li>
+<li>Lanterns ignite in a ripple, ordered by distance, over 2.5 s.</li>
+<li>Aurora fades up over 3 s.</li>
+<li>Card appears at 6.5 s.</li>
+</ol>
+</li>
+<li><strong>Ambient motion:</strong> reed sway driven by a wind uniform, skiff bob, lantern pendulums, and a scarf lag that follows velocity.</li>
+</ul>
+<h3>HUD and text</h3>
+<p>Allowed strings, all in sentence case:</p>
+<table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Exact text</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Objective at start, 1/3 and 2/3</td>
+<td>&quot;Find the three lost lights&quot; (pips show the count)</td>
+</tr>
+<tr>
+<td>Objective at 3/3</td>
+<td>&quot;Ring the belfry bell&quot;</td>
+</tr>
+<tr>
+<td>Objective after the bell</td>
+<td>&quot;The fen is awake&quot; (the HUD fades out after 6 s)</td>
+</tr>
+<tr>
+<td>Prompts</td>
+<td>&quot;Talk to Old Pell&quot;, &quot;Take the ember&quot;, &quot;Take the moth light&quot;, &quot;Take the moss light&quot;, &quot;Ring the bell&quot;</td>
+</tr>
+<tr>
+<td>Title</td>
+<td>&quot;Fenlight&quot; / &quot;Three lost lights. One sleeping bell.&quot; / &quot;Enter the fen&quot; / &quot;Best with sound&quot;</td>
+</tr>
+<tr>
+<td>Completion card</td>
+<td>&quot;The fen is awake.&quot; / &quot;Every lantern in the marsh remembers its light.&quot; / &quot;You woke it in 4:12.&quot; / primary &quot;Wander the fen&quot;, text button &quot;Play again&quot;</td>
+</tr>
+</tbody></table>
+<ul>
+<li>Key hints show until the player&#39;s first move and interaction, then fade out.</li>
+<li>The speech card docks bottom-centre above the safe area and never covers Wick.</li>
+<li>On touch: joystick bottom-left, interact button bottom-right at 78 px, and the interact button shows the prompt verb as its label.</li>
+</ul>
+<h3>Audio (no music)</h3>
+<p>The ambience bed is wind, lapping water, frogs and insects, with the frogs going quiet as Wick nears a shrine. Cue moments:</p>
+<ol>
+<li>Title hover/enter: soft lantern clink.</li>
+<li>Footsteps that differ by surface: moss thud versus boardwalk knock.</li>
+<li>Pell talk: a low throaty heron clack plus a pole thunk.</li>
+<li>Pickup: chime plus a breathy whoosh that follows the wisp.</li>
+<li>Socket lock: a metal &quot;tink&quot; with a reverb tail.</li>
+<li>Bell strike: keep the 98 Hz bell; add a sub-swell plus a water-ring hiss.</li>
+<li>Lantern ignite ripple: staggered small &quot;fwip&quot;s.</li>
+<li>Waking: the insect chorus swells by +6 dB and the wind softens.</li>
+</ol>
+<h2>5. Stage B build instructions</h2>
+<h3>(a) Craft and readability, with no scope expansion</h3>
+<ol>
+<li><strong>Performance consolidation.</strong><ul>
+<li>Action: at load, merge static meshes per material per islet with <code>BufferGeometryUtils.mergeGeometries</code>. Repeated nodes (planks, tiles, pods, reeds, balusters) become <code>InstancedMesh</code>. Shadows only from characters, belfry and cottages; shadow map 1024.</li>
+<li>Why: draw calls are 1,246–1,898 against a polish budget.</li>
+<li>Evidence: ≤300 calls and ≤300k triangles on desktop, ≤220 calls on mobile, still 60 fps (<code>qa_results.json</code>).</li>
+</ul>
+</li>
+<li><strong>Night value structure.</strong><ul>
+<li>Action: rework water, sky, moon, fog and bloom as described in section 4, and remove the water tiling.</li>
+<li>Why: this is the biggest perceived-quality gain.</li>
+<li>Evidence: in the hero still, the average luminance of the water is below the sky horizon and the moon is visible. In the gameplay still, the brightest pixels are lights or lanterns only.</li>
+</ul>
+</li>
+<li><strong>Localise the light columns and kill the screen wash.</strong><ul>
+<li>Why: the pink wash after the Ember pickup looks like a filter.</li>
+<li>Evidence: a capture after the Ember pickup with no hue shift over 10° in the sky or water outside Reedmere.</li>
+</ul>
+</li>
+<li><strong>Camera constants and belfry vista.</strong><ul>
+<li>Evidence: a ground-level belfry still with the finial and all three sockets in frame; Wick at 12–16% of frame height.</li>
+</ul>
+</li>
+<li><strong>Material pass.</strong><ul>
+<li>Action: timber, stone, bridge planks, willow emissive and glowcap scale.</li>
+<li>Evidence: the ground-belfry still shows no pure-black wood (sampled luminance above 0.08) and no clipped white planks.</li>
+</ul>
+</li>
+<li><strong>Character fixes in Blender.</strong><ul>
+<li>Action: the Wick and Pell work in section 4, plus decimation, re-exported to the same GLB paths.</li>
+<li>Evidence: new <code>wick_preview.png</code> and <code>pell_preview.png</code>, a blink frame pair, the Pell beak-open frame, and triangle counts.</li>
+</ul>
+</li>
+<li><strong>HUD and copy pass.</strong> Apply the exact strings and deletions in sections 3 and 4.<ul>
+<li>Evidence: a grep of <code>index.html</code> and the source returns none of the cut strings.</li>
+</ul>
+</li>
+<li><strong>Choreography.</strong> Implement the pickup and bell beats with the timings in section 4, plus the ember helix and the lantern ripple.<ul>
+<li>Evidence: a 30–45 s gameplay video covering one pickup and the bell, with frame grabs at bell+0 s, +2 s and +5 s.</li>
+</ul>
+</li>
+</ol>
+<h3>(b) Additive polish, only after all of (a) passes</h3>
+<ol start="9">
+<li>Pell&#39;s &quot;Point&quot; clip toward the nearest light, and his lantern taking on each light&#39;s colour.</li>
+<li>Surface-specific footsteps and the frog-quiet zone.</li>
+<li>Waking aurora ribbons and reflected lantern pools on the water.</li>
+</ol>
+<p><strong>Scope guard:</strong> stop when 1–11 pass with their evidence. Don&#39;t add assets beyond material variants. If the frame rate drops, revert item 11 first.</p>
+<h2>6. Stage C focus</h2>
+<ol>
+<li><strong>Final light and colour values:</strong> exposure, moon intensity, bloom threshold and strength, fog density, ambient lift near Wick, every palette hex, and the waking deltas.</li>
+<li><strong>Camera constants:</strong> title pose, gameplay distance, pitch and FOV, look-ahead, and the vista trigger.</li>
+<li><strong>Copy and timing:</strong> title and completion copy, Pell&#39;s lines, and the bell beat timings.</li>
+</ol>
+<p>Expose these to me as:</p>
+<ul>
+<li><code>prototype/tuning.json</code>: lighting, camera, timings and particle counts.</li>
+<li><code>prototype/theme.css</code>: UI colour, type and spacing custom properties.</li>
+<li><code>prototype/copy.json</code>: every visible string.</li>
+</ul>
+<p>All three are read at runtime. Add <code>?tune=1</code> to hot-reload them without a rebuild. There must be no visible debug UI in normal play.</p>
+<h2>7. Acceptance tests</h2>
+<ol>
+<li><strong>Hero title still (1440):</strong> moon in frame, belfry on the right third, wordmark not overlapping the belfry, no eyebrow text.</li>
+<li><strong>Ground-level belfry still:</strong> finial and sockets visible, no crushed-black wood, no clipped foreground planks.</li>
+<li><strong>After-Ember still:</strong> sky and water hue unchanged outside the ember islet.</li>
+<li><strong>Completion frames:</strong> a gold ring visible on dark water, rising warm embers (not falling white dots), defined aurora bands.</li>
+<li><strong>Character turntables:</strong> Wick&#39;s eyes visible from a 3/4-behind view, a blink pair, Pell&#39;s beak open, and a smooth neck curve.</li>
+<li><strong>Gameplay video (30–45 s):</strong> shows the pickup beat order and the bell beat timing within ±0.3 s of spec.</li>
+<li><strong>Performance:</strong> desktop ≤300 draw calls and ≤300k triangles at 60 fps; mobile emulation (390×844, DPR 2) ≤220 draw calls and ≥55 fps average; zero console errors.</li>
+<li><strong>Mobile stills:</strong> title text fully inside the frame (Stage A clipped &quot;FENLIGHT&quot;), the speech card not covering Wick, the interact button labelled, and the completion card without the stats block.</li>
+<li><strong>Copy grep:</strong> zero hits for &quot;Mote&quot;, &quot;Carry the lights home&quot;, &quot;FIVE-MINUTE&quot;, &quot;BELL HAS SPOKEN&quot; and &quot;LIGHTS GATHERED&quot;.</li>
+<li><strong>Full QA:</strong> <code>qa/capture.cjs</code> passes end to end, and a human-paced run timed with no teleports takes 3–5 minutes.</li>
+</ol>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Creative direction</p>
+<p><b>Source</b><code>docs/directions/game-stage-b.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

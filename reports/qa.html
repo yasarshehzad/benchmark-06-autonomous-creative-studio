@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Technical QA &amp; publication audit — Benchmark 06</title>
+<meta name="description" content="Technical QA &amp; publication audit — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Technical QA &amp; publication audit</h1>
+<p>All tests ran in system Chrome (headless, ANGLE Metal, Playwright-core) on the M4 Pro unless stated otherwise. Raw results: <a href="../evidence/index.html">evidence hub</a> → QA files. “Not run” is never counted as pass.</p>
+<h2>1. Browser QA summary</h2>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Deep End (Stage C)</th>
+<th>Fenlight (Stage C)</th>
+<th>ORLA (Stage C)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Desktop viewport</td>
+<td>1440×900</td>
+<td>1440×900</td>
+<td>not a web app; film probes</td>
+</tr>
+<tr>
+<td>Mobile viewport</td>
+<td>390×844</td>
+<td>390×844 DPR 2 coarse</td>
+<td>vertical cut 1080×1920</td>
+</tr>
+<tr>
+<td>Console errors / page errors / failed requests</td>
+<td>0 / 0 / 0 desktop, mobile, fallback, deep-link</td>
+<td>0 / 0 / 0 (only QA Canvas2D readback warnings + forced-fallback info logged in arrays)</td>
+<td>render console: one favicon 404 note in render logs; not a page error</td>
+</tr>
+<tr>
+<td>Horizontal overflow</td>
+<td>none (1440, 390)</td>
+<td>none; touch UI fits 390</td>
+<td>safe zones verified for vertical text moments</td>
+</tr>
+<tr>
+<td>Images/assets loaded</td>
+<td>all local; hero 55 KB, fallback 58 KB, crops 17–29 KB</td>
+<td>19 GLBs (17 env + 2 chars) + fonts</td>
+<td>3 key-visual PNGs + 4 web posters/KV previews</td>
+</tr>
+<tr>
+<td>Title / lang / h1</td>
+<td>present, <code>lang=en</code>, one <code>h1</code></td>
+<td>present, <code>lang=en</code> (check via DOM), title screen h1</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>Uppercase-styled labels</td>
+<td>0</td>
+<td>0</td>
+<td>end-card <code>APERITIVO</code> is intentional wordmark descriptor</td>
+</tr>
+<tr>
+<td>Sub-12.5/14 px UI text</td>
+<td>0 below 14 px</td>
+<td>0 micro-labels; small helper 14 px</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>Synthetic / decorative microtext</td>
+<td>grep 0; direction cut verified</td>
+<td>grep 0 for 7 removed strings</td>
+<td>0 in free; budgets 2/2/1</td>
+</tr>
+<tr>
+<td>Browser coverage</td>
+<td>Chrome only</td>
+<td>Chrome only</td>
+<td>renderer Chrome only</td>
+</tr>
+</tbody></table>
+<h2>2. Interaction &amp; functional QA</h2>
+<h3>Deep End (Stage C, <code>qa-stage-c.json</code>)</h3>
+<ul>
+<li>Loads with 0 errors; hero title/tagline/CTAs/nav match <code>copy.json</code>.</li>
+<li><strong>3D lazy mounts</strong> near section; canvas renders; 5 view buttons with correct <code>aria-pressed</code>; clicking work-strip items changes camera/title/description and moves focus to the scene.</li>
+<li>Keyboard: ArrowRight cycles views (<code>shallow-water</code> after key), keys 1–5 jump views; zoom in/out clamps without entering geometry; drag orbit changes yaw (0 → 0.495 rad) and settles; reset works; helper fades after first interaction.</li>
+<li><code>?fallback=1</code>: <code>.basin-band.is-fallback</code>, heading “The lido, in two dimensions.”, fallback 1600px image loaded, works strip visible; no errors.</li>
+<li>No-JS: fallback image + four work cards visible (CSS-only state), no layout break.</li>
+<li>Deep link <code>#basin/towel-song</code> reloads directly into Towel Song with button pressed.</li>
+<li>Text inventory: 62 leaf text elements, 406 words, 0 uppercase-styled, min 14 px; cut-word grep 0.</li>
+<li>Mobile: <code>scrollWidth 390 = innerWidth</code>; hero title 67.9 px; first viewport contains headline/lede/CTAs; menu button works; works strip scroll-snap; view tap changes title; mobile basin fully framed.</li>
+<li><strong>Not tested:</strong> physical touch pinch, Safari/Firefox, screen readers, real network throttling, automated axe/Lighthouse.</li>
+</ul>
+<h3>Fenlight (Stage C, <code>qa-stage-c-desktop.json</code> + <code>qa-stage-c-mobile.json</code>)</h3>
+<ul>
+<li>Loads title in ~1.4 s (Stage B); assets 19 GLBs; title state, Enter starts play.</li>
+<li>Real movement: <code>W</code> 2.75 s → 6.46 m on bridge; strafe collision keeps player walkable; bounds/slide model verified in Stage A/B.</li>
+<li>Hint stays visible after walking only, hides after first move + interaction.</li>
+<li>Real <code>E</code> at Old Pell opens speech, speaker “Old Pell” inline, <code>Point</code> clip, speech card visible; mobile speech card no overlap with Wick.</li>
+<li>Real <code>E</code> pickups: lift starts +0.26 s, hitstop 0.06 s, wisp socket arrival/pip +1.91 s; after-Ember screenshot outside Reedmere: sampled sky/water Δhue 0–0.5°, no pink wash.</li>
+<li>Bell: prompt “Ring the bell”; Strike at 1.52 s; first pool +0.53 s; last pool +2.98 s; wake reaches 1 at 4.5 s; card at 6.52 s; completion DOM has title/copy/time/2 buttons and <strong>0 stat blocks</strong>; “Wander the fen” returns to explore with <code>done:true</code>, <code>wake:1</code>.</li>
+<li>Mobile: coarse pointer true, joystick drag moved 5.72 m in Stage B (Stage C touch test moves through loop); interact button labelled with verb; touch loop to completion; no overflow.</li>
+<li>Copy grep: <code>Mote</code>, <code>Carry the lights home</code>, <code>FIVE-MINUTE</code>, <code>BELL HAS SPOKEN</code>, <code>LIGHTS GATHERED</code>, uppercase CSS = 0.</li>
+<li><strong>QA shortcuts/limits:</strong> Moth &amp; Moss granted via <code>setLight()</code> hook in scripted test (travel cut); no human five-minute natural run; no physical phone or Safari test; <code>qa_stageb.cjs</code> mobile section crashed once in an earlier run (fresh <code>qa_mobile.cjs</code> rerun completed; merged JSON is clean). QA test warnings are stored in the desktop <code>errors</code> array (only readback warnings + forced fallback message).</li>
+</ul>
+<h3>ORLA (Stage C, <code>evidence/motion/...</code>)</h3>
+<ul>
+<li>Deterministic <code>renderAt(t)</code> frame capture; frames resumable; all four finals rendered twice (Stage B and Stage C) with the live controls.</li>
+<li>ffprobe/resolution/fps/frames/audio streams verified for 4 finals + 4 web siblings + 3 WAVs (<code>media-probe-stage-c.json</code>).</li>
+<li>Loudness &amp; true peak measured via ffmpeg EBU R128: hero −16.5 LUFS / −1.5 dBTP; vertical −16.5 / −2.1; cutdown −16.7 / −1.9.</li>
+<li>Text windows detected from frames vs declared copy timings: free master 0; branded hero two; vertical two; cutdown one. (Detector is heuristic on bright/cream pixels; hero verified by free-vs-branded differencing.)</li>
+<li>Sound sync onset measurement: wet tick 0.0 ms; hiss 7.40→0.0 ms; plop 17.40→−5 ms (−0.12 frame); tink 23.00→−5 ms; loudest RMS window is seal hiss; last 0.4 s digital silence.</li>
+<li>Key visuals: 4 PNGs at 3000 px long edge; Eclipse slice/disc centroid distance 0.496% frame width (limit 2%).</li>
+<li><strong>Not verified:</strong> human listening/viewing of motion/pacing/sound; no actual playback on a phone; pixel-level colour gamut beyond approximate warm-share script; evidence preview bugs documented in motion report.</li>
+</ul>
+<h2>3. Publication audit</h2>
+<p><code>scripts/audit_publish.py repo --fix-personal-paths</code> scans every text file for API keys, tokens, private keys, passwords, personal <code>/Users/…</code> paths, personal emails; flags files &gt;95 MB. Results are written to <code>evidence/audit/publish-audit.json</code> and summarized in <a href="preservation.html">Preservation</a>.</p>
+<ul>
+<li>Previous benchmark repositories: HEAD + tree digests + live HTTP checks recorded before and after; none modified.</li>
+<li>Publication repo is new/isolated: <code>yasarshehzad/benchmark-06-autonomous-creative-studio</code>; no production repo was pushed to or merged.</li>
+<li>Fictional-status notice appears in the showcase, project pages and reports; no real client logo, stock image, music or third-party art is shipped.</li>
+<li>Third-party licences: only Fontsource OFL fonts (bundled in project builds), three.js (MIT), esbuild (MIT), Playwright (Apache-2.0), ffmpeg, Forma/Blender for authored assets. Asset provenance is original/procedural.</li>
+</ul>
+<h2>4. Known limitations (consolidated)</h2>
+<ol>
+<li>Same-model blind critics on stills/boards only; no human motion/audio/playtest verdict yet.</li>
+<li>Headless M4 Pro/Chrome only; no physical phones, Safari/Firefox, thermal or battery tests.</li>
+<li>Website scene still stylised/pale; baked hero stills not re-rendered after Stage C live controls; mobile basin framing weak; no backend.</li>
+<li>Game triangle budget missed; mobile cinematic ~50 fps; distant elevated gameplay camera; roof specular streak; prompt/legend minor redundancies; recording silent.</li>
+<li>ORLA warm-share and mean-motion targets missed; synthetic ripple macro, flat hovering slice, Flutes seams and label contrast remain; no human listened.</li>
+<li>Evidence incidents: blank auto-preview sheets (fixed); initial motion blind pair archived; Stage C product-preview stills in motion critic board 02 were stale (disclosed; hero/strip and KVs fresh). No score was altered after results.</li>
+<li>Better Design MCP free calls were already used up for the month; Pro trial was offered but not purchased. Real-browser captures + our own rules replaced it; recorded in <a href="usage.html">Usage</a>.</li>
+</ol>
+<h2>5. Publication-path adaptations</h2>
+<p>After copying the frozen builds into the subpath-hosted publication repo, two path/semantics fixes were applied to the published copies only (source stages stay frozen): Fenlight&#39;s compiled <code>dist/main.css</code> font URLs were changed from root-relative <code>/assets/fonts/…</code> to <code>../assets/fonts/…</code> so they resolve under <code>/game/</code> and <code>/game/stage-a/prototype/</code>; the loading-overlay wordmark was changed from a second <code>h1</code> to a <code>p</code> so each game page has one <code>h1</code>. Re-test: all 12 public pages return HTTP 200 with 0 console errors, 0 failed local requests, 0 broken images, 0 horizontal overflow at 1440×900 and 390×844 (06 showcase QA JSON). This changes no game logic, layout or visual design.</p>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/qa.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

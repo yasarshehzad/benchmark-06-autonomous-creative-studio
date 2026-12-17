@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stage C refinement: Deep End — Benchmark 06</title>
+<meta name="description" content="Stage C refinement: Deep End — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Stage C refinement: Deep End</h1>
+<p><strong>Pass:</strong> Premium Creative Director (Claude Opus), final limited refinement.
+<strong>Files edited:</strong> only <code>projects/website/stage-c/prototype/control/{copy.json, theme.css, scene.json}</code>. No HTML, JS, assets or images were touched.
+<strong>Not verified in a browser:</strong> no server, capture or shell was used, as instructed. Every value was chosen conservatively. The JSON and CSS edits were single-value or single-string replacements inside the existing structure.</p>
+<h2>Edits (6)</h2>
+<h3>1. Hero lede: <code>copy.json</code> › <code>hero.lede</code></h3>
+<ul>
+<li><strong>Old:</strong> &quot;The afternoon is still here. Every winter the Jubilee Lido is drained. This winter, four artists have filled it with new work made for its tiles, its echo and its low light.&quot;</li>
+<li><strong>New:</strong> &quot;The afternoon is still here. The Jubilee Lido is drained for winter, and four artists have filled it with new work made for its tiles, its echo and its low light.&quot;</li>
+<li><strong>Why:</strong> &quot;Every winter … This winter&quot; stuttered. The new version is one beat shorter and reads as a single movement.</li>
+<li><strong>Visible effect:</strong> the desktop lede still wraps to three lines and the mobile lede is about one line shorter, so the CTAs sit higher in the first mobile viewport.</li>
+</ul>
+<h3>2. Intro paragraph: <code>copy.json</code> › <code>intro.paragraph</code></h3>
+<ul>
+<li><strong>Old:</strong> &quot;…Built in 1936 and closed to swimmers since the harbour wall moved, the lido has been drained, swept and handed to four artists. … the heat still held in a tiled wall at six in the evening.&quot;</li>
+<li><strong>New:</strong> &quot;…Built in 1936, the lido has been drained, swept and handed to four artists. … the warmth a tiled wall still holds at four o&#39;clock.&quot;</li>
+<li><strong>Why:</strong> these were two factual contradictions, not just style.<ul>
+<li>&quot;Closed to swimmers&quot; contradicted the lede&#39;s seasonal draining and the paragraph&#39;s own &quot;For most of the year … salt water and noise&quot;.</li>
+<li>&quot;Six in the evening&quot; is after dark in a British winter and after the 16:00 closing time. Four o&#39;clock matches closing time and the 15:20 low-sun concept.</li>
+</ul>
+</li>
+<li><strong>Kept verbatim:</strong> the opening sentence, &quot;This winter it holds something quieter.&quot; and the measuring idea. The curator attribution (&quot;Ines Hartley, curator&quot;) and the pull line are untouched.</li>
+<li><strong>Visible effect:</strong> the paragraph is about one line shorter on desktop.</li>
+</ul>
+<h3>3. Works strip and visit hours: <code>copy.json</code></h3>
+<p><strong><code>works.length.description</code></strong></p>
+<ul>
+<li><strong>Old:</strong> &quot;…still dividing a pool that is no longer there.&quot;</li>
+<li><strong>New:</strong> &quot;…still dividing water that is no longer there.&quot;</li>
+<li><strong>Why:</strong> the pool is plainly still there. It is the water that is gone, so the line is now accurate and sharper.</li>
+</ul>
+<p><strong><code>works.heat.description</code></strong></p>
+<ul>
+<li><strong>Old:</strong> &quot;Six lenses hold the afternoon at different temperatures on the pavilion wall.&quot;</li>
+<li><strong>New:</strong> &quot;Six glass lenses on the east wall hold the low sun at six different temperatures.&quot;</li>
+<li><strong>Why:</strong> in the scene the lenses are on the east wing wall, not the pavilion (see <code>view-heat-index.png</code>). The new line names the material and ties the work to the low-sun concept. It still fits in two lines.</li>
+</ul>
+<p><strong><code>visit.hoursText</code></strong></p>
+<ul>
+<li><strong>Old:</strong> &quot;…Closed 24–26 December and 31 December–1 January. Late openings on Fridays 29 January and 26 February, until 19:00. Closed Mondays and Tuesdays.&quot;</li>
+<li><strong>New:</strong> &quot;Wednesday to Sunday, 10:00–16:00. Open late until 19:00 on Fridays 29 January and 26 February. Closed 24–26 December and 31 December–1 January.&quot;</li>
+<li><strong>Why:</strong> &quot;Closed Mondays and Tuesdays&quot; repeated &quot;Wednesday to Sunday&quot;, and &quot;Closed&quot; appeared twice. The new order is: regular hours, then the exception that adds time, then the exception that removes it. All fixed dates and hours are unchanged.</li>
+</ul>
+<p><strong>Left unchanged:</strong> Shallow Water&#39;s description (already good) and Towel Song&#39;s required line.</p>
+<h3>4. Hero sun disc: <code>theme.css</code> › <code>:root</code></h3>
+<table>
+<thead>
+<tr>
+<th>Token</th>
+<th>Old</th>
+<th>New</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>--hero-sun-size</code></td>
+<td><code>clamp(210px, 21.5vw, 330px)</code></td>
+<td><code>clamp(190px, 19vw, 292px)</code></td>
+</tr>
+<tr>
+<td><code>--hero-sun-top</code></td>
+<td><code>clamp(34px, 4.6vw, 70px)</code></td>
+<td><code>clamp(18px, 2.4vw, 40px)</code></td>
+</tr>
+<tr>
+<td><code>--hero-sun-right</code></td>
+<td><code>clamp(340px, 36vw, 540px)</code></td>
+<td><code>clamp(360px, 38vw, 566px)</code></td>
+</tr>
+<tr>
+<td><code>--hero-sun-mobile-size</code></td>
+<td><code>clamp(132px, 36vw, 168px)</code></td>
+<td><code>clamp(112px, 30vw, 140px)</code></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Why:</strong> in <code>desktop-hero.png</code> the disc sits low and covers the left end of the DEEP END sign and the start of the garland. That compounds the sign crop already baked into the hero still. The direction asked for about 30% overlap with the arch, up in the sky.</li>
+<li><strong>Expected effect at 1440px:</strong><ul>
+<li>The disc is about 274px wide, spans roughly x 619–893 and y 111–385 (page coordinates), and overlaps the arch by about 27%.</li>
+<li>The sign (about x 920+, y 290–320) and the garland&#39;s start are clear.</li>
+<li>It reads more clearly as a sun in the sky, not a shape stuck over the building.</li>
+</ul>
+</li>
+<li><strong>Mobile:</strong> the disc shrinks from about 140px to about 117px, so it hides less of the pavilion and lenses in the 4:5 arch.</li>
+</ul>
+<h3>5. Live-scene light: <code>scene.json</code></h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Old</th>
+<th>New</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>sun.altitudeDeg</code></td>
+<td>16.5</td>
+<td>15</td>
+</tr>
+<tr>
+<td><code>sun.color</code></td>
+<td><code>#FFD2A1</code></td>
+<td><code>#FFCD98</code></td>
+</tr>
+<tr>
+<td><code>sun.intensity</code></td>
+<td>2.9</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td><code>environmentIntensity</code></td>
+<td>0.34</td>
+<td>0.28</td>
+</tr>
+<tr>
+<td><code>lights.hemisphereIntensity</code></td>
+<td>0.26</td>
+<td>0.21</td>
+</tr>
+<tr>
+<td><code>sky.zenith</code></td>
+<td><code>#C9DFE2</code></td>
+<td><code>#B9D5DB</code></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Why:</strong> the Stage B views read pale and flat. Plaster, deck and basin all sit in one high-key mid-tone band. The cause is ambient fill washing out the shadow side, not a wrong exposure.<ul>
+<li>More key light and less environment/hemisphere fill widens the light-to-shadow ratio. Sunlit plaster gets warmer and brighter, and shadows (garland, tower, colonnade) get deeper.</li>
+<li>The 1.5° lower sun lengthens the raking shadows a little toward the garland-over-lanes shot, without the 9° failure the builder reported.</li>
+<li>The slightly deeper zenith gives the sky gradient more top-to-horizon depth. It stays well above the <code>#9FBFC4</code> floor, so the sky never turns nocturnal.</li>
+</ul>
+</li>
+<li><strong>Exposure:</strong> deliberately left at 0.95, since the higher sun intensity already lifts the lit faces.</li>
+<li><strong>Baked stills:</strong> the time of day is unchanged (warm 15:00–15:30 low sun), so the hero and strip stills stay consistent.</li>
+</ul>
+<h3>6. Whole-basin camera: <code>scene.json</code> › <code>views.whole-basin</code></h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Old</th>
+<th>New</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>desktop.pos</code></td>
+<td><code>[-7.9, 4.75, 22.4]</code></td>
+<td><code>[-7.4, 4.75, 21.0]</code></td>
+</tr>
+<tr>
+<td><code>mobile.pos</code></td>
+<td><code>[-11.0, 5.2, 28.5]</code></td>
+<td><code>[-8.6, 5.2, 24.6]</code></td>
+</tr>
+</tbody></table>
+<p>Targets, FOV and eye heights are unchanged.</p>
+<ul>
+<li><strong>Why:</strong> the deep-end corner view spends its lower third (desktop) and lower 40% (mobile, <code>mobile-basin-section.png</code>) on empty deck.</li>
+<li><strong>Desktop:</strong> moving 1.5m forward along the existing sightline tightens the frame by about 5%. The garland arc keeps a small top margin, since its apex was about 30px from the canvas top before.</li>
+<li><strong>Mobile:</strong> moving about 4m forward, nudged slightly away from the colonnade, makes the pavilion, steps and sign larger in the portrait frame. Verticals stay straight because the target is unchanged. Both positions stay on the open deck, away from the colonnade, and the collision solver still applies.</li>
+</ul>
+<h2>Deliberately left alone</h2>
+<ul>
+<li><strong>The other four camera poses.</strong> Shallow Water, The Last Length, Heat Index and Towel Song already frame their works well in the evidence, and changing blind risks collisions. The Last Length is the strongest image on the site.</li>
+<li><strong>Exposure, fog, sea, basin/lane/plaster colours.</strong> The plaster and basin hexes match the direction. Changing albedo would make the live scene drift from the baked hero and strip stills more than a lighting change would.</li>
+<li><strong>Sun azimuth and target.</strong> Moving the azimuth changes which way the shadows fall. The baked stills would then visibly disagree with the live scene.</li>
+<li><strong>Orbit limits, minimum zoom, collision radius and quality caps.</strong> All QA-verified as safe; no reason to reopen them.</li>
+<li><strong>Palette tokens and type scale.</strong> Contrast and hierarchy read well in the full-page capture. Ink on coral passes, and cream is only used at display size.</li>
+<li><strong>Title, eyebrow, H1, CTAs, nav, dates, ticket, access and map copy, Towel Song line, footer fiction lines.</strong> These are required or already right.</li>
+<li><strong>Fallback copy.</strong> It is clear and correct.</li>
+</ul>
+<h2>Summary</h2>
+<p>This pass fixes things that were wrong before things that were merely loose. The intro had two factual contradictions: a lido &quot;closed to swimmers&quot; that is also drained every winter, and a wall warm &quot;at six in the evening&quot; in a gallery that shuts at 16:00. The Heat Index line put the lenses on the wrong wall. The lede, hours and Last Length lines are tightened so each says one thing once. Visually, the hero sun moves up and shrinks into the sky so it no longer hides the DEEP END sign. In the live basin, a stronger key light over lower ambient fill, plus a slightly lower sun and a deeper zenith, should turn the pale, flat stills into raking winter light without changing the time of day baked into the hero. The whole-basin view also loses some of its empty foreground deck. None of this has been captured yet, so the first check should be a re-capture of the hero and <code>view-whole-basin</code> at 1440×900 and 390×844.</p>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/web-stage-c-refinement.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

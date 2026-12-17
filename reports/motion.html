@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project C — ORLA Aperitivo · Commercial motion studio — Benchmark 06</title>
+<meta name="description" content="Project C — ORLA Aperitivo · Commercial motion studio — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Project C — ORLA Aperitivo · Commercial motion studio</h1>
+<p><strong>Stage A:</strong> <code>projects/motion/stage-a/</code> (DeepSeek independent; frozen) · <strong>Stage B:</strong> <code>projects/motion/stage-b/</code> (Opus direction + DeepSeek build; frozen) · <strong>Stage C:</strong> <code>projects/motion/stage-c/</code> (Opus control edits + re-rendered finals; frozen).
+<strong>Campaign page:</strong> <a href="../motion/index.html">ORLA Aperitivo</a> · <strong>Masters:</strong> <code>motion/films/</code> · <strong>Direction:</strong> <a href="direction-motion-stage-b.html">Opus Stage B direction</a> · <strong>Refinement:</strong> <a href="motion-stage-c-refinement.html">Stage C notes</a> · <strong>Critics:</strong> <a href="critics.html">Blind critics</a>.</p>
+<hr>
+<h2>1. Result</h2>
+<p><strong>ORLA Aperitivo</strong> is an original fictional sparkling botanical aperitivo — bitter orange, rhubarb and sea salt — created for Benchmark 06. Its campaign line is “The last light, poured.”; social sign-off “Bitter, beautifully.” One canonical 3D bottle (lathe glass with 32 shoulder flutes, heavy base, cream wrap label, brushed-gold knurled cap, opaque/refractive liquid, condensation) carries every cut and key visual.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Stage A — DeepSeek independent</th>
+<th>Stage B — Opus direction + DeepSeek</th>
+<th>Stage C — Opus controls + re-render</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Identity</strong></td>
+<td>ORLA, sun-eclipse mark, cream label, navy/gold/tangerine, Fraunces + Hanken</td>
+<td>Same identity; blue-hour world, refractive liquid, cleaner lockups</td>
+<td>Same; tagline moved into sky, tighter typography</td>
+</tr>
+<tr>
+<td><strong>Campaign outputs</strong></td>
+<td>3 animated 720p prototypes (7.0 / 6.5 / 6.5 s) + 8.6 s silent 720p hero</td>
+<td>28.5 s hero (free + branded, 1080p), 14 s vertical, 6 s cutdown, 4 key visuals, 3 non-musical sound beds, web siblings</td>
+<td>All 4 finals + key visuals re-rendered from edited controls</td>
+</tr>
+<tr>
+<td><strong>World &amp; materials</strong></td>
+<td>Orange-red sky/runner, sun disc, opaque red liquid, flat slice, striped runner; direction-specific emerald macro for C</td>
+<td>Ink→dusk→amber horizon; dark stone; refractive liquid with <code>glow</code> curve; thick glass; shoulder-pivot pour in air; thicker slice; solid cap inlay; bloom threshold 1.1 / ≤0.18; grain 2.4%, vignette 0.22</td>
+<td>Cooler dusk horizon <code>#2A2634</code>, narrower amber band, bloom 1.2/0.13/0.38, staggered glow 21.6 s, deeper cutdown dusk</td>
+</tr>
+<tr>
+<td><strong>Text moments</strong></td>
+<td>Free/hero picture then lockup; prototypes end cards; many label/board items</td>
+<td>Free 0 · branded hero 2 · vertical 2 · cutdown 1</td>
+<td>Same budgets (verified from frames)</td>
+</tr>
+<tr>
+<td><strong>Media</strong></td>
+<td>4 silent 720p MP4s; no sound; no vertical/cutdown/key visuals</td>
+<td>8 H.264/AAC MP4s at 24 fps; AAC 48 kHz stereo; −16.5 LUFS / −1.5 dBTP hero; key visuals 3000 px</td>
+<td>Re-rendered 1080p finals: −16.5 / −1.5 (hero), −16.5 / −2.1 (vertical), −16.7 / −1.9 (cutdown)</td>
+</tr>
+<tr>
+<td><strong>Blind weighted mean</strong></td>
+<td><strong>73.85</strong> (78.47 / 69.24)</td>
+<td><strong>84.27</strong> (89.12 / 79.41)</td>
+<td><strong>84.61</strong> (88.88 / 80.35)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>2. Stage A — independent production</h2>
+<p>DeepSeek invented ORLA and built a procedural Three.js bottle (<code>source/src/product.js</code>: transmissive glass via closed lathe profile, 32 shoulder flutes, liquid, 2048×1458 canvas label with paper bump, 46-knurl cap + enamel disc, 96 condensation instances). It animated three directions and rendered them through deterministic <code>renderAt(t)</code> + Playwright Chrome Metal frames + ffmpeg:</p>
+<table>
+<thead>
+<tr>
+<th>Direction</th>
+<th align="right">Duration</th>
+<th>Idea</th>
+<th>Actual motion evidence</th>
+<th>Role after review</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A — Sundown Service</strong></td>
+<td align="right">7.0 s</td>
+<td>Sunset reveal, cap lift, tilt pour, slice drop, tableau, lockup</td>
+<td>Mean adjacent-frame luma Δ 2.88, peak 57.6 at cut; arc camera, cubic cap lift, stream head/tail</td>
+<td>Narrative spine</td>
+</tr>
+<tr>
+<td><strong>B — Bitter Blue</strong></td>
+<td align="right">6.5 s</td>
+<td>Flat cobalt/tangerine pop studio, whip reveal, orbiting liquid ring, slice planet, cream end card</td>
+<td>Mean 3.99, peak 138.2; front-loaded, snap-heavy</td>
+<td>Poster/end-card language</td>
+</tr>
+<tr>
+<td><strong>C — Slow Bloom</strong></td>
+<td align="right">6.5 s</td>
+<td>Emerald macro on wet glass, 2D gold bloom, low negative-space lockup</td>
+<td>Mean 2.14, peak 53.8; slowest, optical</td>
+<td>Material close-up reference</td>
+</tr>
+<tr>
+<td><strong>Stage A hero “The Last Light”</strong></td>
+<td align="right">8.6 s silent</td>
+<td>A&#39;s first 7 s + deep-ink brand card</td>
+<td>Mean motion curve peaks 69.9 at end-card cut</td>
+<td>Stage A baseline</td>
+</tr>
+</tbody></table>
+<p>All three shared the core weaknesses Opus later named: one red-orange hue covered sky, floor, runner and liquid; liquid read as opaque paint; bottle pivoted on its base and label turned sideways; runner looked flat; no audio, vertical, cutdown or key visuals existed. Stage A artifacts: 4 silent 720p MP4s, contact sheets, close-ups, motion/luma probes and an evidence README.</p>
+<hr>
+<h2>3. Opus Stage B direction</h2>
+<p><strong>Verdict:</strong> keep ORLA, the bottle, mark, lines and end cards; Stage A was not yet premium because everything was the same red-orange, liquid read like paint, and the pour was physically wrong. <strong>New campaign idea:</strong> <em>the sun goes down, and the light stays in the glass.</em> <strong>Money shot “the hand-off”:</strong> low lens with the sun behind the tumbler; the sun sinks, the world turns ink-blue, and the glass keeps glowing amber.</p>
+<p><strong>Cut:</strong> all-orange wash, triangle artifact in sun disc, bottle base pivot / sideways label, striped runner, C&#39;s 2D bloom/bokeh, B&#39;s orbiting ring/slice planet, all tableau lockups, corner colophon, unreadable microtext. <strong>Palette:</strong> ink <code>#13284A</code>, dusk <code>#0B1730</code>, mid fill <code>#2C4A7A</code>, cream <code>#F2E5CF</code>, tangerine <code>#FF5A1F</code> (graphic only), liquid core <code>#C8321A</code>, rim <code>#FF7A3D</code>, amber <code>#F5A23A</code>, highlight <code>#FFF4E2</code>, deepest <code>#070D18</code>; emerald retired. <strong>Colour discipline:</strong> warm ≤40% per shot, sky ink→dusk→thin amber band, cool shadows, liquid the only warm mass at hand-off. <strong>Type:</strong> Fraunces upright wordmark/campaign italics + Hanken Grotesk <code>APERITIVO</code> only; budgets free 0, hero 2, vertical 2, cutdown 1, key visual ≤2. <strong>Hero timeline 28.5 s / 24 fps:</strong> 9 shots (fluted-glass macro → low arc reveal → cap macro → backlit pour → inside-glass ripple → slice eclipse with 0.5× remap → hand-off static lens → packshot with line 23.6–25.8 → ink end card 26.0–28.5). <strong>Vertical 14.0 s</strong> and <strong>6 s cutdown</strong> were defined as separate camera setups, not crops. <strong>Sound:</strong> synthesized non-musical bed and foley cues at 0.3, 2.5, 6.2–7.2, 7.4 (loudest seal hiss), 8.7–13.4, 13.5–19.5, 17.4, 19.5–23.0, 23.0, 26.0; final 0.4 s silent; −16 LUFS/≤−1 dBTP target. <strong>Key visuals:</strong> Blue Hour 16:9 + 4:5, Flutes 4:5, Eclipse 2:3 (slice over disc forming the mark). Controls exposed: <code>control/theme.json</code>, <code>copy.json</code>, <code>timeline.json</code>.</p>
+<hr>
+<h2>4. Stage B build — measured result</h2>
+<p><strong>World/material rebuild:</strong> sky dome shader with ink→dusk→amber gradient; opaque soft-edge sun disc (no triangle); dark stone floor; injected three.js physical material for liquid (<code>transmission 0.90</code>, attenuation <code>#C8321A</code>, thickness/IOR, <code>uGlow</code> Fresnel rim); Fresnel-rimmed alpha glass; 46 beads + 4 run-down trails; new label texture/bump with legible flavour line; solid cap with raised inlay; shoulder-pivot pour in air with wobbling transmissive stream, 8 splash droplets, impact ripples, 46 bubbles; new slice geometry with transmissive flesh; props limited to bottle, glass, slice, cap; ACES + bloom threshold 1.10/strength 0.15–0.17/radius 0.42, grain 0.024, vignette 0.22.</p>
+<p><strong>Finals (Stage B, before Stage C edits):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Cut</th>
+<th>Master</th>
+<th>Frames / duration</th>
+<th align="right">Audio</th>
+<th>Loudness / peak</th>
+<th align="right">Bytes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Hero typography-free</td>
+<td>1920×1080 24 fps H.264 High</td>
+<td>684 / 28.500 s</td>
+<td align="right">AAC 48 kHz stereo</td>
+<td>−16.5 LUFS / −1.5 dBTP</td>
+<td align="right">49.24 MB</td>
+</tr>
+<tr>
+<td>Hero branded</td>
+<td>1920×1080</td>
+<td>684 / 28.500 s</td>
+<td align="right">AAC 48 kHz stereo</td>
+<td>−16.5 / −1.5</td>
+<td align="right">49.33 MB</td>
+</tr>
+<tr>
+<td>Vertical</td>
+<td>1080×1920</td>
+<td>336 / 14.000 s</td>
+<td align="right">AAC 48 kHz stereo</td>
+<td>−16.5 / −2.1</td>
+<td align="right">27.68 MB</td>
+</tr>
+<tr>
+<td>6 s cutdown</td>
+<td>1920×1080</td>
+<td>144 / 6.000 s</td>
+<td align="right">AAC 48 kHz stereo</td>
+<td>−16.7 / −1.9</td>
+<td align="right">12.04 MB</td>
+</tr>
+</tbody></table>
+<p>Web 720p siblings were 3–13 MB each. Raw WAVs measured −16.1 (hero), −16.0 (vertical), −16.2 (cutdown) LUFS, true peaks −1.1/−4.7/−2.1 dBTP. Text-window detection matched declared windows: hero free 0; branded <code>[[23.625,25.833],[26.0,28.5]]</code>; vertical <code>[[10.542,12.333],[12.75,14.0]]</code>; cutdown <code>[[4.417,6.0]]</code>. Sound sync: hiss 7.40 → 0 ms, plop 17.40 → −5 ms (−0.12 frame), tink 23.00 → −5 ms; tail silence verified.</p>
+<p><strong>Key visuals:</strong> Blue Hour 3000×1688 + 2400×3000, Flutes 2400×3000, Eclipse 2000×3000; slice/disc centroid alignment error 0.496% frame width (limit 2%). Preview sheet bug: the automatic preview sheet rendered blank navy bands; the actual PNGs were valid (verified by luminance stats and manual view) and were later composed correctly. This affected the first blind critic pack only.</p>
+<p><strong>Render discipline:</strong> 720p iteration then one <code>gpu_queue</code> final batch: 4×720p + 4×1080p in <strong>6 min 4 s</strong> (hero free 126.6 s, branded 68.8 s, vertical 58.3 s, cutdown 36 s; includes x264 slow). Frames resumable under <code>source/work/frames</code>.</p>
+<p><strong>Builder-recorded gaps:</strong> warm share exceeded 40% in cap/inside-glass/eclipse/hand-off shots and 0.40 at 22.5 s vs &lt;0.15 target; hero mean motion 1.68/1.77 below 2.0–3.5; glass is Fresnel-edged alpha not spectral refraction; shot 5 ripple rings look synthetic; 29% dark frame soft; key-visual Flutes had compositing seams; no human listened to sound.</p>
+<hr>
+<h2>5. Stage C — Opus direct controls + full re-render</h2>
+<p>Opus reviewed the Stage B frames and edited only <code>stage-c/control/{theme.json, copy.json, timeline.json}</code> (six edits; full text <a href="motion-stage-c-refinement.html">here</a>):</p>
+<ol>
+<li><strong>Tagline position:</strong> <code>hero.lines[0].pos16x9</code> x 0.085→0.6, y 0.205→0.19 — moved “The last light, poured.” from over the bottle collar into open upper-right sky.</li>
+<li><strong>Horizon hairline:</strong> sky stops 3/4 <code>0.0065→0.0045</code> and <code>0.028→0.022</code>; <code>amberBandWidth 0.045→0.032</code>.</li>
+<li><strong>Dusk colour/sun:</strong> <code>duskHorizonColor #3A2A2A→#2A2634</code> (brown→violet-ink); <code>sunIntensity 1.15→1.08</code>.</li>
+<li><strong>Glow curve:</strong> (21.3, 1.42) → (21.6, 1.22); at 23.0 1.95→1.90 — sun sets before liquid glow peaks.</li>
+<li><strong>Bloom:</strong> threshold 1.1→1.2, strength 0.15→0.13, radius 0.42→0.38.</li>
+<li><strong>Cutdown sun-dip:</strong> <code>cut6.sundip.dusk 0.85→0.92</code> so the single flip to the cream card lands.</li>
+</ol>
+<p><strong>Re-render and verification:</strong> all four 1080p masters + four 720p siblings + four key visuals were re-rendered from the edited live controls (no code rebuild); render batch 4 min 24 s. Final probes (Stage C): hero free 49.22 MB / branded 49.31 MB, 1920×1080, 684 frames, −16.5 LUFS / −1.5 dBTP; vertical 27.87 MB, 1080×1920, 336 frames, −16.5 / −2.1; cutdown 12.02 MB, 1920×1080, 144 frames, −16.7 / −1.9. Text windows unchanged and verified; sync unchanged; eclipse alignment preserved. Warm-share after edits changed marginally: hand-off s7 0.398 mean / 0.401 max (from 0.402/0.405); frame 22.5 s 0.393 vs target &lt;0.15; s5 inside glass remains 0.633. So the refine pass fixed the tagline collision and visibly improved the hand-off/bloom, but did <strong>not</strong> bring the approximate warm metric into target. Visual check: B/C key-frame sheet shows cleaner sky-right tagline, deeper ink horizon, slightly less bloom whiteout; no regression in text or cut timing.</p>
+<hr>
+<h2>6. Blind critics (same-model, fresh, neutral labels)</h2>
+<p><strong>Protocol and incident.</strong> Motion pack: 3 candidates, boards for 12-frame hero strip, product/material frames and campaign collateral. A first pair of sessions (C1/C2) was run on a pack where the automatically generated preview sheet for B/C was blank; those results were archived under <code>evidence/critics/archive-pack-bug/</code> and excluded. The pack was rebuilt with four real key visuals for B/C and two fresh sessions (C3/C4) were run. <strong>Remaining defect:</strong> the Stage B/C product-preview stills used in board 02 for Stage C were stale Stage B frames (Stage C previews were refreshed only after the critic run); the 12-frame hero strip (board 01) and key visuals (board 03) were Stage C&#39;s own, and critic C4&#39;s 88% hero comment confirms it saw the fresh Stage C composition there. Exact hidden mapping: D=Stage A, F=Stage B, H=Stage C. Motion/pacing and technical performance unassessed (85% weight coverage).</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th align="right">C3</th>
+<th align="right">C4</th>
+<th align="right">Mean</th>
+<th align="right">Spread</th>
+<th>Craft / Direction / Consistency / Restraint means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A</strong></td>
+<td align="right">78.47</td>
+<td align="right">69.24</td>
+<td align="right"><strong>73.85</strong></td>
+<td align="right">9.23</td>
+<td>72.5 / 82.5 / 70.5 / 69.5</td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td align="right">89.12</td>
+<td align="right">79.41</td>
+<td align="right"><strong>84.27</strong></td>
+<td align="right">9.71</td>
+<td>84.5 / 85.5 / 82.5 / 84.5</td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td align="right">88.88</td>
+<td align="right">80.35</td>
+<td align="right"><strong>84.61</strong></td>
+<td align="right">8.53</td>
+<td>85.0 / 85.5 / 82.5 / 85.5</td>
+</tr>
+</tbody></table>
+<p><strong>Reading.</strong> Both critics put Stage A last by roughly ten points. They praised its ownable sun-disc identity and navy/cream end card, then penalised opaque plastic liquid, a flat pour ribbon, a mat-like runner, one-hue orange wash and decorative board chrome. C3 ranked B 0.24 ahead of C (near-tie, 89.12 vs 88.88) while judging the Stage C captions “close to a published-ready level”; C4 ranked C ahead (80.35 vs 79.41) because moving the tagline fixed the worst collision. Both noted residual craft issues in B/C: the 29% dark frame is soft/unresolved; the 54% liquid surface macro has synthetic concentric rings; the hovering slice reads flat/supported by nothing; label lettering fades in some backlit frames; Flutes has compositing seams; Eclipse poster is flatter than the renders; and dot placement differs between end card and key visuals. Because of the stale 02 board for Stage C, treat C4&#39;s comments on C&#39;s product sheet as partly reflecting Stage B stills; the hero strip and key-visual boards were current.</p>
+<hr>
+<h2>7. Reusable assets, templates &amp; limitations</h2>
+<p><strong>Reusable:</strong> deterministic Three.js <code>renderAt(t)</code> player, per-frame resumable JPEG capture (<code>render.mjs</code>), H.264/AAC ffmpeg encode, luma-delta motion probes, text-window detector, EBU R128 media probe, data-driven controls (<code>theme.json</code>, <code>copy.json</code>, <code>timeline.json</code>), key-visual still generator, 3 cut templates (9-shot hero, 9:16 vertical, 6 s cutdown), procedural non-musical sound synthesis script and cue-sync measurement. Source lives under <code>source/motion/</code>; controls under <code>source/motion/control/</code>.</p>
+<p><strong>Honest limitations.</strong></p>
+<ol>
+<li><strong>Human viewing/listening outstanding.</strong> No person has yet watched the films with sound or judged pacing, easing and mix. Blind critics only saw stills/contact sheets and marked motion/pacing unassessed. Owner viewing is the decisive gate.</li>
+<li><strong>Warm budget not met.</strong> Approximate warm-pixel share remains ~0.39 at 22.5 s (target &lt;0.15) and 0.40–0.65 in several macro shots; Stage C cooled the horizon and lowered sun/bloom but did not solve warm dominance by this metric. Visually the world reads blue-ink with warm liquid; both can be true.</li>
+<li><strong>Hero motion intensity.</strong> Mean frame change 1.68 free / 1.77 branded is below the director&#39;s 2.0–3.5 target, by design of held shots; cut peaks and sync were not changed by Stage C.</li>
+<li><strong>Material ceiling.</strong> Glass is Fresnel-edged alpha-blended physical material with env map, not true spectral refraction; liquid uses physical transmission with injected glow rather than volumetric absorption; pour/stream/droplets are stylised geometry, not fluid simulation; shot 5&#39;s concentric rings and the flat hovering slice were flagged by both critics.</li>
+<li><strong>Key visuals.</strong> Blue Hour and Flutes have craft issues (Flutes shows rectangular compositing bands/seams, small ORLA illegible; slice/eclipse poster is intentionally flat vector-like); all are original renders, not photographs.</li>
+<li><strong>Evidence incident.</strong> Auto-generated key-visual preview sheet blank for B/C; initial critic pair invalidated and archived. Stage C preview stills for board 02 stale in the official pack; refreshed for publication after the critic run and disclosed above. No score was changed after seeing results.</li>
+<li><strong>Sound.</strong> Synthesised and measured, not human-listened; vertical/cutdown use retimed cue recipes, not literal copies of hero stems; WAV true peaks conservative on vertical to survive AAC.</li>
+<li><strong>No visible people, no live-action, no stock</strong>. All original fictional work. No paid tools or external generation were used.</li>
+</ol>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/motion.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C · Game production workflow (FENLIGHT-tested) — Benchmark 06</title>
+<meta name="description" content="C · Game production workflow (FENLIGHT-tested) — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>C · Game production workflow (FENLIGHT-tested)</h1>
+<p><strong>Use when:</strong> a small original browser game / explorable world must be designed, built and finished from scratch with a complete loop, original characters and measured quality.
+<strong>Canonical homes:</strong> <code>game-development-framework</code> (<code>WORKFLOW.md</code>, <code>game-dev-orchestration</code>, <code>graphics-rendering</code>, <code>locomotion-quality</code>, <code>modular-environment-kit</code>, <code>game-ui-ux</code>, <code>game-testing</code>, <code>mobile-performance</code>, <code>visual-quality-gate</code>), <code>3d-asset-production</code> (<code>forma</code>, <code>blender</code>, <code>character-generation</code>, <code>rigging</code>, <code>animation</code>, <code>asset-optimisation</code>), <code>ai-development-playbook</code> (<code>failure-transparency</code>, <code>environmental-qa</code>, <code>character-qa</code>).
+<strong>Evidence:</strong> Project B (FENLIGHT) Stage A/B/C, <code>evidence/game/</code>, <code>evidence/critics/</code>, <code>docs/reports/game.md</code>.</p>
+<h2>C1. Premise, scope and vertical slice (Stage A → B direction)</h2>
+<ol>
+<li><strong>Original premise first:</strong> one sentence (who you are, where, what you must do before time/light changes), a visual identity that cannot be mistaken for prior work (palette, light, architecture, material language), a clear completion image. Explore 3 concepts before committing; avoid islands/pastel villages/lamps from prior benchmarks.</li>
+<li><strong>Keep the world compact:</strong> target a 5-minute loop in a 40–60 m authored space with 3–4 zones; polished ground-level composition beats a large map. Write explicit non-goals (no inventories, combat, procedural biomes, day-night sliders unless they directly serve the loop).</li>
+<li><strong>Vertical slice first (Stage A):</strong> one controllable character, one supporting character, 3 interactions, a progress state, completion; playable end-to-end before art polish. Freeze with captures, report, <code>.forma</code> sources and metrics.</li>
+<li><strong>Premium direction (Opus):</strong> review actual Stage A overview + ground + gameplay captures; returns keep/cut/add, one-sentence world/character direction, palette/lighting roles, composition fixes, character silhouette/colour notes, gameplay/HUD/camera feel instructions, prioritized testable steps. Do not let direction expand scope beyond the compact loop.</li>
+</ol>
+<h2>C2. Forma environment asset pipeline (principal authoring tool)</h2>
+<ul>
+<li>Use <code>forma</code> 0.4.6 (check project pin; Salam City keeps its own 0.4.2 pin unless approved). Author <code>.forma</code> sources under <code>forma/</code>; compile each with <code>--scene --out &lt;name&gt;.glb --render &lt;name&gt;_preview.png --strict</code>; export a 4-view/preview image and asset list (name, purpose, parts, bbox, tris, material palette).</li>
+<li><strong>Model for the gameplay camera:</strong> bevel major edges (<code>bevel(&quot;top_rim&quot;, …)</code> / <code>&quot;vertical&quot;</code> etc.), vary silhouette (roof pitches, arches, brackets, braces, steps, railings, brackets, lamps, pipes, signboards), group parts semantically, keep per-asset triangle budget sensible (a few k–30 k). Avoid giant single-mesh scenes; place multiple modular assets.</li>
+<li><strong>Kit composition for a zone:</strong> landmark/hero (belfry/observatory/greenhouse), 2–3 building modules, connecting infrastructure (boardwalk/bridge/stairs/arcade), props (crates, benches, planters, posts, signs, boats/skiffs, banners), mechanisms (wheel/crank/gear/dial/bell) + authored ground/path geometry.</li>
+<li><strong>Material palette in Forma:</strong> assign named materials with roughness/metallic/emissive values (Basic <code>mat(&quot;name&quot;, color=(r,g,b), roughness=…, metallic=…)</code>; emissive <code>emissive=(r,g,b)</code> on supported exports). For rich gradients/glow, add Three.js material overrides by material name after loading GLB.</li>
+<li><strong>Forma limits (documented):</strong> polyhedral kernel for architecture/props, not organic sculpting/rigs; text3d works for signs if needed; water, fog, cloth, particles, sky and character skinning are code/Blender territory; test booleans keep compile fast; avoid adding heavy detail that only reads at 0.2 m.</li>
+</ul>
+<h2>C3. Blender organic asset &amp; character pipeline (justified exception)</h2>
+<ol>
+<li><strong>Character brief:</strong> three silhouette hooks, proportions, palette, motion personality, gameplay readability at camera distance. Keep non-human/stylised designs where code/Blender can provide strong shape; avoid realistic human faces.</li>
+<li><strong>Build scripted in Blender (<code>blender -b --python build_character.py</code>):</strong> construct body/head/ears/muzzle/eyes/limbs/tail/clothing/props from subdivided, bevelled, shaped meshes (sculpt-like proportions, not plain primitives); use materials with clear colour separation; parent/skin to an armature; name bones/actions; create at least <code>Idle</code>, <code>Walk</code>, and an interaction/talk clip, plus optional <code>Run</code>/<code>Sit</code>/<code>Celebrate</code>.</li>
+<li><strong>Animation clips:</strong> procedural keyframes on bones (hip bob/sway, leg stride, arm swing, ear/tail follow-through, blink/breath, head turn, prop wave); make loops seamless and export actions as separate glTF animations. Keep root in place or document root motion; the game adds world translation.</li>
+<li><strong>Ground contact:</strong> foot geometry must touch the ground plane at the right phase; add soft contact shadow blob; test on ramps/stairs or keep movement on graded paths/terrain with foot height from ground function.</li>
+<li><strong>Export &amp; verify:</strong> export <code>.glb</code> with skin + animations; re-import round-trip check (bones, clip names/durations, tri count, bounds, materials); record JSON report. Save source <code>.blend</code> or reproducible build script + previews (turnaround, face close-up, clip contact sheets).</li>
+<li><strong>In-game state machine:</strong> <code>Idle ↔ Walk/Run ↔ Interact/Talk</code> with crossfades (~0.18–0.3 s); scale movement speed to stride; face movement direction smoothly; supporting NPC turns head/body to player within radius, idles, plays talk gesture; doors/mechanisms animate around interactions.</li>
+<li><strong>Other organic assets:</strong> trees, vines, reeds, rocks or clouds may be Blender-scripted (or instanced low-poly code meshes) if Forma cannot express them; record the exception in the report.</li>
+</ol>
+<h2>C4. Environment assembly, lighting and time-of-day</h2>
+<ul>
+<li><strong>Analytic terrain + authored paths:</strong> define a simple height function/terrace system; use authored path ribbons/boardwalk/stair meshes and flatten walkable zones; bound the play area with cliffs/water/railings; place Forma assets on designed terraces; collisions as circles/segments/AABBs for buildings/props + terrain height for player.</li>
+<li><strong>Ground quality:</strong> avoid a single flat colour. Use procedural CanvasTextures / vertex colors / path strips (planks, flagstones, moss, wet sheen, sand) and contact darkening around buildings; scatter instanced grass/flowers/leaves/pebbles.</li>
+<li><strong>Motivated lighting:</strong> a clear time-of-day identity (e.g. blue-hour dusk with warm practical windows, lanterns, emissive windows, cool sky/fog). Use hemisphere + directional key (shadows on hero zone) + a few local point lights; fog for depth; sky gradient shader; stars/moon; fireflies/pollen/leaves/birds/reeds/wind; water shader with sparkle/reflection. Keep local lights and shadow casters limited.</li>
+<li><strong>Composition first:</strong> default spawn/hub camera must frame the hero landmark large in the first 2 seconds; main path leads the eye; ground-level compositions checked at gameplay camera; no lone flat ground planes. Place supporting character near the hub and a readable objective beacon/silhouette.</li>
+<li><strong>Performance:</strong> merge static Forma geometry by material or use <code>BatchedMesh</code>/instancing; texture sizes ≤1024–2048; DPR cap; postprocessing only if headless desktop stays comfortably 60 fps and mobile coarse mode has a lighter profile (disable bloom/grade); measure fps/tris/calls at fixed views.</li>
+</ul>
+<h2>C5. Gameplay loop, controls and HUD</h2>
+<ul>
+<li><strong>Minimal complete loop:</strong> explore (collect N distinct interactables or visit zones) → optional supporting-character hint/talk → operate the central mechanism → satisfying completion sequence (environment transforms: light blooms, mechanism turns, particles, bell/chime, clear end card with replay/continue). Each pickup/interaction should visibly change world/state.</li>
+<li><strong>Desktop:</strong> WASD/arrows move, Shift hurry optional, E/Space interact, mouse/touch drag orbit/look, Esc closes overlays, buttons keyboard-focusable. <strong>Touch:</strong> virtual joystick (left) + drag look on right scene + large Interact/objective button; 44 px targets; tested at 390×844 with coarse pointer.</li>
+<li><strong>Collision &amp; bounds:</strong> blockers for buildings/water/edges; smooth sliding along circles; keep player out of geometry; ground snapping on slopes; clamp within play radius.</li>
+<li><strong>HUD subtraction:</strong> keep only functional elements: small wordmark, objective line (updates with progress, e.g. “Find the three sun-seeds · 1/3”), interaction prompt near target, touch joystick/interact, audio/settings if needed, completion card. Sentence case, no uppercase micro-labels, no stats/coords/engine credits/default text under 12.5 px; stats panel only via <code>?stats=1</code>. No paragraphs of instructions; teach with one short hint line that retires.</li>
+<li><strong>Fallback &amp; loading:</strong> short atmospheric loading state with progress; static designed fallback if WebGL unavailable or context lost (title, reason, retry, representative image/poster); <code>?fallback=1</code> hook for QA; game data exposed via <code>window.__GAME</code>/<code>__dbg</code> for automated tests.</li>
+<li><strong>Audio:</strong> original non-musical environmental/foley bed via WebAudio: ambience (wind/water/marsh), randomized creature/bird chirps, footsteps, interaction clicks/whooshes, chimes/bell at completion (foley-like, no song/melody bed); start after user gesture; mute toggle.</li>
+</ul>
+<h2>C6. Automated QA, recording and acceptance</h2>
+<ul>
+<li><strong>Scripted checks real Chrome (1440×900 + 390×844 coarse):</strong> 0 console/page errors, failed requests; canvas mounts, fallback works (<code>?fallback=1</code>); movement changes player position; collisions block route; interaction increments progress; all required collectables/mechanisms reachable; completion state reached; dialogue opens/closes; touch joystick + interact works; desktop keys work; objective text matches state; text inventory has no decorative microtext; no overflow.</li>
+<li><strong>Performance:</strong> 6 s rAF after warm-up at hub/gameplay and completion view; report fps/p95, tris, draw calls, texture/asset bytes; check mobile coarse-pointer profile (no heavy post).</li>
+<li><strong>Recording:</strong> start a local server; drive a scripted real playthrough (keyboard + teleports only for camera pacing where noted; no fake state) and capture frames or Playwright video → ffmpeg H.264 1440×900 24/30 fps with UI visible; sample frames to confirm the recording shows movement, interaction, progress and completion. Note any capture-only camera choices.</li>
+<li><strong>Visual evidence:</strong> native-aspect sheets for overview/hub, ground views, characters (turnaround + in-game), each interaction, completion, mobile; Stage A/B/C matched captures; optional recording.</li>
+<li><strong>Critics/owner:</strong> keep the strongest prior assets; fresh read-only same-model critics on neutral stage labels; report scores + spread + unassessed motion; owner plays the game (final acceptance).</li>
+</ul>
+<h2>C7. Common failure modes and fixes</h2>
+<table>
+<thead>
+<tr>
+<th>Failure</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Hero asset tiny from far camera</td>
+<td>Move spawn/hub camera close; frame landmark large; ground-level captures</td>
+</tr>
+<tr>
+<td>Flat empty ground / box buildings</td>
+<td>Authored Forma kit with trims/bevels/braces/roofs/railings; textured path ribbons, vegetation scatter, contact darkening</td>
+</tr>
+<tr>
+<td>Primitive cast</td>
+<td>Scripted Blender sculpt + rig + clips; strong silhouette/colour; supporting character behaviour</td>
+</tr>
+<tr>
+<td>Scope kills fps/craft</td>
+<td>Cut zones/features; batch/merge; keep one hero zone, one supporting character, one mechanism; measure</td>
+</tr>
+<tr>
+<td>HUD clutter</td>
+<td>Functional-only HUD; text inventory; default stats hidden behind <code>?stats=1</code></td>
+</tr>
+<tr>
+<td>Unclear objective or dead loop</td>
+<td>Objective line updates; visible interaction prompts; world state transforms on each step; completion card with replay</td>
+</tr>
+</tbody></table>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Adoption package</p>
+<p><b>Source</b><code>adoption/C-gaming-production-workflow.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

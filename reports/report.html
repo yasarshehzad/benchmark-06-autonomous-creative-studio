@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Benchmark 06 — The Autonomous Creative Studio — Benchmark 06</title>
+<meta name="description" content="Benchmark 06 — The Autonomous Creative Studio — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Benchmark 06 — The Autonomous Creative Studio</h1>
+<p><strong>DeepSeek V4.1 Flash 1214 × verified Claude Opus 5.5 direction · final experimental benchmark before production adoption</strong>
+<strong>Run:</strong> 17 December 2026, ≈16:37–19:20 UTC (setup → publication) on MacBook Pro M4 Pro 20-core, 24 GB; active builds on internal APFS, reference clones and raw scratch on the Micron Crucial X8 SSD. <strong>Incremental spend: $0.00.</strong>
+<strong>Workspace:</strong> <code>.</code> · <strong>Publication repository:</strong> <code>benchmark-06-autonomous-creative-studio</code> (new, isolated).
+<strong>Showcase:</strong> <a href="https://yasarshehzad.github.io/benchmark-06-autonomous-creative-studio/">https://yasarshehzad.github.io/benchmark-06-autonomous-creative-studio/</a></p>
+<hr>
+<h2>1. Headline</h2>
+<p>Three entirely original projects were invented, produced, directed, refined, measured and published in one run. None reuses MARGINE, CALA LUME, AUBE, Saffron Gallery, Salam City or any real brand.</p>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>What it is</th>
+<th align="right">Stage A → B → C blind mean*</th>
+<th>Measured proof</th>
+<th>Strongest honest finding</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A · Deep End</strong></td>
+<td>Immersive website for a fictional gallery inside a drained seaside lido, with a live Three.js exhibition basin</td>
+<td align="right"><strong>83.50 → 88.59 → 88.67</strong></td>
+<td>60.2 fps, 126 draw calls; 5.9 KB + 168 KB gzip JS split; 5 bands, 4,446 px; 0 errors, 0 micro-labels, 0 text &lt;14 px</td>
+<td>Opus direction + rebuild made the concept cohesive and consistent; the 3D scene remains the visual weak link</td>
+</tr>
+<tr>
+<td><strong>B · Fenlight</strong></td>
+<td>Original playable marsh fable with 17 Forma assets, two Blender characters and a complete wake-the-belfry loop</td>
+<td align="right"><strong>80.62 → 85.56 → 86.53</strong></td>
+<td>1,246 → 275 draw calls; 60 fps · 383k tris desktop; 59–60 fps explore mobile DPR 2; 47.2 s recording</td>
+<td>Large craft lift from direction + specialist builders; critics split on Stage A vs B/C; distant camera, triangles and roof specular remain</td>
+</tr>
+<tr>
+<td><strong>C · ORLA Aperitivo</strong></td>
+<td>Original sparkling botanical aperitivo and premium campaign: 28.5 s hero (free + branded), 14 s vertical, 6 s cutdown, 4 key visuals, non-musical sound</td>
+<td align="right"><strong>73.85 → 84.27 → 84.61</strong></td>
+<td>All finals 1080p/24 fps, −16.5 to −16.7 LUFS, ≤−1.5 dBTP; text 0/2/2/1; sync ±0.12 frame; 4 min 24 s re-render</td>
+<td>Biggest leap: from one-hue plastic-looking CG to a blue-hour world with refractive liquid and disciplined typography; warm-share and motion-intensity targets missed; no human viewing yet</td>
+</tr>
+</tbody></table>
+<p>*Two fresh read-only <strong>same-model</strong> blind critics per project (DeepSeek V4.1 Flash 1214), neutral shuffled labels, 85% rubric weight coverage (motion/pacing/interaction and technical performance unassessed from stills). Not independent human experts; not owner acceptance. Exact scores, spreads and quotes: <a href="critics.html">Blind critics</a>.</p>
+<p><strong>What the benchmark demonstrates:</strong> DeepSeek can transfer lessons into three new domains and execute most production at 60 fps / broadcast length when the brief, specialist boundaries and evidence gates are explicit. Verified Opus direction materially changes <em>what</em> gets built and fixes visible defects, but the gains are confounded with extra iteration for Stage B and are small/consistent for Stage C. The remaining ceilings are craft realism (pale website 3D, distant game camera, stylised glass/pour), motion/audio judgment without a human, and physical-device testing.</p>
+<hr>
+<h2>2. Hybrid model verification and contribution split</h2>
+<ul>
+<li><strong>Primary production model:</strong> <code>opencode-go/deepseek-v4.1-flash</code> = <strong>DeepSeek V4.1 Flash 1214</strong> (<code>opencode models</code> active; used for producer, every DeepSeek child session and all six official critics).</li>
+<li><strong>Premium creative director:</strong> Claude Code CLI 2.1.351 invoked with <code>--model opus</code>; every call resolved to <strong><code>claude-opus-5-5</code></strong> (<code>provider: firstParty</code>, canonical model logged in <code>logs/agents/*.meta.json</code>). Probes verified availability and image reading before production. No API key was used; the existing authorised Claude Code team subscription session ran Opus.</li>
+<li><strong>No silent substitutions.</strong></li>
+<li><strong>Production split:</strong> DeepSeek specialist/critic sessions: <strong>25 logged sessions</strong> (incl. 2 archived motion-critic sessions from the blank-preview pack), 680 steps, 2.45 M input / 759 k output tokens, reported incremental cost $0.00. Opus: <strong>8 calls</strong> (2 probes, 3 Stage B directions, 3 Stage C refinements), 135 turns, 75.7 k output tokens, <strong>$9.05 list-price equivalent under the existing subscription</strong>; incremental cash $0.00. By active session wall-clock: DeepSeek 349.8 min (96.3%), Opus 13.4 min (3.7%). <strong>This is below the 80–90% / 10–20% time target for Opus:</strong> premium taste proved highly leveraged in short bursts, not time-expensive. Producer-session tokens are not exposed and are excluded.</li>
+<li><strong>Exact Opus contribution:</strong> 3 Stage B documents (keep/cut/add, palette/type/copy/camera/motion, controls to expose) and 3 Stage C control-only edit sets (six edits each, no code). DeepSeek produced all concepts, code, Forma/Blender assets, films, sound, QA, captures and reports; DeepSeek re-rendered/captured after Opus&#39;s direct edits. Full attribution: <a href="comparison.html">What changed between stages</a>, <a href="usage.html">Usage &amp; cost</a>.</li>
+</ul>
+<h3>Stage protocol actually followed</h3>
+<ol>
+<li><strong>Stage A</strong> in isolated directories (<code>projects/&lt;p&gt;/stage-a/</code>), no Opus input; frozen with <code>FREEZE.json</code> (file list, bytes, SHA-256, tree hash).</li>
+<li><strong>Opus Stage B</strong> read brief + Stage A report + real captures, wrote direction; DeepSeek specialists built <code>stage-b/</code>; frozen.</li>
+<li><strong>Opus Stage C</strong> edited only runtime controls in <code>stage-c/</code>; DeepSeek re-captured/re-rendered and re-ran QA; frozen.</li>
+<li><strong>Blind critics</strong> ran after freeze on neutral-labelled packs. <strong>Owner acceptance is still open.</strong></li>
+</ol>
+<p><strong>Process incidents (disclosed):</strong> long agents hit wrapper time-boxes and were resumed on the same session/model (documented in the usage ledger); one website report-mode agent needed a final short report-only resume; motion critic pack v1 had a blank auto-generated preview sheet and was discarded/replaced by two fresh critics; two Stage C preview stills in the final motion pack were stale Stage B frames and were refreshed after the run; Opus&#39;s Stage C simulation counted two exports as one edit. None changed scores after results.</p>
+<hr>
+<h2>3. What was built</h2>
+<h3>Project A — Deep End (website)</h3>
+<ul>
+<li><strong>Identity:</strong> fictional gallery in the drained Jubilee Lido, Marchwater; <em>Dry Spell</em>, 21 November 2026 – 28 February 2027; four invented artists/works (Shallow Water, The Last Length, Heat Index, Towel Song).</li>
+<li><strong>Stage A:</strong> three concepts — Deep End, Static, Storey; Deep End prototype with live lido; 622 KB bundle, 619 draw calls, toy-orange scene, 6,621 px page.</li>
+<li><strong>Opus Stage B:</strong> cut page to five bands; five-view 3D tour; winter 15:20 light; 160 glazed ceramic shards, 62 floats, physical lenses, fringed towels; dynamic 5.9 KB + 168 KB gzip JS split; exact copy and dates.</li>
+<li><strong>Opus Stage C:</strong> fixed factual contradictions, moved sun disc off the sign, raised live key/lowered ambient, tightened whole-basin camera.</li>
+<li><strong>Final:</strong> 60.2 fps, 126 calls, 0 errors, fallback/no-JS/deep links, 390×844 recomposition. <a href="../website/index.html">Live site</a> · <a href="website.html">Project report</a>.</li>
+</ul>
+<h3>Project B — Fenlight (game)</h3>
+<ul>
+<li><strong>Premise:</strong> night marsh, five moss islets, drowned belfry; Wick the lamplighter and Old Pell the lantern heron gather Ember, Moth and Moss lights and ring the bell to wake the fen.</li>
+<li><strong>Stage A:</strong> 17 Forma assets (53,576 tris), Blender Wick (45.1k tris) and Old Pell (65.4k), full loop, 1,246 draw calls.</li>
+<li><strong>Opus Stage B:</strong> midnight mirror water, moon disc/halo/streak, local light columns, no pink wash, 116 merged static meshes, 1024 shadows, rebuilt characters (Wick 16.5k tris/17 joints/4 clips; Pell 17.9k/17/3), sentence-case HUD, measured choreography, 47 s recording.</li>
+<li><strong>Opus Stage C:</strong> dimmer pods/pools, moon/halo tightened, pre-waking aurora held back, beacon unclipped, Pell progress copy fixed, completion card one line.</li>
+<li><strong>Final:</strong> 60 fps desktop / 59–60 fps mobile explore, 0 errors, 275 calls; 383k tris (target missed); mobile cinematic 50 fps. <a href="../game/index.html">Play game</a> · <a href="game.html">Project report</a>.</li>
+</ul>
+<h3>Project C — ORLA Aperitivo (motion)</h3>
+<ul>
+<li><strong>Identity:</strong> fictional sparkling botanical aperitivo; sun-eclipse mark; “The last light, poured.” / “Bitter, beautifully.”</li>
+<li><strong>Stage A:</strong> canonical procedural bottle + three animated prototypes (Sundown Service, Bitter Blue, Slow Bloom) + 8.6 s silent hero, 720p.</li>
+<li><strong>Opus Stage B:</strong> ink→dusk→amber world, refractive liquid with glow curve, thick glass, shoulder-pivot pour, solid inlaid cap, 9-shot 28.5 s timeline, own 14 s vertical and 6 s cutdown, 4 key visuals, 3 local non-musical sound beds, 1080p finals.</li>
+<li><strong>Opus Stage C:</strong> moved tagline into open sky, narrowed amber band, cooled dusk horizon, staggered glow, tightened bloom, deepened cutdown dusk; all finals/key visuals re-rendered from edited controls.</li>
+<li><strong>Final:</strong> 0/2/2/1 text moments, hero −16.5 LUFS / −1.5 dBTP, sync ±0.12 frames, all 1080p/24. <a href="../motion/index.html">Campaign page</a> · <a href="motion.html">Project report</a>.</li>
+</ul>
+<h3>Historical lessons applied</h3>
+<ul>
+<li>No beige editorial template: Deep End has a saturated coral/teal poster identity and a building that <em>is</em> the exhibition.</li>
+<li>Authored ground/architecture &gt; primitive terrain: Fenlight keeps all 17 Forma assets from its strongest version and deepens craft instead of expanding geography.</li>
+<li>Count text, don&#39;t hope: 0 uppercase micro-labels / 0 sub-14 px on website; 7 game HUD clutter items removed; film budgets 0/2/2/1 verified from frames.</li>
+<li>Small scope + strong hero framing beats breadth; experts own files; freeze and prove before claiming.</li>
+<li>Reuse scripts, not content: prior benchmarks&#39; orchestration and evidence methods were reused; no art, brands, models or copy were.</li>
+</ul>
+<hr>
+<h2>4. Final answers to the 13 questions</h2>
+<p><strong>1. Can DeepSeek transfer its previous learnings to entirely new projects?</strong>
+<strong>Yes, with significant limits in visual craft realism.</strong> It invented three new coherent worlds/brands with no reuse of prior projects, applied stage freezes, Forma-first games, Blender characters, deterministic film rendering, non-musical sound, text gates and real-browser QA from the first attempt. Evidence: all three projects shipped complete; 0 console errors; website and game hit 60 fps; motion shortlisted to exact 1080p/24 and loudness specs. Limits: without Opus&#39;s cut lists, Stage A still produced generic UI/clutter and stylised material shortcuts (orange-wash motion, over-bright game water, over-saturated website lido); model speed alone did not produce premium finish.</p>
+<p><strong>2. Does Opus creative direction materially improve the output?</strong>
+<strong>Yes for Stage B direction; marginally but consistently for Stage C direct edits.</strong> Stage B blind means rose +5.09 (website), +4.94 (game), +10.42 (motion); Stage C moved a further +0.08, +0.97, +0.34. Both critics ranked Stage C over Stage A in all projects; website critics consistent on C vs A, game and motion critics consistent on C&gt;B. Direct Opus edits visibly fixed the website sign obstruction/copy contradictions, the game&#39;s clipped beacon/card wrap/Pell copy, and ORLA&#39;s tagline collision/bloom. However game critics split sharply on Stage A (86.29 vs 74.94), and motion C3 tilted slightly to Stage B; directions that require <strong>rebuilding</strong> (materials, staging, shot lists) mattered more than small value tweaks in Stage C.</p>
+<p><strong>3. Which improvements are attributable to premium direction versus additional iteration?</strong></p>
+<ul>
+<li><strong>Clean attribution to Opus (Stage C):</strong> six value/copy edits per project, made with Read/Edit only to exposed controls while DeepSeek did nothing creative except re-render/capture. Visible gains: sun disc off DEEP END sign, factual copy fixes, closer whole-basin camera; single-line completion card, dimmer pods/pools, cleaner halo; tagline moved into sky, cooler horizon, staggered glow. Scores confirm small positive/no regression (+0.08 to +0.97).</li>
+<li><strong>Confounded (Stage A→B):</strong> larger gains came from Opus direction <strong>and</strong> more time, more specialist sessions and a second iteration. Opus supplied the cut lists, art direction, world/shot/character briefs; DeepSeek supplied all engineering and modelling, including the largest single deliverables (rebuilt lido scene, merged game environment, 4 animation clips, 9-shot film, sound engine, 1080p pipeline). Cannot be credited to model choice alone.</li>
+<li><strong>Not Opus:</strong> asset counts, runtime optimisations, shader/geometry implementation, rendered polish and QA evidence. <a href="comparison.html">Full attribution</a>.</li>
+</ul>
+<p><strong>4. Can DeepSeek perform most production work without compromising quality?</strong>
+<strong>Yes for production throughput and technical quality; not yet for final visual realism without direction/owner review.</strong> It performed ≈96% of logged active session time and effectively all implementation. It delivered publishable systems at 60 fps, 0 console errors, exact media specs, full sources. Quality compromised when unsupervised: Stage A&#39;s decorative UI, pale/toy 3D materials, flat liquid and distant game camera. With Opus direction and evidence gates, quality is credible for pilot production; final creative realism still needs human art direction and acceptance.</p>
+<p><strong>5. Which specialist agents produce the strongest results?</strong></p>
+<ul>
+<li><strong>Motion director/3D product + render engineer (MOTION-A/B):</strong> strongest transformation (A→B +10.4) and complete multi-cut campaign at spec; especially shader/material work and pipeline reuse.</li>
+<li><strong>Game environment/performance engineer + character specialist (GAME-B-env, GAME-B-char):</strong> strong concrete craft (1,246→275 calls, 60 fps, blended rigs, 4+3 clips, 47 s recording). Environment code (merge, lighting, shaders) produced the most measurable quality gain; character rebuild is the clearest craft upgrade (eyes/ears/coat/neck/jaw).</li>
+<li><strong>Website builder (WEB-B):</strong> excellent disciplined page/QA execution from a strong direction; weakest when asked to self-direct the 3D material look (Stage A and the still-pale final scene).</li>
+<li><strong>Blind critics:</strong> useful, honest regression detectors (caught mobile clipping, card wrap, camera distance, tagline collision); noisy on raw Stage A (game spread 11.35) — never treat as human verdict.</li>
+<li>Weakest role leverage: <strong>Opus as executor</strong> (not used; correctly kept to controls); producer doing specialist work would have reduced throughput.</li>
+</ul>
+<p><strong>6. Can the studio create high-quality original characters and animation?</strong>
+<strong>Yes, at a stylised storybook level; no for high-fidelity organic realism.</strong> Wick (16.5k tris, 17 joints, blended weights, blink, planted walk, LiftLantern) and Old Pell (17.9k tris, 17 joints, lofted S-neck, jaw, blink, Point) are original, readable and well-received by critics as tactile/plush character renders; they animate and integrate in the loop. Limits: rigid blinks (eyelid dome), no facial blendshapes, scripted clips, no LODs/mocap-level acting, and both critics noted the in-game camera makes characters small. This is production-ready for stylised indie/game pilots, not for realistic hero characters.</p>
+<p><strong>7. Can it produce commercially credible motion graphics and advertising?</strong>
+<strong>Yes, visibly — pending human viewing with sound.</strong> All required deliverables exist at spec: 28.5 s typography-free + branded 1080p hero, 14 s vertical, 6 s cutdown, 4 key visuals (3000 px), non-musical sound at −16.5 LUFS/≤−1.5 dBTP, 0/2/2/1 text moments, reuse-ready controls and render script (4.4 min re-render). Blind critics raised material craft from 72.5 to 85 and put the campaign ~10 points above Stage A. Limits: warm-share/motion-intensity targets missed, synthetic ripple rings/flat slice, key-visual Flutes seams, no human listening or phone playback yet. Commercially credible for a pilot/portfolio; owner viewing needed before client release.</p>
+<p><strong>8. Has unnecessary decorative typography been eliminated?</strong>
+<strong>Yes in default user-facing surfaces, with residual edge issues.</strong> Website: 0 uppercase-styled labels, 0 text &lt;14 px, 0 chips/specs/coordinates, 62 real text elements/406 words. Game: 0 removed clutter strings, 0 uppercase transforms, functional HUD only. Motion: free master 0 overlay type; branded hero 2 moments, vertical 2, cutdown 1; no fake specs or corner microtext in B/C. Residuals: game speech prompt remains under dialogue and dimmed HUD headline repeats behind completion card; ORLA label fine print &amp; Flutes small ORLA are sub-legible; concept 2/3 prototypes retain their graphic labels by design (not final site).</p>
+<p><strong>9. What are the remaining technical and creative limitations?</strong></p>
+<ul>
+<li><strong>Website:</strong> live 3D still pale/stylised; static stills not re-rendered from Stage C scene controls; mobile basin framing weak; no physical phone/Safari/Firefox; no real booking backend.</li>
+<li><strong>Game:</strong> 383k desktop / 359k mobile tris vs 300k/220k target; mobile cinematic 50 fps DPR2; elevated far camera, roof specular streak; Pell no shadow; no ambient foliage motion; silent recording; Blender acting limits; no physical device.</li>
+<li><strong>Motion:</strong> warm-share 0.39 at 22.5 s vs &lt;0.15; hero mean motion 1.68/1.77 vs 2.0–3.5; Fresnel alpha glass not spectral; synthetic ripple/slice; key-visual seams; no human watch/listen.</li>
+<li><strong>Process:</strong> Opus active time only 3.7% (below split target); same-model critics only; 2 archived critics + stale preview stills disclosed; Better Design MCP quota exhausted (no Pro purchase); producer tokens not counted; no external SSD bottleneck, storage partially internal.</li>
+</ul>
+<p><strong>10. What is the actual cost and time advantage of the hybrid workflow?</strong>
+Measured: <strong>≈2 h 45 min</strong> from setup/first agent to report (active session time 349.8 min DeepSeek + 13.4 min Opus summed across parallel sessions; most agent work ran in parallel though GPU/media steps serialized). <strong>Incremental cash $0.00</strong>; subscription usage: OpenCode Go per-step reported $0; Claude Code list-price equivalent $9.05 across 8 calls (existing team subscription, not incremental). Versus a hypothetical all-Opus or all-API production this is a large cost/time advantage; versus a pure DeepSeek run, the hybrid adds only ~13 min of Opus time plus direction handling but improves scores by ~5–10 points and prevents major design failures. Versus a human studio, it is faster on iteration/rendering but still requires owner art direction, physical-device QA and a human final viewing. No all-Opus/agency counterfactual was run; cost advantage beyond $0 incremental is an estimate, not a measured saving.</p>
+<p><strong>11. Which techniques should immediately enter production?</strong>
+Production-ready: hybrid Stage A/B/C protocol for high-leverage art direction; frozen-stage manifests; counted text inventory; native-aspect comparison sheets; real-browser QA (desktop+mobile emulation); Forma environment kits; Blender-scripted stylised characters/rigs for prototypes; merged/shadow-limited Three.js rendering at 60 fps; deterministic frame-capture to H.264/AAC; non-musical procedural sound with loudness/sync probes; scripted responsive QA; usage ledger; preservation baseline. With constraints: live 3D immersive websites (budget/lazy/fallback), game character production (stylised only), motion product films (human viewing first), same-model blind critics (regression triage only).</p>
+<p><strong>12. Which techniques should remain experimental?</strong>
+Live-spectrum refractive glass/liquid in real-time web (current Fresnel/transmission hybrid); purely procedural Blender characters beyond stylised mascots; long AI-agent sessions without checkpoints (timeouts); blind still critics judging motion; approximate warm-share metric until calibrated; real-time 3D in responsive websites for low-end phones until device tested; high-poly instanced foliage without LODs; AI-generated motion/audio without human listening. Rejected: pristine multi-hundred-MB single bundles, decorative microtext, generic editorial paper template as default, large open worlds with shallow loops, paid generation/subscriptions for production pilots.</p>
+<p><strong>13. What is the recommended default model allocation for future projects?</strong>
+<strong>DeepSeek V4.1 Flash 1214 for ~90–95% of production</strong> (concepts, code, Forma/Blender, render, sound, QA, critics, docs), <strong>Claude Opus for ~5–10% high-leverage direction</strong>: one Stage B packet after a frozen DeepSeek draft (never before), plus one limited Stage C control-only refinement if the project exposes safe controls. Do not spend Opus on routine coding, assets or long sessions. Reserve a human owner for final viewing, physical-device QA and acceptance. If a project is website-led with weak 3D art direction, budget a second Opus art-direction pass or a human visual designer before polishing code.</p>
+<hr>
+<h2>5. Adoption package</h2>
+<p>Six documents in <a href="adoption-a-shared-creative-production-system.html">Adoption package</a> plus runnable shared kit scripts in <code>adoption/shared-kit/</code> and prepared repository patches in <code>adoption/patches/</code>:</p>
+<ul>
+<li><a href="adoption-a-shared-creative-production-system.html">A · Shared creative production system</a> — roles, routing, Stage A/B/C handoff, recovery, GPU queue, usage accounting.</li>
+<li><a href="adoption-b-website-production-workflow.html">B · Website production workflow</a> — reference-led direction, 3 concepts, Opus handoff, 3D integration, subtraction/QA gates.</li>
+<li><a href="adoption-c-gaming-production-workflow.html">C · Gaming production workflow</a> — Forma → Blender → assembly → lighting → NPC/gameplay → QA/recording.</li>
+<li><a href="adoption-d-motion-production-workflow.html">D · Motion production workflow</a> — campaign development, canonical product, deterministic timeline, sound, cutdowns, probes, templates.</li>
+<li><a href="adoption-e-adoption-readiness-matrix.html">E · Adoption readiness matrix</a> — Production-ready / Ready with constraints / Experimental / Rejected / Awaiting owner acceptance.</li>
+<li><a href="adoption-f-project-adoption-plans.html">F · Project-specific plans</a> — I Am Muslim · Salam City, future immersive websites, Saffron Gallery exploratory project, Website Concept Library, personal portfolio, PADEL Coach/other app marketing, freelance commercial production. Explicitly preserves <code>The First Time</code> competition freeze and all existing production rules.</li>
+</ul>
+<p>No production application, branch, Firebase data or prior benchmark was changed. Repository proposals are isolated patches prepared from shallow clones of the five existing knowledge repositories, not merged or pushed.</p>
+<hr>
+<h2>6. Preservation &amp; publication</h2>
+<ul>
+<li>Previous benchmarks: GitHub HEADs/tree digests and live pages (all HTTP 200) recorded before; re-verified after publication in <a href="preservation.html">Preservation</a>.</li>
+<li>New repo audit: secrets, tokens, personal absolute paths and files &gt;95 MB scanned before push (<code>evidence/audit/publish-audit.json</code>).</li>
+<li>All project builds, films, key visuals, sources, reports, controls, evidence JSON/MD and freeze manifests are included in the publication repository; raw frame sequences (~2 GB) stay in the workspace/external SSD as reproducible working data.</li>
+</ul>
+<p><strong>Bottom line:</strong> Benchmark 06 produced three original, complete works and a tested hybrid studio workflow with honest evidence. It is ready to enter real production as a pilot system — with the owner&#39;s viewing, taste and device acceptance as the final gates, not another general creative benchmark.</p>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/report.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

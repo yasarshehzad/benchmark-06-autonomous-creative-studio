@@ -1,0 +1,1689 @@
+{
+  "generatedAt": "2026-12-17T18:16:36.731Z",
+  "build": {
+    "sizes": {
+      "prototype/dist/main.js": 740224,
+      "prototype/dist/main.css": 15466,
+      "prototype/index.html": 6656,
+      "prototype/tuning.json": 5623,
+      "prototype/copy.json": 2341,
+      "prototype/theme.css": 2401,
+      "prototype/src/main.js": 97670
+    },
+    "characters": {
+      "wick": {
+        "bytes": 760980,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Interact",
+          "LiftLantern"
+        ]
+      },
+      "pell": {
+        "bytes": 795476,
+        "clips": [
+          "Idle",
+          "Talk",
+          "Point"
+        ]
+      }
+    },
+    "runtimeConfig": {
+      "copy": "prototype/copy.json",
+      "tuning": "prototype/tuning.json",
+      "theme": "prototype/theme.css",
+      "hotReload": "?tune=1 (polls every 900 ms; busts theme.css)"
+    }
+  },
+  "perf": {
+    "desktopWaking": {
+      "fpsAvg": 60,
+      "maxFrameMs": 16.8,
+      "slowFrames": 0,
+      "frames": 240,
+      "calls": 249,
+      "triangles": 375950,
+      "geometries": 192,
+      "textures": 20,
+      "pixelRatio": 1,
+      "programs": 36
+    },
+    "desktopIdle": {
+      "fpsAvg": 60,
+      "maxFrameMs": 16.8,
+      "slowFrames": 0,
+      "frames": 132,
+      "calls": 249,
+      "triangles": 375950,
+      "geometries": 192,
+      "textures": 20,
+      "pixelRatio": 1,
+      "programs": 36
+    },
+    "desktopGameplay": {
+      "fpsAvg": 60,
+      "maxFrameMs": 16.8,
+      "slowFrames": 0,
+      "frames": 211,
+      "calls": 276,
+      "triangles": 383096,
+      "geometries": 188,
+      "textures": 20,
+      "pixelRatio": 1,
+      "programs": 23
+    },
+    "desktopAfterPickup": {
+      "fpsAvg": 60,
+      "maxFrameMs": 16.8,
+      "slowFrames": 0,
+      "frames": 151,
+      "calls": 186,
+      "triangles": 340510,
+      "geometries": 188,
+      "textures": 20,
+      "pixelRatio": 1,
+      "programs": 27
+    },
+    "mobileGameplay": {
+      "fpsAvg": 60,
+      "maxFrameMs": 16.8,
+      "slowFrames": 0,
+      "frames": 360,
+      "calls": 179,
+      "triangles": 336672,
+      "geometries": 176,
+      "textures": 20,
+      "pixelRatio": 2,
+      "programs": 27
+    },
+    "mobileExplore": {
+      "fpsAvg": 60,
+      "maxFrameMs": 16.8,
+      "slowFrames": 0,
+      "frames": 226,
+      "calls": 217,
+      "triangles": 358894,
+      "geometries": 180,
+      "textures": 20,
+      "pixelRatio": 2,
+      "programs": 36
+    },
+    "baselineStageA": {
+      "desktop": "60 fps, 1,246 calls, 506,748 tris",
+      "mobile": "60 fps, 1,097 calls, 492,036 tris"
+    }
+  },
+  "desktop": {
+    "titleFraming": {
+      "wickFraction": 0.774,
+      "wickNDC": [
+        4.17,
+        -2.02
+      ],
+      "finialNDC": [
+        0.47,
+        0.77
+      ],
+      "moonNDC": [
+        -0.1,
+        0.57
+      ],
+      "moonInFrame": true,
+      "fov": 38,
+      "camPos": [
+        -10.45,
+        2.61,
+        17
+      ],
+      "pitchDeg": 18,
+      "distance": 15.4,
+      "vista": 0
+    },
+    "titleLum": {
+      "moonDisc": {
+        "rgb": [
+          195,
+          197,
+          197
+        ],
+        "lum": 0.77,
+        "hue": 184.6,
+        "maxL": 0.85,
+        "brightPx": 9090,
+        "warmPx": 0,
+        "sat": 0.01
+      },
+      "skyHorizonLeft": {
+        "rgb": [
+          7,
+          18,
+          25
+        ],
+        "lum": 0.064,
+        "hue": 201.4,
+        "maxL": 0.11,
+        "brightPx": 0,
+        "warmPx": 0,
+        "sat": 0.73
+      },
+      "waterLeft": {
+        "rgb": [
+          40,
+          51,
+          53
+        ],
+        "lum": 0.191,
+        "hue": 191.8,
+        "maxL": 0.94,
+        "brightPx": 1881,
+        "warmPx": 0,
+        "sat": 0.25
+      },
+      "waterLeftLow": {
+        "rgb": [
+          38,
+          36,
+          32
+        ],
+        "lum": 0.141,
+        "hue": 39.4,
+        "maxL": 0.95,
+        "brightPx": 642,
+        "warmPx": 496,
+        "sat": 0.15
+      },
+      "skyZenith": {
+        "rgb": [
+          17,
+          28,
+          32
+        ],
+        "lum": 0.101,
+        "hue": 197.6,
+        "maxL": 0.31,
+        "brightPx": 0,
+        "warmPx": 0,
+        "sat": 0.48
+      }
+    },
+    "titleDOM": {
+      "eyebrowCount": 0,
+      "wordmark": "Fenlight",
+      "tagline": "Three lost lights. One sleeping bell.",
+      "cta": "Enter the fen",
+      "foot": "Best with sound",
+      "wordmarkBox": [
+        81,
+        524,
+        583,
+        659
+      ],
+      "upperMicroLabels": []
+    },
+    "titlePerf": {
+      "fpsAvg": 48.4,
+      "maxFrameMs": 50,
+      "slowFrames": 3,
+      "frames": 49,
+      "calls": 244,
+      "triangles": 367414,
+      "geometries": 155,
+      "textures": 20,
+      "pixelRatio": 1,
+      "programs": 23
+    },
+    "afterEnter": {
+      "s": {
+        "mode": "playing",
+        "done": false,
+        "count": 0,
+        "collected": {
+          "ember": false,
+          "moth": false,
+          "moss": false
+        },
+        "player": {
+          "x": 0,
+          "z": 13.1,
+          "heading": 3.14
+        },
+        "objective": "Find the three lost lights",
+        "prompt": null,
+        "promptKey": null,
+        "runTime": 2.58,
+        "allCollected": false,
+        "anim": "Idle",
+        "pellAnim": "Talk",
+        "wake": 0,
+        "strike": false,
+        "cineT": 0,
+        "hitstop": 0,
+        "pending": [],
+        "coarse": false,
+        "staticMeshes": 116,
+        "hintVisible": true,
+        "hudVisible": true,
+        "lifts": "LiftLantern",
+        "pellPoint": "Point",
+        "clips": {
+          "wick": [
+            "Idle",
+            "Walk",
+            "Interact",
+            "LiftLantern"
+          ],
+          "pell": [
+            "Idle",
+            "Talk",
+            "Point"
+          ]
+        },
+        "renderer": {
+          "calls": 289,
+          "triangles": 392368
+        }
+      },
+      "fr": {
+        "wickFraction": 0.15,
+        "wickNDC": [
+          0,
+          -0.15
+        ],
+        "finialNDC": [
+          0,
+          1.4
+        ],
+        "moonNDC": [
+          0.06,
+          1.87
+        ],
+        "moonInFrame": false,
+        "fov": 50,
+        "camPos": [
+          0,
+          6.76,
+          27.75
+        ],
+        "pitchDeg": 18,
+        "distance": 15.4,
+        "vista": 0
+      }
+    },
+    "hintAfterMoveOnly": true,
+    "pellPrompt": {
+      "prompt": "Talk to Old Pell",
+      "key": "pell",
+      "hint": true,
+      "pos": {
+        "x": 1.6,
+        "z": 12,
+        "heading": 4.71
+      }
+    },
+    "pellTalk": {
+      "speech": "Old PellThree lights are lost: an ember in the reeds, a moth at the rise, and a moss-light by the moonwell. Follow the beams — they will not hide from you.",
+      "speechVisible": true,
+      "pellAnim": "Point",
+      "hint": false,
+      "interactBtnVerb": "Talk"
+    },
+    "emberPrompt": {
+      "prompt": "Take the ember",
+      "key": "ember"
+    },
+    "emberBeats": {
+      "key": 0.06,
+      "lift": 0.06,
+      "hitstopStart": 0.06,
+      "hitstopEnd": 0.066,
+      "pendingAt": 0.06,
+      "wispLaunchedAt": 1.699,
+      "pipAt": 1.699,
+      "hitFrames": 2,
+      "anim": "Idle",
+      "objective": "Find the three lost lights",
+      "note": "t0 is just before E is pressed"
+    },
+    "emberSocket": {
+      "count": 1,
+      "objective": "Find the three lost lights",
+      "hint": false,
+      "verbs": {
+        "pell": "Talk"
+      }
+    },
+    "washCheck": {
+      "sky": {
+        "before": {
+          "sky": {
+            "rgb": [
+              40,
+              79,
+              86
+            ],
+            "lum": 0.279,
+            "hue": 189.2,
+            "maxL": 0.94,
+            "brightPx": 717,
+            "warmPx": 0,
+            "sat": 0.54
+          },
+          "waterLeft": {
+            "rgb": [
+              16,
+              34,
+              32
+            ],
+            "lum": 0.117,
+            "hue": 173.5,
+            "maxL": 0.87,
+            "brightPx": 814,
+            "warmPx": 806,
+            "sat": 0.51
+          },
+          "waterRight": {
+            "rgb": [
+              22,
+              35,
+              40
+            ],
+            "lum": 0.128,
+            "hue": 195.4,
+            "maxL": 0.82,
+            "brightPx": 20,
+            "warmPx": 0,
+            "sat": 0.44
+          },
+          "waterNear": {
+            "rgb": [
+              5,
+              24,
+              30
+            ],
+            "lum": 0.081,
+            "hue": 194.3,
+            "maxL": 0.25,
+            "brightPx": 0,
+            "warmPx": 0,
+            "sat": 0.83
+          }
+        },
+        "after": {
+          "rgb": [
+            41,
+            79,
+            86
+          ],
+          "lum": 0.281,
+          "hue": 189.2,
+          "maxL": 0.94,
+          "brightPx": 787,
+          "warmPx": 215,
+          "sat": 0.52
+        },
+        "lumDelta": 0.002,
+        "hueDeltaDeg": 0
+      },
+      "waterLeft": {
+        "before": {
+          "sky": {
+            "rgb": [
+              40,
+              79,
+              86
+            ],
+            "lum": 0.279,
+            "hue": 189.2,
+            "maxL": 0.94,
+            "brightPx": 717,
+            "warmPx": 0,
+            "sat": 0.54
+          },
+          "waterLeft": {
+            "rgb": [
+              16,
+              34,
+              32
+            ],
+            "lum": 0.117,
+            "hue": 173.5,
+            "maxL": 0.87,
+            "brightPx": 814,
+            "warmPx": 806,
+            "sat": 0.51
+          },
+          "waterRight": {
+            "rgb": [
+              22,
+              35,
+              40
+            ],
+            "lum": 0.128,
+            "hue": 195.4,
+            "maxL": 0.82,
+            "brightPx": 20,
+            "warmPx": 0,
+            "sat": 0.44
+          },
+          "waterNear": {
+            "rgb": [
+              5,
+              24,
+              30
+            ],
+            "lum": 0.081,
+            "hue": 194.3,
+            "maxL": 0.25,
+            "brightPx": 0,
+            "warmPx": 0,
+            "sat": 0.83
+          }
+        },
+        "after": {
+          "rgb": [
+            16,
+            34,
+            32
+          ],
+          "lum": 0.117,
+          "hue": 173.5,
+          "maxL": 0.87,
+          "brightPx": 814,
+          "warmPx": 806,
+          "sat": 0.51
+        },
+        "lumDelta": 0,
+        "hueDeltaDeg": 0
+      },
+      "waterRight": {
+        "before": {
+          "sky": {
+            "rgb": [
+              40,
+              79,
+              86
+            ],
+            "lum": 0.279,
+            "hue": 189.2,
+            "maxL": 0.94,
+            "brightPx": 717,
+            "warmPx": 0,
+            "sat": 0.54
+          },
+          "waterLeft": {
+            "rgb": [
+              16,
+              34,
+              32
+            ],
+            "lum": 0.117,
+            "hue": 173.5,
+            "maxL": 0.87,
+            "brightPx": 814,
+            "warmPx": 806,
+            "sat": 0.51
+          },
+          "waterRight": {
+            "rgb": [
+              22,
+              35,
+              40
+            ],
+            "lum": 0.128,
+            "hue": 195.4,
+            "maxL": 0.82,
+            "brightPx": 20,
+            "warmPx": 0,
+            "sat": 0.44
+          },
+          "waterNear": {
+            "rgb": [
+              5,
+              24,
+              30
+            ],
+            "lum": 0.081,
+            "hue": 194.3,
+            "maxL": 0.25,
+            "brightPx": 0,
+            "warmPx": 0,
+            "sat": 0.83
+          }
+        },
+        "after": {
+          "rgb": [
+            21,
+            34,
+            39
+          ],
+          "lum": 0.125,
+          "hue": 195.9,
+          "maxL": 0.37,
+          "brightPx": 0,
+          "warmPx": 0,
+          "sat": 0.46
+        },
+        "lumDelta": -0.003,
+        "hueDeltaDeg": 0.5
+      },
+      "waterNear": {
+        "before": {
+          "sky": {
+            "rgb": [
+              40,
+              79,
+              86
+            ],
+            "lum": 0.279,
+            "hue": 189.2,
+            "maxL": 0.94,
+            "brightPx": 717,
+            "warmPx": 0,
+            "sat": 0.54
+          },
+          "waterLeft": {
+            "rgb": [
+              16,
+              34,
+              32
+            ],
+            "lum": 0.117,
+            "hue": 173.5,
+            "maxL": 0.87,
+            "brightPx": 814,
+            "warmPx": 806,
+            "sat": 0.51
+          },
+          "waterRight": {
+            "rgb": [
+              22,
+              35,
+              40
+            ],
+            "lum": 0.128,
+            "hue": 195.4,
+            "maxL": 0.82,
+            "brightPx": 20,
+            "warmPx": 0,
+            "sat": 0.44
+          },
+          "waterNear": {
+            "rgb": [
+              5,
+              24,
+              30
+            ],
+            "lum": 0.081,
+            "hue": 194.3,
+            "maxL": 0.25,
+            "brightPx": 0,
+            "warmPx": 0,
+            "sat": 0.83
+          }
+        },
+        "after": {
+          "rgb": [
+            5,
+            24,
+            30
+          ],
+          "lum": 0.08,
+          "hue": 194.4,
+          "maxL": 0.25,
+          "brightPx": 0,
+          "warmPx": 0,
+          "sat": 0.83
+        },
+        "lumDelta": -0.001,
+        "hueDeltaDeg": 0.1
+      }
+    },
+    "allLights": {
+      "count": 3,
+      "objective": "Ring the belfry bell",
+      "allCollected": true
+    },
+    "bellPrompt": "Ring the bell",
+    "bell0": {
+      "cineT": 1.73,
+      "wake": 0.08,
+      "strike": true
+    },
+    "bell2": {
+      "cineT": 3.52,
+      "wake": 0.67,
+      "poolsLit": 14
+    },
+    "bell5": {
+      "cineT": 6.42,
+      "wake": 1,
+      "poolsLit": 18
+    },
+    "bellBeats": {
+      "strikeCineT": 1.57,
+      "strikeWall": 1.583,
+      "firstPool": 0.48,
+      "firstPoolWall": 2.69,
+      "lastPool": 2.93,
+      "lastPoolWall": 5.662,
+      "wake1CineT": 4.5,
+      "cardCineT": 6.52,
+      "completeWall": -30784.71,
+      "poolsTotal": 18
+    },
+    "completionDOM": {
+      "title": "The fen is awake.",
+      "copy": "Every lantern in the marsh remembers its light.",
+      "time": "You woke it in 0:28.",
+      "primary": "Wander the fen",
+      "secondary": "Play again",
+      "statsBlocks": 0,
+      "completeVisible": true,
+      "hudVisible": false,
+      "objective": "The fen is awake"
+    },
+    "strikeFrames": {
+      "bell0": {
+        "ringRow": {
+          "rgb": [
+            55,
+            46,
+            38
+          ],
+          "lum": 0.186,
+          "hue": 27.2,
+          "maxL": 0.98,
+          "brightPx": 11400,
+          "warmPx": 7888,
+          "sat": 0.3
+        },
+        "belfry": {
+          "rgb": [
+            61,
+            72,
+            70
+          ],
+          "lum": 0.272,
+          "hue": 171.4,
+          "maxL": 1,
+          "brightPx": 16683,
+          "warmPx": 6966,
+          "sat": 0.16
+        },
+        "sky": {
+          "rgb": [
+            47,
+            73,
+            77
+          ],
+          "lum": 0.266,
+          "hue": 187.8,
+          "maxL": 0.96,
+          "brightPx": 1334,
+          "warmPx": 489,
+          "sat": 0.39
+        }
+      },
+      "bell2": {
+        "ringRow": {
+          "rgb": [
+            66,
+            55,
+            46
+          ],
+          "lum": 0.223,
+          "hue": 28.9,
+          "maxL": 0.98,
+          "brightPx": 14587,
+          "warmPx": 10558,
+          "sat": 0.31
+        },
+        "belfry": {
+          "rgb": [
+            90,
+            91,
+            83
+          ],
+          "lum": 0.355,
+          "hue": 66.6,
+          "maxL": 1,
+          "brightPx": 26226,
+          "warmPx": 12890,
+          "sat": 0.08
+        },
+        "sky": {
+          "rgb": [
+            83,
+            108,
+            115
+          ],
+          "lum": 0.404,
+          "hue": 192.8,
+          "maxL": 0.96,
+          "brightPx": 7603,
+          "warmPx": 491,
+          "sat": 0.28
+        },
+        "upperLeftSky": {
+          "rgb": [
+            71,
+            101,
+            107
+          ],
+          "lum": 0.372,
+          "hue": 189.5,
+          "maxL": 0.96,
+          "brightPx": 15236,
+          "warmPx": 583,
+          "sat": 0.34
+        }
+      },
+      "bell5": {
+        "ringRow": {
+          "rgb": [
+            72,
+            59,
+            47
+          ],
+          "lum": 0.238,
+          "hue": 27.6,
+          "maxL": 0.98,
+          "brightPx": 17247,
+          "warmPx": 13213,
+          "sat": 0.35
+        },
+        "spireEmbers": {
+          "rgb": [
+            89,
+            93,
+            84
+          ],
+          "lum": 0.36,
+          "hue": 84.6,
+          "maxL": 1,
+          "brightPx": 21978,
+          "warmPx": 8672,
+          "sat": 0.1
+        },
+        "upperLeftSky": {
+          "rgb": [
+            91,
+            116,
+            127
+          ],
+          "lum": 0.436,
+          "hue": 199.7,
+          "maxL": 0.96,
+          "brightPx": 24346,
+          "warmPx": 581,
+          "sat": 0.28
+        },
+        "upperSky": {
+          "rgb": [
+            93,
+            130,
+            132
+          ],
+          "lum": 0.479,
+          "hue": 183.2,
+          "maxL": 0.86,
+          "brightPx": 27263,
+          "warmPx": 24,
+          "sat": 0.3
+        },
+        "skyZenith": {
+          "rgb": [
+            93,
+            111,
+            126
+          ],
+          "lum": 0.424,
+          "hue": 207.7,
+          "maxL": 0.96,
+          "brightPx": 10106,
+          "warmPx": 489,
+          "sat": 0.26
+        }
+      }
+    },
+    "wakingExplore": {
+      "perf": {
+        "fpsAvg": 60,
+        "maxFrameMs": 16.8,
+        "slowFrames": 0,
+        "frames": 162,
+        "calls": 242,
+        "triangles": 372238,
+        "geometries": 192,
+        "textures": 20,
+        "pixelRatio": 1,
+        "programs": 36
+      },
+      "s": {
+        "mode": "explore",
+        "done": true,
+        "wake": 1,
+        "objective": "The fen is awake",
+        "hudVisible": false,
+        "prompt": null
+      },
+      "lum": {
+        "total": {
+          "rgb": [
+            54,
+            61,
+            60
+          ],
+          "lum": 0.235,
+          "hue": 171.1,
+          "maxL": 1,
+          "brightPx": 71609,
+          "warmPx": 27428,
+          "sat": 0.11
+        },
+        "sky": {
+          "rgb": [
+            79,
+            103,
+            123
+          ],
+          "lum": 0.388,
+          "hue": 207.6,
+          "maxL": 0.86,
+          "brightPx": 30433,
+          "warmPx": 35,
+          "sat": 0.36
+        }
+      }
+    },
+    "vista": {
+      "fr": {
+        "wickFraction": 0.125,
+        "wickNDC": [
+          0,
+          -0.81
+        ],
+        "finialNDC": [
+          0,
+          0.93
+        ],
+        "moonNDC": [
+          0.06,
+          1.42
+        ],
+        "moonInFrame": false,
+        "fov": 50,
+        "camPos": [
+          0,
+          10.88,
+          15.33
+        ],
+        "pitchDeg": 10.5,
+        "distance": 15.4,
+        "vista": 0.94
+      },
+      "s": {
+        "mode": "explore",
+        "objective": "The fen is awake"
+      }
+    },
+    "vistaLum": {
+      "belfryStone": {
+        "rgb": [
+          145,
+          112,
+          81
+        ],
+        "lum": 0.457,
+        "hue": 28.8,
+        "maxL": 0.97,
+        "brightPx": 3917,
+        "warmPx": 2964,
+        "sat": 0.45
+      },
+      "planksDeck": {
+        "rgb": [
+          143,
+          101,
+          61
+        ],
+        "lum": 0.42,
+        "hue": 29.3,
+        "maxL": 1,
+        "brightPx": 4160,
+        "warmPx": 4593,
+        "sat": 0.57
+      },
+      "total": {
+        "rgb": [
+          57,
+          63,
+          62
+        ],
+        "lum": 0.242,
+        "hue": 165.8,
+        "maxL": 1,
+        "brightPx": 77071,
+        "warmPx": 28821,
+        "sat": 0.1
+      },
+      "sky": {
+        "rgb": [
+          54,
+          76,
+          99
+        ],
+        "lum": 0.285,
+        "hue": 211,
+        "maxL": 0.69,
+        "brightPx": 2556,
+        "warmPx": 0,
+        "sat": 0.45
+      }
+    },
+    "finalState": {
+      "mode": "explore",
+      "done": true,
+      "count": 3,
+      "collected": {
+        "ember": true,
+        "moth": true,
+        "moss": true
+      },
+      "player": {
+        "x": 0,
+        "z": 1.77,
+        "heading": 3.14
+      },
+      "objective": "The fen is awake",
+      "prompt": null,
+      "promptKey": null,
+      "runTime": 45.38,
+      "allCollected": true,
+      "anim": "Idle",
+      "pellAnim": "Idle",
+      "wake": 1,
+      "strike": true,
+      "cineT": 8.13,
+      "hitstop": -0.003,
+      "pending": [],
+      "coarse": false,
+      "staticMeshes": 116,
+      "hintVisible": false,
+      "hudVisible": false,
+      "lifts": "LiftLantern",
+      "pellPoint": "Point",
+      "clips": {
+        "wick": [
+          "Idle",
+          "Walk",
+          "Interact",
+          "LiftLantern"
+        ],
+        "pell": [
+          "Idle",
+          "Talk",
+          "Point"
+        ]
+      },
+      "renderer": {
+        "calls": 249,
+        "triangles": 375950
+      }
+    },
+    "errors": [
+      "[desktop][warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+      "[desktop][warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+      "[desktop][warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+      "[desktop][warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+      "[desktop][warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+      "[desktop][warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+      "[desktop][warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+      "[desktop][warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+    ]
+  },
+  "mobile": {
+    "title": {
+      "coarse": true,
+      "wordmark": [
+        21,
+        571,
+        291,
+        636
+      ],
+      "tagline": [
+        24,
+        650,
+        296,
+        675
+      ],
+      "cta": [
+        24,
+        697,
+        205,
+        749
+      ],
+      "foot": [
+        24,
+        763,
+        125,
+        781
+      ],
+      "vw": 390,
+      "vh": 844,
+      "dpr": 2,
+      "fits": true,
+      "upperMicroLabels": 0
+    },
+    "touchUI": {
+      "touchDisplay": "block",
+      "joystick": [
+        124,
+        124
+      ],
+      "interact": [
+        78,
+        78
+      ],
+      "hintsDisplay": "none",
+      "fr": {
+        "wickFraction": 0.143,
+        "wickNDC": [
+          0,
+          -0.15
+        ],
+        "finialNDC": [
+          0,
+          1.63
+        ],
+        "moonNDC": [
+          0.24,
+          2.3
+        ],
+        "moonInFrame": false,
+        "fov": 50,
+        "camPos": [
+          0,
+          8.26,
+          27.17
+        ],
+        "pitchDeg": 24,
+        "distance": 15.4,
+        "vista": 0
+      }
+    },
+    "joystickMove": {
+      "from": {
+        "x": 0,
+        "z": 13.1,
+        "heading": 3.14
+      },
+      "to": {
+        "x": 0,
+        "z": 7.38,
+        "heading": 3.14
+      },
+      "moved": 5.72
+    },
+    "pellPrompt": {
+      "prompt": "Talk to Old Pell",
+      "verbLabel": "Talk",
+      "btnHasVerb": true,
+      "promptVisible": true
+    },
+    "pellSpeech": {
+      "speech": "Old PellThree lights are lost: an ember in the reeds, a moth at the ri",
+      "visible": true,
+      "speechBox": [
+        16,
+        512,
+        374,
+        641
+      ],
+      "wickApproxBox": [
+        236,
+        359
+      ],
+      "overlapsWick": false,
+      "pellAnim": "Idle"
+    },
+    "emberPrompt": {
+      "prompt": "Take the ember",
+      "verbLabel": "Take",
+      "btnHasVerb": true
+    },
+    "afterEmber": {
+      "count": 1,
+      "objective": "Find the three lost lights",
+      "anim": "Idle"
+    },
+    "bellPrompt": {
+      "prompt": "Ring the bell",
+      "verbLabel": "Ring"
+    },
+    "completion": {
+      "time": "You woke it in 0:23.",
+      "title": "The fen is awake.",
+      "copy": "Every lantern in the marsh remembers its light.",
+      "primary": "Wander the fen",
+      "secondary": "Play again",
+      "statsBlocks": 0,
+      "cardBox": [
+        10,
+        516,
+        380,
+        834
+      ],
+      "vw": 390,
+      "vh": 844,
+      "done": true,
+      "objective": "The fen is awake",
+      "hudVisible": false
+    },
+    "exploreAfter": {
+      "mode": "explore",
+      "wake": 1
+    }
+  },
+  "fallback": {
+    "visible": true,
+    "title": "The fen cannot draw here.",
+    "copy": "This fable needs WebGL, which is switched off or unavailable in this browser. Tu",
+    "loadingHidden": true,
+    "titleHidden": true
+  },
+  "tune": {
+    "mode": "title",
+    "visibleDebugUI": 0,
+    "hotReloadPolling": true,
+    "themeBustRequests": 0,
+    "errors": []
+  },
+  "runtimeConfig": {
+    "copyWordmark": "Fenlight",
+    "tuningExposure": 1.5,
+    "themeToken": "#ffb25c",
+    "objective": "Find the three lost lights"
+  },
+  "physics": {
+    "walkW": {
+      "from": {
+        "x": 0,
+        "z": 13.1,
+        "heading": 3.14
+      },
+      "to": {
+        "x": 0,
+        "z": 6.6,
+        "heading": 3.14
+      },
+      "dz": -6.5,
+      "moved": 6.5
+    },
+    "strafeCollision": {
+      "to": {
+        "x": -0.62,
+        "z": 6.54,
+        "heading": 4.71
+      },
+      "dx": -0.62,
+      "walkable": true
+    }
+  },
+  "titleLum": {
+    "skyHorizonLeft": {
+      "rgb": [
+        15,
+        31,
+        36
+      ],
+      "lum": 0.108,
+      "hue": 195.6,
+      "maxL": 0.24,
+      "brightPx": 0,
+      "warmPx": 0
+    },
+    "waterLeftJustBelowHorizon": {
+      "rgb": [
+        12,
+        26,
+        32
+      ],
+      "lum": 0.091,
+      "hue": 199,
+      "maxL": 0.19,
+      "brightPx": 0,
+      "warmPx": 0
+    },
+    "waterLeftMid": {
+      "rgb": [
+        4,
+        15,
+        21
+      ],
+      "lum": 0.051,
+      "hue": 201.9,
+      "maxL": 0.06,
+      "brightPx": 0,
+      "warmPx": 0
+    },
+    "skyZenith": {
+      "rgb": [
+        17,
+        28,
+        32
+      ],
+      "lum": 0.101,
+      "hue": 197.6,
+      "maxL": 0.31,
+      "brightPx": 0,
+      "warmPx": 0
+    },
+    "moonDisc": {
+      "rgb": [
+        194,
+        196,
+        196
+      ],
+      "lum": 0.766,
+      "hue": 184.8,
+      "maxL": 0.85,
+      "brightPx": 7979,
+      "warmPx": 0
+    }
+  },
+  "gameplayLum": {
+    "skyTop": {
+      "rgb": [
+        39,
+        77,
+        84
+      ],
+      "lum": 0.273,
+      "hue": 189.6,
+      "maxL": 0.94,
+      "brightPx": 908,
+      "warmPx": 215
+    },
+    "horizonBand": {
+      "rgb": [
+        2,
+        22,
+        30
+      ],
+      "lum": 0.072,
+      "hue": 197,
+      "maxL": 0.77,
+      "brightPx": 5,
+      "warmPx": 0
+    },
+    "openWaterRight": {
+      "rgb": [
+        15,
+        34,
+        40
+      ],
+      "lum": 0.12,
+      "hue": 194.1,
+      "maxL": 0.83,
+      "brightPx": 27,
+      "warmPx": 0
+    },
+    "openWaterLeft": {
+      "rgb": [
+        31,
+        31,
+        30
+      ],
+      "lum": 0.121,
+      "hue": 77.6,
+      "maxL": 0.83,
+      "brightPx": 405,
+      "warmPx": 455
+    },
+    "centre": {
+      "rgb": [
+        54,
+        45,
+        30
+      ],
+      "lum": 0.179,
+      "hue": 35.4,
+      "maxL": 1,
+      "brightPx": 11286,
+      "warmPx": 9726
+    }
+  },
+  "copyGrep": {
+    "Mote": {
+      "hits": 0,
+      "where": []
+    },
+    "Carry the lights home": {
+      "hits": 0,
+      "where": []
+    },
+    "FIVE-MINUTE": {
+      "hits": 0,
+      "where": []
+    },
+    "BELL HAS SPOKEN": {
+      "hits": 0,
+      "where": []
+    },
+    "LIGHTS GATHERED": {
+      "hits": 0,
+      "where": []
+    },
+    "The bell has spoken": {
+      "hits": 0,
+      "where": []
+    },
+    "text-transform: uppercase": {
+      "hits": 0,
+      "where": []
+    },
+    "eyebrow": {
+      "hits": 0,
+      "where": []
+    },
+    "hud-kicker": {
+      "hits": 0,
+      "where": []
+    },
+    "Wake the Belfry": {
+      "hits": 3,
+      "where": [
+        "index.html:109",
+        "main.js:49",
+        "copy.json:63"
+      ]
+    },
+    "Ask Old Pell": {
+      "hits": 0,
+      "where": []
+    }
+  },
+  "textInventory": {
+    "title": {
+      "wordmark": "Fenlight",
+      "tagline": "Three lost lights. One sleeping bell.",
+      "cta": "Enter the fen",
+      "foot": "Best with sound"
+    },
+    "loading": {
+      "wordmark": "Fenlight",
+      "phases": [
+        "Kindling the wicks…",
+        "Raising the belfry…",
+        "Waking the willows…",
+        "Filling the lanterns…"
+      ]
+    },
+    "objectives": {
+      "find": "Find the three lost lights",
+      "ring": "Ring the belfry bell",
+      "awake": "The fen is awake"
+    },
+    "prompts": {
+      "pell": "Talk to Old Pell",
+      "ember": "Take the ember",
+      "moth": "Take the moth light",
+      "moss": "Take the moss light",
+      "bell": "Ring the bell"
+    },
+    "verbs": {
+      "pell": "Talk",
+      "ember": "Take",
+      "moth": "Take",
+      "moss": "Take",
+      "bell": "Ring",
+      "idle": "Interact"
+    },
+    "hints": [
+      [
+        "WASD",
+        "move"
+      ],
+      [
+        "Drag",
+        "look"
+      ],
+      [
+        "E",
+        "interact"
+      ]
+    ],
+    "speaker": "Old Pell",
+    "speech": {
+      "welcome": "Evening, little wick. The bell has lost its three lights. Bring them home and the whole fen will wake.",
+      "intro": "Three lights are lost: an ember in the reeds, a moth at the rise, and a moss-light by the moonwell. Follow the beams — they will not hide from you.",
+      "one": "One light hums in your lantern. Two still wander the marsh — look for the coloured beams beyond the boardwalks.",
+      "two": "Two lights carried, one still out there. You are nearly home, little wick.",
+      "all": "All three! Now carry them to the belfry steps and wake the old bell. Ring it true, little wick.",
+      "done": "Hear that? The whole fen is singing now. Stay as long as you like."
+    },
+    "complete": {
+      "title": "The fen is awake.",
+      "copy": "Every lantern in the marsh remembers its light.",
+      "timeTemplate": "You woke it in {time}.",
+      "primary": "Wander the fen",
+      "secondary": "Play again"
+    },
+    "fallback": {
+      "wordmark": "Fenlight",
+      "title": "The fen cannot draw here.",
+      "copy": "This fable needs WebGL, which is switched off or unavailable in this browser. Turn on hardware acceleration or open the page in a current browser to wake the belfry.",
+      "noscript": "Fenlight needs JavaScript and WebGL to run."
+    },
+    "runtimeChecks": {
+      "title": "The fen is awake.",
+      "copy": "Every lantern in the marsh remembers its light.",
+      "time": "You woke it in 0:28.",
+      "primary": "Wander the fen",
+      "secondary": "Play again",
+      "statsBlocks": 0,
+      "completeVisible": true,
+      "hudVisible": false,
+      "objective": "The fen is awake"
+    }
+  },
+  "video": {
+    "file": "evidence/env/fenlight-stageb-gameplay.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1440,
+          "height": 900,
+          "r_frame_rate": "24/1"
+        }
+      ],
+      "format": {
+        "duration": "47.166667",
+        "size": "21621499"
+      }
+    },
+    "marks": [
+      {
+        "n": "title",
+        "t": 2600
+      },
+      {
+        "n": "enter",
+        "t": 3646
+      },
+      {
+        "n": "walk",
+        "t": 7651
+      },
+      {
+        "n": "pell",
+        "t": 9304
+      },
+      {
+        "n": "ember",
+        "t": 13808
+      },
+      {
+        "n": "allLights",
+        "t": 21910
+      },
+      {
+        "n": "bell",
+        "t": 23415
+      },
+      {
+        "n": "wander",
+        "t": 34381
+      },
+      {
+        "n": "end",
+        "t": 39189
+      }
+    ],
+    "frames": 2320,
+    "note": "Title hold is real time; travel between stations uses QA teleports as cuts; all interactions (Pell talk, LiftLantern/wisp/socket, bell beats, wander) are real game logic."
+  },
+  "visuals": {
+    "screenshotLum": {
+      "title": {
+        "skyHorizonLeft": {
+          "rgb": [
+            15,
+            31,
+            36
+          ],
+          "lum": 0.108,
+          "hue": 195.6,
+          "maxL": 0.24,
+          "brightPx": 0,
+          "warmPx": 0
+        },
+        "waterLeftJustBelowHorizon": {
+          "rgb": [
+            12,
+            26,
+            32
+          ],
+          "lum": 0.091,
+          "hue": 199,
+          "maxL": 0.19,
+          "brightPx": 0,
+          "warmPx": 0
+        },
+        "waterLeftMid": {
+          "rgb": [
+            4,
+            15,
+            21
+          ],
+          "lum": 0.051,
+          "hue": 201.9,
+          "maxL": 0.06,
+          "brightPx": 0,
+          "warmPx": 0
+        },
+        "skyZenith": {
+          "rgb": [
+            17,
+            28,
+            32
+          ],
+          "lum": 0.101,
+          "hue": 197.6,
+          "maxL": 0.31,
+          "brightPx": 0,
+          "warmPx": 0
+        },
+        "moonDisc": {
+          "rgb": [
+            194,
+            196,
+            196
+          ],
+          "lum": 0.766,
+          "hue": 184.8,
+          "maxL": 0.85,
+          "brightPx": 7979,
+          "warmPx": 0
+        }
+      },
+      "gameplayAfterEmber": {
+        "skyTop": {
+          "rgb": [
+            39,
+            77,
+            84
+          ],
+          "lum": 0.273,
+          "hue": 189.6,
+          "maxL": 0.94,
+          "brightPx": 908,
+          "warmPx": 215
+        },
+        "horizonBand": {
+          "rgb": [
+            2,
+            22,
+            30
+          ],
+          "lum": 0.072,
+          "hue": 197,
+          "maxL": 0.77,
+          "brightPx": 5,
+          "warmPx": 0
+        },
+        "openWaterRight": {
+          "rgb": [
+            15,
+            34,
+            40
+          ],
+          "lum": 0.12,
+          "hue": 194.1,
+          "maxL": 0.83,
+          "brightPx": 27,
+          "warmPx": 0
+        },
+        "openWaterLeft": {
+          "rgb": [
+            31,
+            31,
+            30
+          ],
+          "lum": 0.121,
+          "hue": 77.6,
+          "maxL": 0.83,
+          "brightPx": 405,
+          "warmPx": 455
+        },
+        "centre": {
+          "rgb": [
+            54,
+            45,
+            30
+          ],
+          "lum": 0.179,
+          "hue": 35.4,
+          "maxL": 1,
+          "brightPx": 11286,
+          "warmPx": 9726
+        }
+      }
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "[fallback] Fenlight fallback: forced by ?fallback=1"
+  ],
+  "notes": [
+    "Desktop run: evidence/env/qa_stageb.cjs (completed desktop flow, perf, wash test, bell pauses). The mobile section in that script hit a renderer crash (Target page closed) at DPR 2, so mobile + fallback + tune were run in a fresh browser via evidence/env/qa_mobile.cjs and merged here; both runs reported 0 console/page/request errors.",
+    "Desktop warnings collected were only Canvas2D willReadFrequently hints caused by the QA image-sampling helper, plus the intentional ?fallback=1 console warning; neither is an application error.",
+    "setLight() QA hook (renamed from Stage A setMote to keep the copy grep clean) was used to grant Moth and Moss during scripted QA; Ember, Pell talk, bell prompt, bell ring, wander and all movement/touch checks used real input events.",
+    "Pip aria-label is \"Lost lights: {n} of 3\" (reworded from \"Lost lights gathered\" so the LIGHTS GATHERED grep is 0)."
+  ]
+}

@@ -1,0 +1,28 @@
+From 5e8398cc25f5565fc13eba569d743519a36a8d3f Mon Sep 17 00:00:00 2001
+From: Benchmark 06 <benchmark06@local>
+Date: Thu, 17 Dec 2026 19:15:14 +0000
+Subject: [PATCH] Record Fenlight world/character pipeline pilot (Benchmark 06)
+
+---
+ .../2026-12-17-b06-fenlight-character-world-pipeline.md  | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+ create mode 100644 research/2026-12-17-b06-fenlight-character-world-pipeline.md
+
+diff --git a/research/2026-12-17-b06-fenlight-character-world-pipeline.md b/research/2026-12-17-b06-fenlight-character-world-pipeline.md
+new file mode 100644
+index 0000000..77a7627
+--- /dev/null
++++ b/research/2026-12-17-b06-fenlight-character-world-pipeline.md
+@@ -0,0 +1,9 @@
++# Fenlight — Forma world, Blender cast and midnight lighting (Benchmark 06 pilot)
++
++Source: [https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio](https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio) · evidence: `reports/game.html`, `reports/critics.html`, `reports/adoption-c-gaming-production-workflow.html`. Experimental pilot; not production-approved for Salam City; no production files changed.
++
++- **Premise:** original night-marsh fable; Wick (lamplighter) + Old Pell (lantern heron) gather three lights and ring a drowned belfry. 17 Forma assets (53,576 tris), 5 islets, compact loop.
++- **What worked:** merging 19 static GLBs into 116 meshes and shadow limits cut draw calls 1,246 → 275 while holding 60 fps at ~383k tris (targets ≤300 calls met; ≤300k tris missed). Near-black mirror water + moon disc/streak + local additive light columns + rising warm embers replaced bright teal water, screen wash and snow sparks. Character rebuild in Blender delivered Wick 16.5k/17 joints/4 clips (Idle, Walk, Interact, LiftLantern) and Pell 17.9k/17 joints/3 clips (Idle, Talk, Point) with blended weights, foot-plant QA, bone-driven blink, jaw and lofted S-neck.
++- **Blind critics:** Stage A 80.62 (critics split: 86.29 / 74.94) → B 85.56 → C 86.53 (both critics C>B). Shared complaints: distant elevated gameplay camera (Wick only 12–15% frame height at 15.4 m FOV 50), white roof specular streak, no ambient reed/skiff motion, duplicate talk prompt under dialogue/HUD headline behind completion card.
++- **Stage C control edits reusing the pattern:** dimmer willow pods (0.55/0.50→0.35/0.32), weaker water pools (0.62→0.42), moon 1.95→1.75 / halo 0.25→0.18, aurora base 0.14→0.07, beacon 2.4→1.85, Pell progress copy matching wisps, completion title fits one line.
++- **Constraints:** physical mobile and cinematic DPR2 performance are unresolved (mobile cinematic ~50 fps); QA used two hook-granted lights to shorten travel; recording is silent; no human five-minute playtest.
+-- 
+2.54.0 (Apple Git-157)
+

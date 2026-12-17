@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blind critics — Benchmark 06 — Benchmark 06</title>
+<meta name="description" content="Blind critics — Benchmark 06 — Benchmark 06, The Autonomous Creative Studio.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
+<body class="report-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
+<main class="report-wrap" id="main">
+<article class="report-body"><h1>Blind critics — Benchmark 06</h1>
+<p><em>Fresh read-only same-model sessions (DeepSeek V4.1 Flash 1214), one pack only, neutral shuffled labels, no access to mappings/reports; 2 critics per project = 6 sessions. They are <strong>not</strong> independent human experts. Motion/pacing/interaction and technical performance were marked unassessed (<code>null</code>) because packs contained stills/contact sheets, so each weighted mean covers <strong>85%</strong> of nominal weight (craft 30, direction 20, consistency 20, restraint 15).</em></p>
+<p><strong>Protocol.</strong> Pack boards were built from actual stage captures (<code>scripts/build_blind_packs.py</code>, <code>scripts/build_motion_pack.py</code>); labels were shuffled per project and mappings kept outside the packs. Critics wrote JSON + MD to <code>evidence/critics/results/</code>. Motion pack includes different durations/scope (some candidates shorter/silent); critics judged presented craft only. No scores were re-sampled to chase a result.</p>
+<h2>Website</h2>
+<p><strong>Label mapping (hidden from critics):</strong> <code>K</code> = Stage B · <code>M</code> = Stage A · <code>P</code> = Stage C</p>
+<h3><code>CRITIC-WEB-C1</code></h3>
+<table>
+<thead>
+<tr>
+<th>Candidate (hidden stage)</th>
+<th align="right">Craft</th>
+<th align="right">Direction</th>
+<th align="right">Consistency</th>
+<th align="right">Restraint</th>
+<th align="right">Weighted mean</th>
+<th align="right">Coverage</th>
+<th align="right">Rank</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>K (Stage B)</td>
+<td align="right">87</td>
+<td align="right">85</td>
+<td align="right">89</td>
+<td align="right">90</td>
+<td align="right"><strong>87.53</strong></td>
+<td align="right">0.85</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>P (Stage C)</td>
+<td align="right">87</td>
+<td align="right">85</td>
+<td align="right">89</td>
+<td align="right">90</td>
+<td align="right"><strong>87.53</strong></td>
+<td align="right">0.85</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td>M (Stage A)</td>
+<td align="right">86</td>
+<td align="right">86</td>
+<td align="right">80</td>
+<td align="right">81</td>
+<td align="right"><strong>83.71</strong></td>
+<td align="right">0.85</td>
+<td align="right">3</td>
+</tr>
+</tbody></table>
+<p><em>Critic&#39;s ranking:</em> K (Stage B) &gt; P (Stage C) &gt; M (Stage A) · <strong>best K (Stage B)</strong> · confidence: high.</p>
+<blockquote>
+<p>Ship K (or its near-twin P): its editorial system is disciplined, its mobile and fallback states hold up, and every string earns its place. It still lacks a 3D scene with the material richness and narrative legibility of M&#39;s tiled sunset lido, and its zoom view needs real artwork and camera work rather than a pile of low-poly slabs. The tension in the ranking is that K and P are effectively tied—their scores are identical, and K takes first only on a slight edge in copy rhythm and desktop line breaks. M is the more ambitious visual world, but visible mobile overflow, an unresolved fallback view and extra ticker/CTA chrome make it the less finished product.</p>
+</blockquote>
+<h3><code>CRITIC-WEB-C2</code></h3>
+<table>
+<thead>
+<tr>
+<th>Candidate (hidden stage)</th>
+<th align="right">Craft</th>
+<th align="right">Direction</th>
+<th align="right">Consistency</th>
+<th align="right">Restraint</th>
+<th align="right">Weighted mean</th>
+<th align="right">Coverage</th>
+<th align="right">Rank</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>P (Stage C)</td>
+<td align="right">89</td>
+<td align="right">92</td>
+<td align="right">88</td>
+<td align="right">91</td>
+<td align="right"><strong>89.82</strong></td>
+<td align="right">0.85</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>K (Stage B)</td>
+<td align="right">89</td>
+<td align="right">92</td>
+<td align="right">88</td>
+<td align="right">90</td>
+<td align="right"><strong>89.65</strong></td>
+<td align="right">0.85</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td>M (Stage A)</td>
+<td align="right">85</td>
+<td align="right">91</td>
+<td align="right">77</td>
+<td align="right">78</td>
+<td align="right"><strong>83.29</strong></td>
+<td align="right">0.85</td>
+<td align="right">3</td>
+</tr>
+</tbody></table>
+<p><em>Critic&#39;s ranking:</em> P (Stage C) &gt; K (Stage B) &gt; M (Stage A) · <strong>best P (Stage C)</strong> · confidence: medium.</p>
+<blockquote>
+<p>Ship P: it is the cleanest, most consistent realization of the DeepEnd identity, with crisp typography, a well-resolved fallback and no clipping in any presented view. Its paler 3D scene and weak mobile basin framing are the main things still lacking, and it is nearly indistinguishable from K, so the top ranking rests on P&#39;s tighter hero copy. M has the more atmospheric 3D world and bolder cards, but clipped mobile overlay text, an occluding zoom state and a cut-off fallback make it less trustworthy across views. I would only choose M if its 3D richness outweighed those finish defects.</p>
+</blockquote>
+<h3>Website aggregate</h3>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th align="right">Mean weighted</th>
+<th>Per-critic means</th>
+<th>Criteria means (craft / direction / consistency / restraint)</th>
+<th align="right">Spread (max−min)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Stage A</strong></td>
+<td align="right"><strong>83.50</strong></td>
+<td>C1 83.71, C2 83.29</td>
+<td>85.5 / 88.5 / 78.5 / 79.5</td>
+<td align="right">0.42</td>
+</tr>
+<tr>
+<td><strong>Stage B</strong></td>
+<td align="right"><strong>88.59</strong></td>
+<td>C1 87.53, C2 89.65</td>
+<td>88 / 88.5 / 88.5 / 90</td>
+<td align="right">2.12</td>
+</tr>
+<tr>
+<td><strong>Stage C</strong></td>
+<td align="right"><strong>88.67</strong></td>
+<td>C1 87.53, C2 89.82</td>
+<td>88 / 88.5 / 88.5 / 90.5</td>
+<td align="right">2.29</td>
+</tr>
+</tbody></table>
+<p><strong>Aggregate winner: Stage C (88.67).</strong></p>
+<h2>Game</h2>
+<p><strong>Label mapping (hidden from critics):</strong> <code>T</code> = Stage A · <code>V</code> = Stage C · <code>W</code> = Stage B</p>
+<h3><code>CRITIC-GAME-C1</code></h3>
+<table>
+<thead>
+<tr>
+<th>Candidate (hidden stage)</th>
+<th align="right">Craft</th>
+<th align="right">Direction</th>
+<th align="right">Consistency</th>
+<th align="right">Restraint</th>
+<th align="right">Weighted mean</th>
+<th align="right">Coverage</th>
+<th align="right">Rank</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T (Stage A)</td>
+<td align="right">88</td>
+<td align="right">89</td>
+<td align="right">85</td>
+<td align="right">81</td>
+<td align="right"><strong>86.29</strong></td>
+<td align="right">0.85</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>V (Stage C)</td>
+<td align="right">85</td>
+<td align="right">84</td>
+<td align="right">88</td>
+<td align="right">86</td>
+<td align="right"><strong>85.65</strong></td>
+<td align="right">0.85</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td>W (Stage B)</td>
+<td align="right">84</td>
+<td align="right">84</td>
+<td align="right">86</td>
+<td align="right">83</td>
+<td align="right"><strong>84.29</strong></td>
+<td align="right">0.85</td>
+<td align="right">3</td>
+</tr>
+</tbody></table>
+<p><em>Critic&#39;s ranking:</em> T (Stage A) &gt; V (Stage C) &gt; W (Stage B) · <strong>best T (Stage A)</strong> · confidence: medium.</p>
+<blockquote>
+<p>Ship T: it turns the Fenlight premise into the most authored, dimensional world, with a true ground-level third-person view, the richest cast and the strongest storybook voice. V is the cleaner, more restrained diorama and holds its finish slightly better across every panel, so the gap is narrow. T still needs a responsive mobile title (clipped wordmark and stray touch disc), tamer bloom in lantern-dense views and less microcopy. V and W are near-duplicates; V edges W on its cleaner one-line completion card, while W&#39;s slight exposure lift does not offset the orphaned heading. Motion and performance are unassessed, so treat this order as provisional.</p>
+</blockquote>
+<h3><code>CRITIC-GAME-C2</code></h3>
+<table>
+<thead>
+<tr>
+<th>Candidate (hidden stage)</th>
+<th align="right">Craft</th>
+<th align="right">Direction</th>
+<th align="right">Consistency</th>
+<th align="right">Restraint</th>
+<th align="right">Weighted mean</th>
+<th align="right">Coverage</th>
+<th align="right">Rank</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>V (Stage C)</td>
+<td align="right">87</td>
+<td align="right">88</td>
+<td align="right">87</td>
+<td align="right">88</td>
+<td align="right"><strong>87.41</strong></td>
+<td align="right">0.85</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>W (Stage B)</td>
+<td align="right">86</td>
+<td align="right">88</td>
+<td align="right">86</td>
+<td align="right">88</td>
+<td align="right"><strong>86.82</strong></td>
+<td align="right">0.85</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td>T (Stage A)</td>
+<td align="right">74</td>
+<td align="right">84</td>
+<td align="right">68</td>
+<td align="right">74</td>
+<td align="right"><strong>74.94</strong></td>
+<td align="right">0.85</td>
+<td align="right">3</td>
+</tr>
+</tbody></table>
+<p><em>Critic&#39;s ranking:</em> V (Stage C) &gt; W (Stage B) &gt; T (Stage A) · <strong>best V (Stage C)</strong> · confidence: medium.</p>
+<blockquote>
+<p>I would ship V: it sustains the strongest lighting, composition, character rendering and mobile fit across the pack, and its single-line completion card avoids W&#39;s awkward wrap. V still needs a closer third-person gameplay camera that gives the playable character and Old Pell the presence and material richness they have in their studio renders, plus a cleanup of the white specular streaks on the belfry roof. The main tension is that T&#39;s closer ground-level framing is more legible as character-led exploration, while V and W rely on distant overview shots where the characters nearly disappear. V and W are otherwise nearly identical, so their ordering turns on the desktop completion-card line break.</p>
+</blockquote>
+<h3>Game aggregate</h3>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th align="right">Mean weighted</th>
+<th>Per-critic means</th>
+<th>Criteria means (craft / direction / consistency / restraint)</th>
+<th align="right">Spread (max−min)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Stage A</strong></td>
+<td align="right"><strong>80.62</strong></td>
+<td>C1 86.29, C2 74.94</td>
+<td>81 / 86.5 / 76.5 / 77.5</td>
+<td align="right">11.35</td>
+</tr>
+<tr>
+<td><strong>Stage B</strong></td>
+<td align="right"><strong>85.56</strong></td>
+<td>C1 84.29, C2 86.82</td>
+<td>85 / 86 / 86 / 85.5</td>
+<td align="right">2.53</td>
+</tr>
+<tr>
+<td><strong>Stage C</strong></td>
+<td align="right"><strong>86.53</strong></td>
+<td>C1 85.65, C2 87.41</td>
+<td>86 / 86 / 87.5 / 87</td>
+<td align="right">1.76</td>
+</tr>
+</tbody></table>
+<p><strong>Aggregate winner: Stage C (86.53).</strong></p>
+<h2>Motion</h2>
+<p><strong>Label mapping (hidden from critics):</strong> <code>D</code> = Stage A · <code>F</code> = Stage B · <code>H</code> = Stage C</p>
+<h3><code>CRITIC-MOTION-C3</code></h3>
+<table>
+<thead>
+<tr>
+<th>Candidate (hidden stage)</th>
+<th align="right">Craft</th>
+<th align="right">Direction</th>
+<th align="right">Consistency</th>
+<th align="right">Restraint</th>
+<th align="right">Weighted mean</th>
+<th align="right">Coverage</th>
+<th align="right">Rank</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>F (Stage B)</td>
+<td align="right">89</td>
+<td align="right">89</td>
+<td align="right">88</td>
+<td align="right">91</td>
+<td align="right"><strong>89.12</strong></td>
+<td align="right">0.85</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>H (Stage C)</td>
+<td align="right">89</td>
+<td align="right">89</td>
+<td align="right">87</td>
+<td align="right">91</td>
+<td align="right"><strong>88.88</strong></td>
+<td align="right">0.85</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td>D (Stage A)</td>
+<td align="right">79</td>
+<td align="right">86</td>
+<td align="right">72</td>
+<td align="right">76</td>
+<td align="right"><strong>78.47</strong></td>
+<td align="right">0.85</td>
+<td align="right">3</td>
+</tr>
+</tbody></table>
+<p><em>Critic&#39;s ranking:</em> F (Stage B) &gt; H (Stage C) &gt; D (Stage A) · <strong>best F (Stage B)</strong> · confidence: high.</p>
+<blockquote>
+<p>Ship F. Its fluted glass, condensation, knurled gold cap, refractive caustic light and disciplined blue-hour/eclipse palette deliver the most convincing premium product world, and that quality holds across hero frames, material shots and key visuals. It still lacks fully believable liquid-surface behaviour in the concentric-ring macro, a legible label wordmark in backlit and wide shots, and a graphic poster and Flutes crop as resolved as its best renders. The tension is that D has the more distinctive editorial end card and a stronger ritual narrative, but its plastic materials and crude Prototype B sheet keep it well below; F and H are visually the same work, separated only by the 88% tagline alignment, so that ordering is a tiebreak rather than a meaningful quality gap.</p>
+</blockquote>
+<h3><code>CRITIC-MOTION-C4</code></h3>
+<table>
+<thead>
+<tr>
+<th>Candidate (hidden stage)</th>
+<th align="right">Craft</th>
+<th align="right">Direction</th>
+<th align="right">Consistency</th>
+<th align="right">Restraint</th>
+<th align="right">Weighted mean</th>
+<th align="right">Coverage</th>
+<th align="right">Rank</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>H (Stage C)</td>
+<td align="right">81</td>
+<td align="right">82</td>
+<td align="right">78</td>
+<td align="right">80</td>
+<td align="right"><strong>80.35</strong></td>
+<td align="right">0.85</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>F (Stage B)</td>
+<td align="right">80</td>
+<td align="right">82</td>
+<td align="right">77</td>
+<td align="right">78</td>
+<td align="right"><strong>79.41</strong></td>
+<td align="right">0.85</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td>D (Stage A)</td>
+<td align="right">66</td>
+<td align="right">79</td>
+<td align="right">69</td>
+<td align="right">63</td>
+<td align="right"><strong>69.24</strong></td>
+<td align="right">0.85</td>
+<td align="right">3</td>
+</tr>
+</tbody></table>
+<p><em>Critic&#39;s ranking:</em> H (Stage C) &gt; F (Stage B) &gt; D (Stage A) · <strong>best H (Stage C)</strong> · confidence: medium.</p>
+<blockquote>
+<p>Ship H: it pairs the pack&#39;s strongest art direction (Blue Hour&#39;s ultramarine/gold palette, translucent glass, cap-inlay macro and restrained typography) with the cleanest caption placement, though its edge over F is only one moved line of text. Even H still lacks a fully convincing finish: the 29% hero beat is unresolved, the 54% liquid macro reads synthetic, the Flutes key visual has compositing seams, and the packshot caption still crosses the bottle cap in the product frames. D is the more distinctive, legible and graphically confident identity on its end card and board, but its flat opaque liquid, blown-out sun and over-decorated tableau keep it a clear third. The tension in my ranking is that D has the bolder visual signature while F/H win on execution and restraint; I would ship H and carry D&#39;s end-card typography and label contrast forward.</p>
+</blockquote>
+<h3>Motion aggregate</h3>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th align="right">Mean weighted</th>
+<th>Per-critic means</th>
+<th>Criteria means (craft / direction / consistency / restraint)</th>
+<th align="right">Spread (max−min)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Stage A</strong></td>
+<td align="right"><strong>73.85</strong></td>
+<td>C3 78.47, C4 69.24</td>
+<td>72.5 / 82.5 / 70.5 / 69.5</td>
+<td align="right">9.23</td>
+</tr>
+<tr>
+<td><strong>Stage B</strong></td>
+<td align="right"><strong>84.27</strong></td>
+<td>C3 89.12, C4 79.41</td>
+<td>84.5 / 85.5 / 82.5 / 84.5</td>
+<td align="right">9.71</td>
+</tr>
+<tr>
+<td><strong>Stage C</strong></td>
+<td align="right"><strong>84.61</strong></td>
+<td>C3 88.88, C4 80.35</td>
+<td>85 / 85.5 / 82.5 / 85.5</td>
+<td align="right">8.53</td>
+</tr>
+</tbody></table>
+<p><strong>Aggregate winner: Stage C (84.61).</strong></p>
+<h2>Reading across the six official sessions</h2>
+<ul>
+<li><strong>Website:</strong> Stage A <strong>83.50</strong> → B <strong>88.59</strong> → C <strong>88.67</strong>. Both critics place B/C above A; C edges B on one and ties on the other. The win is consistency and editing; both still name the pale/stylised 3D scene as weak.</li>
+<li><strong>Game:</strong> Stage A <strong>80.62</strong> (86.29 / 74.94) → B <strong>85.56</strong> → C <strong>86.53</strong>. Critics disagree sharply on A; both agree C &gt; B. Shared B/C criticisms: distant elevated cue camera, roof specular streak, residual prompt/HUD duplication.</li>
+<li><strong>Motion:</strong> Stage A <strong>73.85</strong> → B <strong>84.27</strong> → C <strong>84.61</strong>. Both put A last; C3 tilts to B by 0.24, C4 to C by 0.94. Main gain is material craft, blue-hour art direction and restraint; residual warm-share/macro/Flutes/slice issues.</li>
+</ul>
+<h2>Incidents and limits</h2>
+<ol>
+<li><strong>Same-model, not human experts.</strong> All six official sessions are fresh DeepSeek V4.1 Flash 1214 contexts; none is an independent human art director or owner. Motion/pacing/interaction and technical performance were marked <code>null</code>; weighted means cover 0.85.</li>
+<li><strong>Motion pack v1 defect.</strong> The automatic key-visual preview sheet for B/C rendered blank; the first pair of motion critics (<code>CRITIC-MOTION-C1</code>, <code>C2</code>, archived in <code>evidence/critics/archive-pack-bug/</code>) scored that broken collateral. The pack was rebuilt with four real key visuals and two fresh sessions (<code>C3</code>, <code>C4</code>) form the official result. The two archived sessions remain in the usage ledger (25 DeepSeek sessions total; 23 excluding them).</li>
+<li><strong>Motion pack secondary board.</strong> Board <code>02-product-material.jpg</code> for Stage C reused Stage B preview stills for two frames (the 12-frame hero strip and key-visual board were Stage C&#39;s own). Stage C previews were refreshed from the finals after the run. C4&#39;s comment that Stage C&#39;s 02 still shows the tagline at the bottle is explained by this; the hero-strip 88% frame it praised was correct. No score was changed.</li>
+<li><strong>Stills only.</strong> Website/game interaction, 3D feel, frame rate, audio, character animation and film pacing/sound are outside these scores and are covered by QA/performance reports plus the owner&#39;s viewing.</li>
+<li><strong>Spread matters.</strong> Game Stage A spread is 11.35 and motion C3–C4 spread is 8.5–9.7; single critic scores should not be read as stable. C vs B margins on website (0.08) and motion (0.34) are ties for practical purposes.</li>
+</ol>
+</article>
+<aside class="report-aside">
+<p><b>Section</b>Report</p>
+<p><b>Source</b><code>docs/reports/critics.md</code></p>
+<nav aria-label="Reports"><b>Reports</b><a href="index.html">All reports</a><a href="report.html">Final report</a><a href="usage.html">Usage &amp; cost</a><a href="critics.html">Blind critics</a></nav>
+<p style="margin-top:16px"><a href="../index.html" style="border:0;padding:0">← Back to showcase</a></p>
+</aside>
+</main>
+<footer class="site-foot"><span>Benchmark 06 · The Autonomous Creative Studio · fictional projects</span><span><a href="../index.html">Showcase</a> · <a href="../evidence/index.html">Evidence</a> · <a href="index.html">Reports</a></span></footer>
+</body></html>

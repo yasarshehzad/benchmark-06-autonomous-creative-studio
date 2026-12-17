@@ -1,0 +1,78 @@
+{
+  "project": "game",
+  "criteria": ["visual_craftsmanship","art_direction_originality","preservation_consistency","simplicity_restraint","motion_interaction","technical_performance"],
+  "weights": {"visual_craftsmanship":0.30,"art_direction_originality":0.20,"preservation_consistency":0.20,"simplicity_restraint":0.15,"motion_interaction":0.10,"technical_performance":0.05},
+  "candidates": {
+    "T": {
+      "scores": {
+        "visual_craftsmanship": 74,
+        "art_direction_originality": 84,
+        "preservation_consistency": 68,
+        "simplicity_restraint": 74,
+        "motion_interaction": null,
+        "technical_performance": null
+      },
+      "weighted_mean": 74.94,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Distinct marsh-fable identity: the editorial all-caps serif title, 'five-minute marsh fable' framing and teal/amber palette give the hero a storybook mood.",
+        "Characters are individual and readable in concept: the knit-capped lantern-bearer and tall capped crane with lantern staffs have tactile knit, fur and feather detail in the model renders and strong silhouettes.",
+        "The close third-person shots actually frame the playable character and Old Pell at a readable scale, with clear proximity prompts and a stateful objective pill (Wake the Bellfrey, Carry the lights home, The fen is awake); the mobile completion card is a tidy bottom sheet."
+      ],
+      "weaknesses": [
+        "The mobile title breaks: 'FENLIGHT' overflows and is clipped at the right viewport edge, and the helper line still says 'WASD or touch' on a touch screen.",
+        "World rendering is soft and muddy: large blown-out green/white bloom blobs, a hazy red wash in the pickup shot, rough roof silhouettes, and noticeably simpler in-world character models.",
+        "The character renders float on flat navy with no ground contact or shadow, and the waking/completion screenshot is hazier and less resolved than the strongest views.",
+        "Copy and HUD clutter to trim: the tiny 'FENLIGHT' eyebrow inside the HUD pill, the persistent microscopic 'WASD move / DRAG look / E interact' legend, the decorative 'THE BELL HAS SPOKEN' eyebrow, and the longer two-line tagline."
+      ]
+    },
+    "V": {
+      "scores": {
+        "visual_craftsmanship": 87,
+        "art_direction_originality": 88,
+        "preservation_consistency": 87,
+        "simplicity_restraint": 88,
+        "motion_interaction": null,
+        "technical_performance": null
+      },
+      "weighted_mean": 87.41,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "The most complete finish and atmosphere: the moon-and-aurora hero frame and crisp diorama views pair warm lantern/fire pools with cool teal water; the serif title, single-line tagline, one CTA and 'Best with sound' are confident and clean.",
+        "Character renders are a standout: soft studio ground contact and shadow, tactile felt/knit/feather materials, expressive eyes and clean silhouettes for both the lantern-bearer and Old Pell.",
+        "Restrained, coherent HUD and typography across views: a compact objective pill with three state icons, no permanent control microtext, and a well-proportioned single-line completion card. Palette, copy and quality hold cleanly on desktop and mobile."
+      ],
+      "weaknesses": [
+        "In every in-world gameplay view the playable character and Old Pell are tiny and hard to read because the camera sits at a distant elevated diorama angle rather than a close ground-level third-person view, so the character craft does not carry into play.",
+        "Visible lighting/specular artifacts remain: harsh white polygon streaks along the left edge of the belfry roof in the hero, plus flat aurora ribbons.",
+        "Minor UI redundancy: 'Talk to Old Pell' stays visible under the open dialogue card, and the dimmed HUD title behind the completion modal repeats the card headline; the dialogue body is also small and dense at board scale."
+      ]
+    },
+    "W": {
+      "scores": {
+        "visual_craftsmanship": 86,
+        "art_direction_originality": 88,
+        "preservation_consistency": 86,
+        "simplicity_restraint": 88,
+        "motion_interaction": null,
+        "technical_performance": null
+      },
+      "weighted_mean": 86.82,
+      "weight_coverage": 0.85,
+      "strengths": [
+        "Shares V's strong moon-and-aurora marsh mood, crisp warm/cool diorama lighting, cozy storybook serif typography and clean one-CTA hero composition.",
+        "Character renders are equally strong: grounded studio lighting and shadow, rich felt/knit/feather surface detail, expressive faces and clear silhouettes for the playable character and Old Pell.",
+        "HUD and copy stay restrained and coherent: compact objective pill, no permanent control legend, and clean mobile title and completion layouts."
+      ],
+      "weaknesses": [
+        "On the desktop completion card, 'The fen is awake.' wraps awkwardly to 'The fen is / awake.' with an orphaned second line and a taller, less balanced card, while W's own mobile completion keeps the same headline on one line.",
+        "Like V, in-world gameplay shots use a distant elevated diorama camera in which the playable character and Old Pell are barely legible, so the third-person character presence is much weaker than the renders promise.",
+        "The hero still has the harsh white specular streaks on the belfry roof edge, and the UI retains minor redundancy: the 'Talk to Old Pell' prompt sits beneath the open dialogue card while the dimmed HUD title repeats the completion headline. A line break should be fixed rather than adding copy."
+      ]
+    }
+  },
+  "ranking": ["V", "W", "T"],
+  "best": "V",
+  "recommendation": "I would ship V: it sustains the strongest lighting, composition, character rendering and mobile fit across the pack, and its single-line completion card avoids W's awkward wrap. V still needs a closer third-person gameplay camera that gives the playable character and Old Pell the presence and material richness they have in their studio renders, plus a cleanup of the white specular streaks on the belfry roof. The main tension is that T's closer ground-level framing is more legible as character-led exploration, while V and W rely on distant overview shots where the characters nearly disappear. V and W are otherwise nearly identical, so their ordering turns on the desktop completion-card line break.",
+  "confidence": "medium"
+}

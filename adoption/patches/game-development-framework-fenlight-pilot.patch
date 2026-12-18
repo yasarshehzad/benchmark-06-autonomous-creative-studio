@@ -1,28 +1,153 @@
-From 5e8398cc25f5565fc13eba569d743519a36a8d3f Mon Sep 17 00:00:00 2001
+From 5adcc2a8c01d360824cac0723e7223962995c092 Mon Sep 17 00:00:00 2001
 From: Benchmark 06 <benchmark06@local>
-Date: Thu, 17 Dec 2026 19:15:14 +0000
-Subject: [PATCH] Record Fenlight world/character pipeline pilot (Benchmark 06)
+Date: Fri, 18 Dec 2026 01:24:30 +0000
+Subject: [PATCH] docs: replace DeepSeek-primary lines with permanent model
+ allocation policy + Fenlight B06 record
 
+Updates AGENTS, WORKFLOW, README, game-dev-orchestration and bounded-gauntlet-loop for permanent policy (strongest Claude/Gemini primary; GPT/Astra selective review; DeepSeek supplementary only; no fixed percentage; no silent quota downgrade). Adds Fenlight pilot record (80.62 -> 85.56 -> 86.53), quality standards and honest limitations. Open PR only; not merged.
 ---
- .../2026-12-17-b06-fenlight-character-world-pipeline.md  | 9 +++++++++
- 1 file changed, 9 insertions(+)
+ AGENTS.md                                     |  3 ++-
+ CHANGELOG.md                                  |  5 +++++
+ README.md                                     |  4 +++-
+ WORKFLOW.md                                   |  5 ++++-
+ ...7-b06-fenlight-character-world-pipeline.md | 21 +++++++++++++++++++
+ skills/bounded-gauntlet-loop/SKILL.md         |  2 +-
+ skills/game-dev-orchestration/SKILL.md        |  4 +++-
+ 7 files changed, 39 insertions(+), 5 deletions(-)
  create mode 100644 research/2026-12-17-b06-fenlight-character-world-pipeline.md
 
+diff --git a/AGENTS.md b/AGENTS.md
+index 7a0dc81..c1271c5 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -13,4 +13,5 @@
+ - Start every game task at [WORKFLOW.md](WORKFLOW.md) and route through [skills/game-dev-orchestration/SKILL.md](skills/game-dev-orchestration/SKILL.md). Follow its ten stages, project-specific restrictions and acceptance gates; do not skip automated QA or physical-device acceptance before claiming readiness.
+ - Never hide failures or manufacture green: follow [ai-development-playbook/skills/failure-transparency/SKILL.md](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/failure-transparency/SKILL.md). Unrun checks are not passes; fallbacks must be intentional, documented, observable and tested.
+ - Preserve canonical sources: shared policy/QA skills live in `ai-development-playbook`; Forma/Blender/character/asset-optimisation skills live in `3d-asset-production`; do not duplicate conflicting policies in this repo — link them.
+-- No game modifications, main merges, deployments, public exposure, global installs or paid services without explicit owner approval. Primary model for consolidation: DeepSeek V4.1 Flash 1214; never silently substitute.
++- No game modifications, main merges, deployments, public exposure, global installs or paid services without explicit owner approval.
++- **Permanent model allocation policy (owner decision, 18 Dec 2026; supersedes all earlier DeepSeek-primary/fixed-percentage notes):** important, urgent, flagship, commercial and customer-facing game work, orchestration/architecture, creative direction, visual design, complex implementation, critical production decisions and final QA are led by the **strongest suitable available Claude or Gemini primary agent** (with human owner). GPT/Astra may provide selective independent reviews/critical assessments. **DeepSeek V4.1 Flash is a supplementary production resource** — bounded implementation delegated under established direction/architecture, Forma/3D asset production and optimisation, tests/regression, documentation, later-phase support, low-priority side projects. No fixed percentage; never silently downgrade the primary on quota. Canonical: [ai-development-playbook/skills/model-allocation-policy](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/model-allocation-policy/SKILL.md).
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 8033ed1..7c66e36 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,10 @@
+ # Changelog
+ 
++## 2026-12-18 — Permanent model allocation policy + Benchmark 06 game findings
++- AGENTS.md, WORKFLOW.md, README.md, `skills/game-dev-orchestration/SKILL.md` and `skills/bounded-gauntlet-loop/SKILL.md` updated for the owner's permanent policy: strongest suitable **Claude/Gemini** primary leads important/flagship/commercial/customer-facing game work, orchestration, creative direction, design, complex implementation and final QA; GPT/Astra selective independent review; **DeepSeek V4.1 Flash supplementary only** (bounded delegated implementation, Forma/3D assets, tests/regression, docs, later-phase support). No fixed percentage; never silently downgrade on quota. Removed the old "Primary model: DeepSeek V4.1 Flash 1214" lines.
++- Added quality standards line: preserve assets, matched regressions, playable-distance environment detail, atmospheric lighting/animation, batching + measured performance, purposeful typography, technical QA separate from human creative acceptance; AI critic scores are evidence, not proof of exceptional quality.
++- Added [Fenlight B06 pilot record](research/2026-12-17-b06-fenlight-character-world-pipeline.md) with authoritative scores (Stage A 80.62 → B 85.56 → C 86.53; critics split on A; both rank C>B), Forma/Blender/perf findings and remaining limitations (triangle target missed, elevated far camera, roof specular, mobile cinematic ~50 fps, no physical-device/human playtest yet). Prepared as an isolated PR; no merge, no production changes, £0 spend.
++
+ ## 2026-12-17 — Cosy economy research and Astrocade limits (from Salam City)
+ - Added [research/2026-12-17-cosy-economy-design.md](research/2026-12-17-cosy-economy-design.md): growing, orders, shops, community goals and anti-manipulation patterns from Stardew Valley, Animal Crossing: New Horizons, Alba, LEGO City Undercover, Hay Day and A Short Hike. 25 sources, each claim labelled verified, widely reported or hypothesis. Researched, not Validated.
+ - [research/publishing-portals.md](research/publishing-portals.md): Astrocade's documented limits (a 6 MB bundled page, 10 MB uploads, sandbox, 96 px touch targets, bounded saved state), separated from observations and unknowns.
+diff --git a/README.md b/README.md
+index 4ba1f23..dd7b4ab 100644
+--- a/README.md
++++ b/README.md
+@@ -1,5 +1,7 @@
+ # Reusable game engineering
+ 
++> **Permanent model allocation policy (18 Dec 2026):** important/flagship/commercial/customer-facing game work is led by the **strongest suitable Claude or Gemini primary agent**; GPT/Astra may review independently; **DeepSeek V4.1 Flash is supplementary only** (bounded delegated work, extra Forma/3D assets, tests, docs, later-phase support). No fixed percentage; never silently downgrade on quota. [Policy](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/model-allocation-policy/SKILL.md) · [Benchmarks 01–06 consolidated findings](https://github.com/yasarshehzad/ai-development-playbook/blob/main/research/benchmarks-01-06-consolidated-findings.md).
++
+ Private living knowledge base — initial snapshot 2026-12-09. Game engineering, rendering, physics, spatial acceleration, UI/thumbnails, QA, publishing and implementation roadmaps.
+ 
+ ## Start here
+@@ -41,7 +43,7 @@ Private living knowledge base — initial snapshot 2026-12-09. Game engineering,
+ | **Visual quality gates** | [`ai-development-playbook/skills/visual-quality-gate/SKILL.md`](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/visual-quality-gate/SKILL.md) | Any visual change needing matched before/after evidence, blind review and human gate; includes game-rendering addendum |
+ | **Failure transparency** | [`ai-development-playbook/skills/failure-transparency/SKILL.md`](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/failure-transparency/SKILL.md) | Adopted operating QA rule for agent work; underlying research Researched, skill Draft pending pilot. Before claiming tests pass: anti-fake-green audit, explicit fallback/error rules, fault injection |
+ | **Research intake** | [`ai-development-playbook/skills/research-intake/SKILL.md`](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/research-intake/SKILL.md) | Verifying sources, licences, claims; status labels |
+-| **Agent delegation & cost control** | [`agent-delegation`](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/agent-delegation/SKILL.md) · [`cost-control`](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/cost-control/SKILL.md) | Parallel/same-model subagents, isolation, quotas, $0 ceilings |
++| **Model allocation, agent delegation & cost control** | [`model-allocation-policy`](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/model-allocation-policy/SKILL.md) · [`premium-directed-production`](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/premium-directed-production/SKILL.md) · [`agent-delegation`](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/agent-delegation/SKILL.md) · [`cost-control`](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/cost-control/SKILL.md) | Permanent model routing (Claude/Gemini primary, DeepSeek supplementary), premium-directed stages, specialist isolation, quotas, $0 ceilings |
+ | **Asset optimisation (E01 glTF Transform)** | [`3d-asset-production/skills/asset-optimisation/SKILL.md`](https://github.com/yasarshehzad/3d-asset-production/blob/main/skills/asset-optimisation/SKILL.md) | Reducing GLB/texture/LOD size with asset-specific regression checks + masters retained; static env default candidate = glTF Transform Draco; character Meshopt conditional |
+ | **Forma, Blender, characters** | [`3d-asset-production/skills/forma`](https://github.com/yasarshehzad/3d-asset-production/blob/main/skills/forma/SKILL.md) · [`blender`](https://github.com/yasarshehzad/3d-asset-production/blob/main/skills/blender/SKILL.md) · [`character-generation`](https://github.com/yasarshehzad/3d-asset-production/blob/main/skills/character-generation/SKILL.md) · [`stylised-character-production`](https://github.com/yasarshehzad/3d-asset-production/blob/main/skills/stylised-character-production/SKILL.md) · [`error-budgeted-lod`](https://github.com/yasarshehzad/3d-asset-production/blob/main/skills/error-budgeted-lod/SKILL.md) | Original/rebuilt assets; **Forma 0.4.2 mandatory Salam City**; character workflow ledger; no unapproved tool substitution |
+ | **Environment / character QA** | [`environmental-qa`](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/environmental-qa/SKILL.md) · [`character-qa`](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/character-qa/SKILL.md) | In-browser scene checks, planted faults, deformation/coverage QA |
+diff --git a/WORKFLOW.md b/WORKFLOW.md
+index 97b4f5d..70ecb8d 100644
+--- a/WORKFLOW.md
++++ b/WORKFLOW.md
+@@ -3,6 +3,7 @@
+ **Use this file first for any game task.** It routes coding agents through ten stages with explicit inputs, skills, budgets, acceptance gates and rollback. Canonical shared policy lives in [ai-development-playbook](https://github.com/yasarshehzad/ai-development-playbook); canonical asset authoring lives in [3d-asset-production](https://github.com/yasarshehzad/3d-asset-production); this repository owns game engineering, rendering, physics, spatial queries, game UI/thumbnails and game orchestration.
+ 
+ > **Non-negotiable policies**
++> - **Permanent model allocation (18 Dec 2026):** strongest suitable available **Claude/Gemini** primary leads important/flagship/commercial/customer-facing work, orchestration/architecture, creative direction, design, complex implementation and final QA; GPT/Astra selective independent review; **DeepSeek V4.1 Flash supplementary only** (bounded delegated implementation, 3D/Forma assets, tests, docs, later-phase support). No fixed percentage; **never silently downgrade on quota**. Full policy: [ai-development-playbook/skills/model-allocation-policy](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/model-allocation-policy/SKILL.md).
+ > - **Forma 0.4.2 is mandatory** for all new or redesigned **Salam City** production assets. Do not silently substitute procedural primitives, generators or alternative tools; report blockers and seek explicit approval. Lab experiments only otherwise.
+ > - **CC0 asset whitelist** preserved for third-party assets (Kenney, Poly Haven, ambientCG, CGBookcase); verify every asset's licence/provenance; Intelfy/third-party game imagery is reference-only (licensing unverified).
+ > - **Free/local/open-source first**; existing allowances second; **no paid APIs, subscriptions, credits or overages** without explicit approval. Spend for this consolidation: $0.
+@@ -11,6 +12,8 @@
+ > - **Never hide failures or fake green:** surface errors honestly, no mock data substituting for real results, unrun checks are not passes, thresholds are not relaxed to pass (`ai-development-playbook/skills/failure-transparency/SKILL.md`; adopted operating QA rule, underlying research Researched/skill Draft pending pilot).
+ > - **Status labels:** Discovered · Researched · Experimental · Validated · Production-ready · Rejected. Author/vendor claims never become our evidence without reproduction.
+ 
++- **Quality standards (B06 permanent standards):** premium-model-led direction; specialist delegation with named ownership; preserve approved assets/builds; matched visual regressions at native aspect; Forma-first environment assets with detail at playable distances; atmospheric lighting + environmental animation; geometry batching and measured performance; purposeful typography with zero decorative microtext; technical QA separate from creative acceptance; human review of gameplay, animation, motion and sound. **AI critic scores are evidence, not proof of exceptional creative quality.** Full evidence and standards: [ai-development-playbook research/benchmarks-01-06-consolidated-findings.md](https://github.com/yasarshehzad/ai-development-playbook/blob/main/research/benchmarks-01-06-consolidated-findings.md).
++
+ ## Ten stages
+ 
+ | # | Stage | Purpose & key activities | Canonical skills (repo) | Required evidence / gate |
+@@ -62,7 +65,7 @@ Full routing details, delegation rules and examples live in [`skills/game-dev-or
+ 
+ - Benchmarks: [E02](benchmarks/2026-12-15-e02-lantern-lane-postprocessing.md), [E03](benchmarks/2026-12-15-e03-rapier-physics-arena.md), [E04](benchmarks/2026-12-15-e04-three-mesh-bvh.md), [M6 Lantern Lane](benchmarks/2026-12-13-lantern-lane-modular-environment.md), [M6A locomotion](benchmarks/2026-12-13-m6a-locomotion-quality.md), [Open Scenes](benchmarks/2026-12-10-open-scenes-night-laundry.md), [Unbaked](benchmarks/2026-12-10-unbaked-evaluation.md). Use [benchmarks/TEMPLATE.md](benchmarks/TEMPLATE.md); heavy evidence stays on external SSD, not Git.
+ - **Tool versions:** three 0.187.0, postprocessing 6.39.6, @dimforge/rapier3d-compat 0.21.0, three-mesh-bvh 0.10.1, glTF Transform 4.5.1; npm audit 0 in lab deps. Re-verify licences/peer ranges before upgrades.
+-- **Agent budgets:** $0 additional spend; bounded Gauntlet pilot defaults ≤3 rounds / ≤60 min; one heavy local job at a time; monitor RAM/swap/disk/thermal; use free/local or existing allowances only. Primary model for this consolidation: **DeepSeek V4.1 Flash 1214**; never silently substitute.
++- **Agent budgets:** $0 additional spend; bounded Gauntlet pilot defaults ≤3 rounds / ≤60 min; one heavy local job at a time; monitor RAM/swap/disk/thermal; use free/local or existing allowances only. Model allocation follows the permanent policy above (strongest suitable Claude/Gemini primary; DeepSeek supplementary). Record actual provider/model IDs per session; never silently substitute or downgrade on quota.
+ - **No paid generation, deployment or public exposure** in this phase.
+ 
+ ## Implementation briefs (prepared, not executed)
 diff --git a/research/2026-12-17-b06-fenlight-character-world-pipeline.md b/research/2026-12-17-b06-fenlight-character-world-pipeline.md
 new file mode 100644
-index 0000000..77a7627
+index 0000000..76c18d6
 --- /dev/null
 +++ b/research/2026-12-17-b06-fenlight-character-world-pipeline.md
-@@ -0,0 +1,9 @@
+@@ -0,0 +1,21 @@
 +# Fenlight — Forma world, Blender cast and midnight lighting (Benchmark 06 pilot)
 +
-+Source: [https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio](https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio) · evidence: `reports/game.html`, `reports/critics.html`, `reports/adoption-c-gaming-production-workflow.html`. Experimental pilot; not production-approved for Salam City; no production files changed.
++Source: [Benchmark 06 closeout](https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio) · evidence: `reports/game.html`, `reports/critics.html`, `reports/comparison.html`, `adoption/c-gaming-production-workflow.md`. **Lab pilot only; not production-approved for Salam City; no production files changed.**
 +
-+- **Premise:** original night-marsh fable; Wick (lamplighter) + Old Pell (lantern heron) gather three lights and ring a drowned belfry. 17 Forma assets (53,576 tris), 5 islets, compact loop.
-+- **What worked:** merging 19 static GLBs into 116 meshes and shadow limits cut draw calls 1,246 → 275 while holding 60 fps at ~383k tris (targets ≤300 calls met; ≤300k tris missed). Near-black mirror water + moon disc/streak + local additive light columns + rising warm embers replaced bright teal water, screen wash and snow sparks. Character rebuild in Blender delivered Wick 16.5k/17 joints/4 clips (Idle, Walk, Interact, LiftLantern) and Pell 17.9k/17 joints/3 clips (Idle, Talk, Point) with blended weights, foot-plant QA, bone-driven blink, jaw and lofted S-neck.
-+- **Blind critics:** Stage A 80.62 (critics split: 86.29 / 74.94) → B 85.56 → C 86.53 (both critics C>B). Shared complaints: distant elevated gameplay camera (Wick only 12–15% frame height at 15.4 m FOV 50), white roof specular streak, no ambient reed/skiff motion, duplicate talk prompt under dialogue/HUD headline behind completion card.
-+- **Stage C control edits reusing the pattern:** dimmer willow pods (0.55/0.50→0.35/0.32), weaker water pools (0.62→0.42), moon 1.95→1.75 / halo 0.25→0.18, aurora base 0.14→0.07, beacon 2.4→1.85, Pell progress copy matching wisps, completion title fits one line.
-+- **Constraints:** physical mobile and cinematic DPR2 performance are unresolved (mobile cinematic ~50 fps); QA used two hook-granted lights to shorten travel; recording is silent; no human five-minute playtest.
++## Model-allocation context (permanent policy, 18 Dec 2026)
++Benchmark 06 ran under the former experiment allocation: DeepSeek V4.1 Flash 1214 produced all assets/code/QA; verified Claude Opus 5.5 provided Stage B direction and Stage C control-only edits. Under the permanent policy, flagship/commercial/customer-facing game work is led by the strongest suitable **Claude or Gemini primary agent** (concept, art direction, design, architecture, complex implementation, final QA); GPT/Astra may review independently; **DeepSeek V4.1 Flash is supplementary** — bounded delegated implementation under established direction, Forma/3D asset production and optimisation, tests/regression, docs, later-phase support. No fixed percentage; never silently downgrade on quota. Use `ai-development-playbook/skills/premium-directed-production` + `model-allocation-policy`.
++
++## What was tested
++- **Premise:** original night-marsh fable; Wick (lamplighter) and Old Pell (lantern heron) gather three lights (Ember/Moth/Moss) from shrine islets and ring a drowned belfry to wake the fen. Compact five-islet loop.
++- **Stage A:** 17 Forma assets (53,576 tris), Blender Wick 45.1k tris and Old Pell 65.4k, full loop, custom sky/water/fireflies, touch controls, audio; 60 fps but **1,246 draw calls**, pale teal water, pink pickup wash, oversized glowcaps, rigid bead-like cast, uppercase HUD clutter.
++- **Opus Stage B direction:** near-black mirror marsh, one moon disc + halo + streak, local additive light columns (no screen wash), rising warm embers instead of snow, bloom discipline; merge 19 static GLBs → 116 meshes, shadows limited to belfry/cottages/Wick @1024; rebuild cast in Blender; sentence-case functional HUD; exact copy/beat timings; expose `tuning.json`, `theme.css`, `copy.json`.
++- **Measured B:** desktop 60.0 fps, **275 calls** (from 1,246), 383k tris; mobile DPR2 explore 60 fps / 217 calls / 359k tris, gameplay 59 fps / 178 calls / 337k; after pickup 60 fps / 184 calls. **Missed** director targets: ≤300k tris desktop / ≤220k mobile; mobile cinematic 50 fps in later QA; title warm-up 54 fps. Wick 16.5k tris/17 joints/4 clips (Idle, Walk, Interact, LiftLantern; blended weights, eyelid blinks, foot-plant QA); Old Pell 17.9k/17/3 (Idle, Talk, Point; lofted 27-ring S-neck, jaw bone). Recording `fenlight-stageb-gameplay.mp4` 47.2 s, 1440×900, 24 fps, silent.
++- **Opus Stage C control-only edits (6):** willow glow 0.55/0.50→0.35/0.32; water pool strength 0.62→0.42; moon 1.95→1.75, halo 0.25→0.18; pre-waking aurora base 0.14→0.07; beacon glow 2.4→1.85 (no clipping); Pell progress copy matches wisp mechanic; completion title 54 px/card 580 px for single-line heading. Re-captured QA: desktop 60.0 fps / 275 calls / 383k tris; mobile explore 59.3 fps / 217 calls; mobile cinematic 50 fps; 0 console/page errors (QA warnings only).
++- **Blind critics (same-model, 2 sessions, 85% coverage):** Stage A **80.62** (critics split 86.29 / 74.94), Stage B **85.56** (84.29 / 86.82), Stage C **86.53** (85.65 / 87.41). Both official critics ranked C > B; split sharply on A. Shared B/C complaints: elevated distant camera (Wick 12–15% height only at 15.4 m FOV 50), white roof specular streak, talk prompt under open dialogue, dim HUD headline repeating behind completion card. Not human playtest or owner acceptance.
++
++## Transferable rules for games
++1. **Restore/preserve the strongest assets; deepen craft instead of widening scope.** V4→V5 CALA LUME and B06 Fenlight both improved by keeping authored assets and refining lighting/performance, not adding zones.
++2. **Design for playable viewing distance.** A diorama-only hero is not enough; build and stage ground-level/third-person views. B06 launched a follow-up camera/vista improvement, not a finished fix.
++3. **Forma first for architecture/props; Blender scripted exception for cast** (when project rules permit) — verify GLB re-import, joints, clip names/ranges, ground contact, and in-engine scale. Stylised fidelity only; high-fidelity character acting needs primary-led character art + human review.
++4. **Batching and measurement:** merge/instance static geometry, limit shadow casters, cap DPR, sample fixed views; report misses honestly (triangles above target; mobile cinematic 50 fps).
++5. **HUD/copy subtraction is measurable:** remove named clutter strings; sentence-case functional HUD only; grep-verify. AI critic scores and scripted QA are not human acceptance; playtest motion, camera, animation and audio with a person on target devices.
+diff --git a/skills/bounded-gauntlet-loop/SKILL.md b/skills/bounded-gauntlet-loop/SKILL.md
+index 532e2ea..4e54990 100644
+--- a/skills/bounded-gauntlet-loop/SKILL.md
++++ b/skills/bounded-gauntlet-loop/SKILL.md
+@@ -69,7 +69,7 @@ Status: **Researched / Draft** — methodology from the Gauntlet Loop research (
+ 
+ - Methodology and cited case studies are not independently validated; benefits vary by task/model/harness; model self-critique can be biased — separate fresh session and randomized/blind comparison mitigate but do not eliminate bias.
+ - Image critique cannot fully judge motion, physics, feel, latency or mobile thermal behaviour; use video frames, scripted runtime metrics and physical devices.
+-- Current DeepSeek/OpenCode subagent availability may vary; verify real delegation and visual inspection capability before promising a loop.
++- Critic independence is a model/role property: use the strongest suitable available independent model/session permitted by the permanent allocation policy (Claude/Gemini primary for flagship/commercial; GPT/Astra or Opus-level independent review when allowances permit; DeepSeek may be used for supplementary/bounded loops or low-priority work). Same-model self-critique is biased; verify real delegation and visual/video inspection before promising a loop. Never silently downgrade the critic model or claim an independent review that was not run. AI critic scores are evidence, never proof of exceptional quality or a substitute for human playtest.
+ - Capturing/inspecting frames costs tokens/time; bounded budgets may stop before reaching the reference bar — report the remaining gap honestly.
+ 
+ ## Regression tests
+diff --git a/skills/game-dev-orchestration/SKILL.md b/skills/game-dev-orchestration/SKILL.md
+index 4481f9a..85b8088 100644
+--- a/skills/game-dev-orchestration/SKILL.md
++++ b/skills/game-dev-orchestration/SKILL.md
+@@ -60,7 +60,9 @@ Status: **Adopted operating framework** (consolidated 2026-12-16). Guides agents
+ 
+ ### Delegation and model rules
+ 
+-- Primary model for this framework: **DeepSeek V4.1 Flash 1214** (unless owner explicitly switches). Never silently substitute another model; record actual model/harness for each session/subagent.
++- **Follow the permanent model allocation policy (18 Dec 2026):** the strongest suitable available **Claude or Gemini** primary agent leads important, flagship, commercial and customer-facing game work, orchestration/architecture, creative direction, design, complex implementation and final QA. GPT/Astra can provide selective independent review/critical assessment. **DeepSeek V4.1 Flash is supplementary** (bounded delegated implementation under established direction, Forma/3D assets and optimisation, tests/regression, docs, later-phase support, low-priority side projects). No fixed percentage; **never silently downgrade the primary because of quota** — record the limit and ask the owner if quality-critical work is blocked. Canonical policy: [model-allocation-policy](https://github.com/yasarshehzad/ai-development-playbook/blob/main/skills/model-allocation-policy/SKILL.md).
++- **Record actual models/harness** for each session/subagent. Never silently substitute another model or claim unverified model participation. For flagship/commercial work, the primary model owns art direction, critical merges and acceptance recommendation; human owner accepts.
++- **B06 quality reminders:** preserve approved assets and previous builds; match A/B frames at native aspect; keep environment detail valid at playable camera distances (not diorama-only); count text/subtract decorative microtext; separate technical QA (errors, fps, drawers, collision, recordings) from human playtest of gameplay, animation, camera and sound. Same-model AI critics are regression aids, not proof of exceptional quality.
+ - Use subagents only after verifying same-model delegation is available; split by independent directories/files, give each a crisp task, inputs, constraints, output format and no permission to edit shared files concurrently. One fresh independent critic for Gauntlet; no builder summary to critic.
+ - If delegation or visual inspection is unavailable, say so and fall back to a single-agent workflow with explicit human review; never simulate a subagent or review.
+ - Track elapsed time, model/quota usage and spend; $0 additional spend without approval; stop at budget ceilings.
 -- 
 2.54.0 (Apple Git-157)
 

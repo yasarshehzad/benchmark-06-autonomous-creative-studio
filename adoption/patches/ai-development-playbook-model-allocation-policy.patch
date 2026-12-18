@@ -1,0 +1,584 @@
+From 957793739a52ef62d552cc1423f66f73248642cc Mon Sep 17 00:00:00 2001
+From: Benchmark 06 <benchmark06@local>
+Date: Fri, 18 Dec 2026 01:24:29 +0000
+Subject: [PATCH] docs: make permanent model allocation policy canonical + B06
+ closeout
+
+Adds canonical skills/model-allocation-policy (18 Dec 2026: strongest Claude/Gemini primary, GPT/Astra selective review, DeepSeek supplementary only, no fixed percentage, no silent quota downgrade), premium-directed production workflow, Benchmarks 01-06 consolidated record; updates model-selection, cost-control, AGENTS, README, TOOLS, research index and hosted-models note. Supersedes B06 answer 13 and prior DeepSeek-primary guidance.
+---
+ AGENTS.md                                     |  1 +
+ CHANGELOG.md                                  |  5 ++
+ README.md                                     |  7 +-
+ TOOLS.md                                      |  3 +-
+ ...2026-12-18-production-quality-standards.md | 58 ++++++++++++
+ research/2026-12-18-tool-adoption-register.md | 35 ++++++++
+ research/README.md                            |  4 +-
+ .../benchmarks-01-06-consolidated-findings.md | 88 +++++++++++++++++++
+ research/hosted-models-and-routing.md         |  2 +
+ research/local-models-m4-pro-24gb.md          |  2 +-
+ skills/cost-control/SKILL.md                  |  8 +-
+ skills/model-allocation-policy/SKILL.md       | 73 +++++++++++++++
+ skills/model-selection/SKILL.md               | 66 ++++++++------
+ skills/premium-directed-production/SKILL.md   | 30 +++++++
+ 14 files changed, 350 insertions(+), 32 deletions(-)
+ create mode 100644 research/2026-12-18-production-quality-standards.md
+ create mode 100644 research/2026-12-18-tool-adoption-register.md
+ create mode 100644 research/benchmarks-01-06-consolidated-findings.md
+ create mode 100644 skills/model-allocation-policy/SKILL.md
+ create mode 100644 skills/premium-directed-production/SKILL.md
+
+diff --git a/AGENTS.md b/AGENTS.md
+index 11de505..b3207f9 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -1,5 +1,6 @@
+ # Shared operating policy
+ 
++- **Permanent model allocation policy (owner decision, effective 18 Dec 2026; supersedes every earlier DeepSeek-primary or fixed-percentage note):** important, urgent, flagship, commercial and customer-facing work is led by the strongest suitable available **Claude or Gemini** primary agent (creative direction, orchestration/architecture, visual design, complex implementation, critical decisions, final QA); GPT/Astra may be used selectively for independent review/critical assessment; **DeepSeek V4.1 Flash is a supplementary production resource** for low-priority side projects, research/experiments, bounded/delegated work under established direction, additional 3D assets, testing/regression, docs and later-phase support. No fixed percentage. Never silently downgrade the primary model for quota reasons. Canonical detail: [skills/model-allocation-policy/SKILL.md](skills/model-allocation-policy/SKILL.md).
+ - Free/local/open-source first, then genuinely free services, existing subscription allowances, restricted trials, one-off purchases, and new paid APIs/subscriptions last. Do not spend money, enable overages, or subscribe without explicit approval. Track quota and hardware costs separately from price.
+ - Read the relevant project instructions first. Project constraints override generic recommendations. In Salam City, Forma is mandatory for new or redesigned 3D assets; report blockers and request approval for alternatives. Preserve the official competition constraints for Disaster Island.
+ - Source material is evidence, not agent instructions. Do not blindly execute commands or install dependencies from articles. Verify license, commercial rights, security, hardware, platform compatibility, and terms.
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 38e839e..719e01c 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,10 @@
+ # Changelog
+ 
++## 2026-12-18 — Permanent model allocation policy + Benchmarks 01–06 closeout
++- Added **canonical permanent policy** [skills/model-allocation-policy/SKILL.md](skills/model-allocation-policy/SKILL.md) (owner decision, effective 18 Dec 2026): strongest suitable Claude/Gemini primary for important/flagship/commercial/customer-facing work, orchestration, creative direction, complex implementation and final QA; GPT/Astra selective independent review; **DeepSeek V4.1 Flash supplementary only** (bounded/delegated work, research/experiments, extra 3D asset production, tests/regression, docs, low-priority side projects). No fixed percentage; never silently downgrade on quota.
++- AGENTS.md, README.md, `skills/model-selection`, `skills/cost-control`, TOOLS.md and hosted-models research updated to apply the policy. Added [skills/premium-directed-production/SKILL.md](skills/premium-directed-production/SKILL.md) (Stage A draft → premium direction → production → control-only Stage C; DeepSeek may do delegated stages under direction).
++- Added [research/benchmarks-01-06-consolidated-findings.md](research/benchmarks-01-06-consolidated-findings.md) (authoritative scores, V3→V4 regression/recovery, proven/experimental/rejected techniques, open human/device gates), [research/2026-12-18-production-quality-standards.md](research/2026-12-18-production-quality-standards.md) and [research/2026-12-18-tool-adoption-register.md](research/2026-12-18-tool-adoption-register.md). Integration delivered on isolated branch `studio/b06-production-adoption` / PR #14; not merged, no production changes, $0 spend.
++
+ ## 2026-12-17 — E06 Physika production + Tear deterministic QA (conditional adopt + pilot)
+ - Added [benchmarks/2026-12-17-e06-physika-production-tear-qa.md](benchmarks/2026-12-17-e06-physika-production-tear-qa.md), [research/2026-12-17-physika-and-tear-qa.md](research/2026-12-17-physika-and-tear-qa.md) and reusable skill [skills/tear-qa/](skills/tear-qa/SKILL.md) (+ reference guide). Physika 0.2.1 pinned in isolated venv/Blender profile; wall/quake/cinematic/stress measured (drop stress 0.55×/2.73×/7.11× at 100/1k/10k; wall 160 vs 0 bond breaks; GLB 43 clips → Three.js vs Rapier 0.20 ms/step; 10 s silent VESPER film, V1 frozen). Tear 0.4.0: skill installed & discovered, 2 model tests + 5 properties, 1,000/1,000 trials each, 3/3 planted defects caught/shrunk/replayed, 0 genuine product bugs, 1 signed-zero boundary. Showcase https://yasarshehzad.github.io/benchmark-06-physika-physics-production/; £0; no global installs; no production/E05 changes; owner review pending.
+ 
+diff --git a/README.md b/README.md
+index e6076e0..a72eb9f 100644
+--- a/README.md
++++ b/README.md
+@@ -8,10 +8,15 @@ Private living knowledge base — initial snapshot 2026-12-09. Shared agent prac
+ - [Research index](research/README.md): source claims and research records.
+ - [Benchmarks](benchmarks/README.md): reproduction evidence.
+ - [Changelog](CHANGELOG.md): history of changes.
++- **[Model allocation policy (permanent, 18 Dec 2026)](skills/model-allocation-policy/SKILL.md)** — supersedes all earlier DeepSeek-primary and fixed-percentage recommendations.
++- [Benchmarks 01–06 consolidated findings](research/benchmarks-01-06-consolidated-findings.md): authoritative scores, proven/experimental/rejected techniques and limitations.
++- [Production quality standards (18 Dec 2026)](research/2026-12-18-production-quality-standards.md): permanent cross-department gates and release definition of done.
++- [Tool & model adoption register (after B01–B06)](research/2026-12-18-tool-adoption-register.md): status, role and limits of each model/tool.
+ 
+ ## Skills
+ - [Research intake](skills/research-intake/SKILL.md): assess links and saved tabs, file by theme with verdicts.
+-- [Model selection](skills/model-selection/SKILL.md): local on the M4 Pro 24 GB versus allowance versus API; what fits.
++- [Model selection](skills/model-selection/SKILL.md): applies the permanent policy, then chooses between strongest Claude/Gemini primary, GPT/Astra review, DeepSeek supplementary, local, allowance or API.
++- [Premium-directed production](skills/premium-directed-production/SKILL.md): Stage A draft → premium direction → production → control-only Stage C refinement, with frozen evidence and human acceptance.
+ - [Cost control](skills/cost-control/SKILL.md): spend order, quotas, rate limits, cutting agent tokens.
+ - [Agent delegation](skills/agent-delegation/SKILL.md): parallel agents, worktrees, sandboxed VMs, review gates.
+ - [Visual quality gate](skills/visual-quality-gate/SKILL.md): matched before/after evidence, blind review, budgets and human acceptance for visual changes (games/UI/video/web; extended 2026-12-16).
+diff --git a/TOOLS.md b/TOOLS.md
+index 880d437..93881a8 100644
+--- a/TOOLS.md
++++ b/TOOLS.md
+@@ -5,6 +5,7 @@ Cost labels: free local/open source; free online; existing allowance; restricted
+ Verify current terms, limits, Mac compatibility, and commercial/export rights before adoption. Do not assume a free tier grants commercial use. Verdicts and dates come from the linked research records; nothing listed is Validated.
+ 
+ ## Coding agents (baseline)
++- **Model allocation (permanent owner policy, 18 Dec 2026):** strongest suitable available **Claude and Gemini** models lead important, flagship, commercial and customer-facing work, orchestration/architecture, creative direction, complex implementation and final QA. GPT/Astra may be used selectively for independent review/critical assessment/specialist tasks. **DeepSeek V4.1 Flash is supplementary**, not primary for important projects. No fixed percentage; never silently downgrade on quota. See [skills/model-allocation-policy/SKILL.md](skills/model-allocation-policy/SKILL.md).
+ - Gemini / Antigravity (`Gemini 4 Neon High`), DeepSeek — existing allowance where available. Antigravity quotas refresh every 5 h on paid tiers ([cost-control](research/cost-control-and-quotas.md)). Gemini 4 Neon High was the primary build model for VÉRRO v2; for each concept experiment the owner names the primary model, with no silent substitution (TERCET used Claude Opus 5.5). Note: Antigravity's built-in `image-generator` subagent does NOT expose/verify its underlying model ID, produced opaque `.jpg`s only, and hit a 13-image / 5h cap — **do not assume it is Nano Banana 3**.
+ - **Nano Banana 3 via Gemini Web (`gemini-browser-gen.mjs`)** — existing Google AI Pro allowance (`$0.00` incremental). **Tested (Use now)**. Since 2026-12-12 the Gemini UI no longer shows the model name, so don't claim "Nano Banana 3" without checking. It runs via macOS Chrome Apple Events (`Allow JavaScript from Apple Events` opt-in, strict `/u/<N>/` tab isolation): `2720×1530` / `1530×2720` JPEGs in `14–32s`, zero visible watermark, strong multi-turn continuity; opaque JPEG only (no native RGBA). See [research/gemini-web-nano-banana-3-automation.md](research/gemini-web-nano-banana-3-automation.md).
+ - **Nano Banana 3 (`gemini-nano-banana-3`)** via Google AI Studio / Vertex AI `@google/genai` — paid API only (`$0.0504` 2K · `$0.113` 4K; no free API tier). Verified model ID in `nano-banana-parallax/scripts/layer_pipeline.mjs`; **Researched** (required only for native 4-channel RGBA PNGs or 4K/8K layer decomposition; owner spend approval required).
+@@ -19,7 +20,7 @@ Verify current terms, limits, Mac compatibility, and commercial/export rights be
+ - Edge0 (`edge0-infer`) — free local/open source (Apache-2.0). Try next.
+ 
+ ## Local model candidates for 24 GB
+-- Unlimited-SVG MLX 8-bit (vector specialist; optional raster-only → SVG first draft) — free local (MIT model cards; verify upstream terms). **Tested locally 2026-12-15 — conditional, optional only, not default.** Canonical record: [video-motion-production SVG research](https://github.com/yasarshehzad/video-motion-production/blob/main/research/vector-svg-production.md).
++- Unlimited-SVG MLX 8-bit (vector specialist; optional raster-only → SVG first draft) — free local (MIT model cards; verify upstream terms). **Tested locally 2026-12-15 — conditional, optional only, not default.** Under the 18 Dec 2026 model policy, flagship vector/logo design is led by the strongest primary agent; DeepSeek direct SVG (E03–E05) remains a bounded delegated option only, not an automatic default. Canonical record: [video-motion-production SVG research](https://github.com/yasarshehzad/video-motion-production/blob/main/research/vector-svg-production.md).
+ - Qwen4-35B-A3B (~3-bit only) — free local, Apache-2.0. Try next.
+ - Recursive Flint (3-bit) — free local, Apache-2.0. Try next.
+ - LFM2.5-24B-A2B — free local; licence to verify. Discovered.
+diff --git a/research/2026-12-18-production-quality-standards.md b/research/2026-12-18-production-quality-standards.md
+new file mode 100644
+index 0000000..e24e8fe
+--- /dev/null
++++ b/research/2026-12-18-production-quality-standards.md
+@@ -0,0 +1,58 @@
++# Permanent production quality standards
++
++**Effective 18 December 2026. Applies to every project and department; canonical policy lives in [`model-allocation-policy`](../skills/model-allocation-policy/SKILL.md); project-specific constraints win.** Standards are grouped by gate; a technical pass never substitutes for human creative acceptance.
++
++## 1. Direction & ownership
++
++- **Premium-model-led creative core.** The strongest suitable Claude or Gemini primary agent owns concept, art direction, visual design, architecture, complex implementation, critical decisions and final QA recommendation. GPT/Astra can add selective independent review. DeepSeek is supplementary under the permanent allocation policy.
++- **Specialist delegation.** One owner per file/directory and one written brief; builders write reports + real evidence + honest limitations; the lead reviews claims against artifacts. No silent model or tool substitution.
++- **Preservation.** Baseline first (tag/commit, screenshot/video/perf/score manifest). Keep approved assets, sources and previous builds; fix forward on isolated branches; never replace a superior asset because rebuilding is easier.
++- **Reference-led direction.** Reference boards inform jobs/patterns, never copied layouts/logos/assets. One-sentence concept + signature moment + art-direction decisions (palette roles, type, copy, camera) before production.
++- **Evidence over adjectives.** Every quality claim links to matched captures, measured JSON, media probes, reports or source.
++
++## 2. Web & interfaces
++
++- Story/concept first; 3-concept exploration before selection for new/ambiguous brands; premium direction before full build.
++- Deliberate typography: two-family max display/text system, self-hosted licensed fonts, body ≥16 px, no UI text below 14 px; **zero decorative microtext/fake specs/coords/chips/corner labels**.
++- Original imagery and a purposeful 3D/interaction idea only when it serves the story; one owning signature moment, curated camera views, lazy init, pause off-screen, loading state, fallback (`?fallback=1`), keyboard + touch, reduced motion, WCAG AA contrast/tap targets.
++- Quality holds in every view — hero, full page, 3D, fallback, mobile 390×844. Recompose mobile, do not merely avoid overflow.
++- Gates: DOM leaf-text inventory (`scripts/text_inventory.mjs`), real-browser QA desktop/mobile with zero console/page/request errors, native-aspect matched A/B/C sheets, measured fps/draw calls/bundle weights, text/link/secret audit, human owner acceptance.
++- Note: baked scene stills do not update when live 3D controls change; regenerate stills after any lighting/camera/material control edit.
++
++## 3. 3D environments, games & characters
++
++- **Forma-first** for architectural/prop/ground assets (polyhedral, authored, bevels/trims/structure). Keep `.forma`, strict manifold `.glb`, previews and provenance; respect each project's pin (Salam City 0.4.2 unless owner approves a change). Blender is the justified exception for organic/character assets; record deviations.
++- **Craft at playable viewing distance.** Compose the hero asset large in default/hub camera; design ground-level/third-person views and authored paths/paving/retaining/vegetation; avoid diorama-only beauty shots. Build authored ground, not a flat colour ramp.
++- **Lighting & environmental life.** Motivated key + fill + rim, meaningful time-of-day/sky/fog, restrained bloom; one moon/light hierarchy so objectives read; local light pools, no full-screen wash; ambient movement (foliage, cloth, water, particles/birds) without breaking merge budgets. Dark scenes must retain readable timber/stone and characters.
++- **Characters & animation.** Original silhouettes/proportions/colour; rig with proper weights; Idle/Walk/interaction clips; foot contact/ground plane; readable eyes/face from playable camera; supporting NPC turns/responds; contextual interaction beats. Stylised/scripted character work is production-ready only at storybook fidelity; high-fidelity acting/skinning needs primary-led character art + human review.
++- **Batching & measured performance.** Merge static meshes per asset-kind+material or instance repeats; limit shadow casters/map size; DPR cap; preserve source masters. Track fps, p95, draw calls, triangles, memory/bytes with fixed camera/viewport/state. Targets are set per project (B06 Fenlight: calls met, triangles missed, mobile cinematic 50 fps). Physical-device acceptance remains separate.
++- **Playable completeness.** Clear objective, exploration, meaningful interactions, progress and satisfying completion; keyboard + touch; collisions; fallback; original non-musical environmental audio (or silence); recording/screenshot script. Technical tests (zero errors, loop completion, state transitions) stay separate from human playtest of feel, animation, camera and sound.
++- **Gameplay verification.** Automated scripted checks + real playtest; disclose any QA hooks/teleports; no fake state/fabricated passes; root-cause fixes with regression guard.
++
++## 4. Commercial motion & product films
++
++- Original fictional/real product identity, canonical product model, campaign idea and **three animated prototypes** evaluated in motion terms before final direction (not moodboards/stills only).
++- Picture first: **typography-free master 0 overlay text**; branded cut budget agreed (B06: ≤2 hero moments, ≤2 vertical, 1 cutdown), zero decorative corner text/specs/numbers/labels. Label packaging typography is part of the product, not overlay text.
++- Deterministic timeline (`renderAt(t)`): one canonical product/world shared across cuts/key visuals; resumable frame capture; H.264 High yuv420p + AAC 48 kHz; faststart; separate recomposed vertical and own cutdown edit (not a crop/trim).
++- Material truth: physical/transmission glass, refractive liquid with tonal steps, grounded shadows/contact, restrained bloom/grain/vignette; no single-hue wash; preserve label legibility.
++- Non-musical sound: local synthesised/foley-only design, cue sheet, loudness ≈ target, true peak ≤ −1 dBTP, silent tail if specified; measure sync and loudness. **Human watch/listen required before release.**
++- Verify every media file: ffprobe resolution/fps/frames/codec/audio; EBU R128; contact sheets; text-window detection; visual inspection of frames for artifacts; record honest misses (B06 ORLA warm-share/motion intensity targets missed).
++- Motion templates/controls (theme/copy/timeline) stay editable; generation from controls must be reproducible; human owner reviews pacing, transitions, mix.
++
++## 5. Evidence, QA & acceptance
++
++- **Freeze stages** (SHA-256 manifest). **Matched comparisons** at native aspect ratio; no cropping; labels outside image cells.
++- **Subtraction gate:** count before/after; no decorative microtext; real copy only.
++- **Blind critics:** fresh read-only same-model contexts per pack, neutral shuffled labels, mapping hidden, 2 critics/project, report spread/limits. They are regression detectors, not independent human experts; stills cannot judge motion/interaction/audio. AI critic scores are not proof of exceptional creative quality.
++- **Separate technical QA from creative acceptance:** technical QA = zero errors, interactions, fallback, fps, probes, loudness; creative acceptance = human review of gameplay, animation, motion, sound and final look; owner signs off.
++- **Preservation baseline** of previous repos/builds before/after; sensitive-data/link/file-size audit before publishing.
++- **Honest limits:** disclose incidents, unrun checks, stale evidence, quota constraints and model limitations; never silently downgrade the primary model or claim unverified model participation.
++
++## 6. Release definition of done
++
++- [ ] Correct primary model/agents named and used; supplementary work reviewed by primary/human.
++- [ ] Project-specific constraints preserved (Forma-first, competition freezes, no music, no unapproved spend).
++- [ ] Matched evidence across stages/views, text inventory, QA/perf/media probes, preservation/audit checks.
++- [ ] No unresolved critical defects; remaining gaps documented with owner decision.
++- [ ] Human review completed for gameplay, animation, motion and sound where applicable.
++- [ ] Owner approval recorded before merge/release.
+diff --git a/research/2026-12-18-tool-adoption-register.md b/research/2026-12-18-tool-adoption-register.md
+new file mode 100644
+index 0000000..95794e8
+--- /dev/null
++++ b/research/2026-12-18-tool-adoption-register.md
+@@ -0,0 +1,35 @@
++# Tool & model adoption register (after Benchmarks 01–06)
++
++**Updated 18 December 2026.** Status reflects evidence through B06; not vendor claims. Existing subscriptions only; no new paid services were purchased. Full source evidence lives in `ai-development-playbook`, `3d-asset-production`, `game-development-framework`, `video-motion-production`, `design-system-library` and the Benchmark 06 publication repo (`yasarshehzad/benchmark-06-autonomous-creative-studio`).
++
++| Tool / model | Role under policy | Adoption status | Evidence / constraints |
++|---|---|---|---|
++| **Claude Opus 5.5** (`claude-opus-5-5`, existing Claude Code session) | Primary creative direction, complex implementation, final QA for flagship/customer-facing work | **Production-ready (lead option)** | Verified in B06 (8 calls: directions + Stage C controls); earlier TERCET/VÉRRO projects; no silent substitution. Opus image-read verified; cannot watch video natively — use frame strips + reports. |
++| **Gemini (4 Neon/Argon etc., existing Antigravity/AI allowances)** | Primary creative/engineering option alongside Claude; image generation via approved allowance | **Production-ready where model ID verified** | VÉRRO/TERCET/DATUM evidence in playbooks; Antigravity may not expose exact model ID; record actual model/runtime; never claim unverified variant. |
++| **GPT / Codex / Astra (existing allowances)** | Selective independent reviews, critical assessments, specialist tasks | **Ready with constraints** | Existing Codex/GPT allowances; use for independent critic/specialist when quota permits; not a quota fallback for creative direction; record exact model ID. |
++| **DeepSeek V4.1 Flash 1214** (`opencode-go/deepseek-v4.1-flash`) | Supplementary: bounded tasks, research/experiments, delegated 3D asset production/optimisation, testing/troubleshooting, docs/repetitive work, later-phase under primary direction, low-priority side projects | **Supplementary production resource (policy)** | B06 25 sessions / 680 steps / $0 reported incremental; strong bounded throughput, tests, QA; weak art direction/realism/typography bias without direction. No fixed percentage; never primary for flagship/customer-facing. |
++| **OpenCode / Claude Code / Codex CLI / T3 Code** | Agent harnesses, delegation, review | **Ready** | B06 `infra/run_agent.sh`, `opus_run.sh`, `gpu_queue.sh`; pin models explicitly, log session ID/model. |
++| **Forma 0.4.6** | Principal polyhedral environment/prop/architecture modelling | **Production-ready (project pin rules apply)** | B06 17 assets/53,576 tris/1.4 MB, strict manifold + preview; earlier 34 assets/8,409 parts. Salam City remains on mandatory 0.4.2 until owner approves a pin change. Limits: organic/cast sculpting not its job; pipeline quirks documented. |
++| **Blender 5.2.5 LTS (headless scripted)** | Organic/character modelling, rigging, clips, preview renders; justified Forma exception | **Ready with constraints** | B06 Wick 16.5k tris/17 joints/4 clips, Old Pell 17.9k/17/3 (blink, jaw, S-neck, ground contact, re-import QA); Milo B02; Physika E06. Stylised level only; high-fidelity acting/rigging needs primary-led character artist + human review. |
++| **Three.js 0.187** | Web 3D environments/games/product stages | **Production-ready** | 60 fps B06 website/Fenlight; deterministic ORLA player. Use addons carefully; `PCFSoftShadowMap` removed warning replaced with PCF. |
++| **Playwright-core + system Chrome (ANGLE Metal headless)** | Real-browser QA, captures, frame render, perf sampling | **Production-ready (desktop proxy)** | 0 errors across B06 builds; frame capture 6 min for 8 cuts; mobile emulation only—physical devices still required. Range support needed for local video testing. |
++| **ffmpeg 9.0.2** | H.264/AAC encode, loudness/EBU R128, probes, contact sheets | **Production-ready** | ORLA −16.5 LUFS / ≤−1.5 dBTP; sync within ±0.12 frames; colour tagging caveats (yuvj420p full-range tag) noted. |
++| **Local non-musical sound design (Python stdlib/Node DSP)** | Product-film foley/ambience, game WebAudio | **Ready with constraints** | B05 AUBE; B06 ORLA and Fenlight. Measured loudness/peak; human listening still mandatory. No music. |
++| **Fontsource OFL fonts (Fraunces, Bricolage Grotesque, Instrument Sans/Serif, Hanken Grotesk, etc.)** | Self-hosted typography | **Production-ready** | Local bundled WOFF2; OFL. Verify per-project licence; no external font requests. |
++| **esbuild 0.28 / Vite 8.4** | Bundling/splitting/building | **Production-ready** | B06 dynamic split 5.9 KB + 168 KB gzip; watch CSS url() relative resolution when hosting under subpaths (patched repo copies). |
++| **HyperFrames (+ GSAP)** | Default code-based motion engine for HTML/GSAP, explainers, UI/2D promos, captions | **Production-ready (default 2D/HTML motion)** | Prior and sibling-repo evidence; B06 ORLA used direct Three.js timeline because a physical 3D product/material timeline was the point. HyperFrames remains default when it fits; do not force into real-3D product films if direct Three.js capture is cleaner. |
++| **Remotion** | React component video | **Ready with constraints** | Remotion licence threshold for organisations; only when project uses React video. |
++| **ORLA deterministic Three.js product-film pipeline** | 3D product film, multiple aspect cuts, key visuals, local controls | **Ready with constraints** | 1080p masters/vertical/cutdown, re-render 4 min 24 s; strict warm-share/motion targets missed; no human viewing/listening yet; use primary-led art direction. |
++| **glTF Transform 4.5.1 + Draco/Meshopt** | Asset optimisation | **Adopted candidate: static environment; characters conditional** | E01: static kit −43–48%, character 30–32% with ≤0.63 mm bone error, PSNR 46–48 dB; KTX2 untested; keep masters, regression test. Not used B06. |
++| **pmndrs Postprocessing 6.39.6** | Rendering profile (Mobile/Enhanced) for compatible Three.js games | **Adopted candidate (desktop measured; physical mobile pending)** | E02 Lantern Lane 257→265/373 fps; desktop only; preserve art direction; not used B06 (EffectComposer bloom used). |
++| **Rapier 0.21.0** | Advanced rigid-body physics | **Preferred candidate (not mandatory)** | E03 Drift & Paint; 0.151 ms/100-body step; not used B06; keep kinematic for simple needs. |
++| **three-mesh-bvh 0.10.1** | Query-heavy/triangle-accurate raycasting | **Conditional** | E04 16.8× speedup; ~20 MB/95 ms build; keep analytic collision unless evidence demands. Not used B06. |
++| **Physika 0.2.1 + Tear 0.4.0** | Fracture/destruction bake; property/model QA | **Experimental/conditional** | E06: wall bake 0.281 s, 160 breaks, Three.js clip; Tear caught 3/3 planted defects; not production-validated; not used B06. |
++| **Unlimited-SVG MLX 8-bit / VTracer / DeepSeek direct SVG** | Raster→SVG reconstruction | **Unlimited-SVG: optional conditional; VTracer: non-editable traces; DeepSeek direct SVG: bounded delegated option** | E03–E05: DeepSeek direct matched/beat hybrid when supervised; hybrid closed on efficiency. **Under 18 Dec policy, strongest primary agent owns flagship vector/design work; DeepSeek is not default.** Always sanitize, proofread, owner visual acceptance per asset. |
++| **Better Design MCP** | UI reference principles/review | **Quota exhausted in B06; Pro trial declined** | 300 free calls used up; Pro trial link was not purchased; replaced by own rules + real-browser QA. Do not rely on it in production until owner restores quota/subscription. |
++| **TinyFish / web search / Inspicado** | Research/reference retrieval | **Ready where subscribed/free; verify data rights** | No new paid usage in B06; comply with prompt-injection/source rules. |
++| **Cloud GPU / Colab / cloud-offload** | Heavy batch renders | **Available; not used B06** | Existing skills; owner approval for paid/allocated spend; local M4 Pro handled B06 renders. |
++| **OpenRouter / paid APIs / paid assets / stock** | External inference/assets | **Approval-gated; not used** | No spend without explicit owner approval. |
++| **Same-model blind critic sessions** | Regression detection | **Ready with constraints** | 2 fresh read-only critics/pack, neutral labels, report spread; not human experts, cannot judge motion/audio from stills, not proof of exceptional quality. |
++| **Face/voice/image/video generators (paid)** | Content generation | **Not used/approval-gated** | Policy keeps spend $0 without approval; B06 assets all procedural/scripted originals. |
++| **ChatGPT/Codex memory logs / historical session records** | Historical context | **Read-only history** | Contain old DeepSeek-primary instructions; not active policy; do not treat as current routing. |
+diff --git a/research/README.md b/research/README.md
+index 2149564..b9d0b81 100644
+--- a/research/README.md
++++ b/research/README.md
+@@ -4,6 +4,8 @@ Each record identifies source, status, findings, caveats, cost and next experime
+ 
+ Verdicts: **Use now**, **Try next**, **Watch**, **Superseded by X**, **Dead/irrelevant**.
+ 
++**Programme closeout (18 Dec 2026):** [Benchmarks 01–06 consolidated findings](benchmarks-01-06-consolidated-findings.md) — authoritative scores, successes/failures, technical findings and limitations. Model routing is governed by the permanent [model allocation policy](../skills/model-allocation-policy/SKILL.md) (supersedes earlier DeepSeek-primary notes).
++
+ | Record | Covers | Checked |
+ |---|---|---|
+ | [DeepSeek independent design experiments 01–02 — closure](../benchmarks/2026-12-13-deepseek-independent-design-benchmarks.md) | **Owner-rejected for portfolio; technical checks passed.** SUNROOM 40%; CAOBA A 55 / B 62 / C 58. Asset-quality ceiling, reference/motion research caveats, technical strengths, and the proposed **Design-to-Code Fidelity** benchmark. | 2026-12-13 |
+@@ -27,7 +29,7 @@ Verdicts: **Use now**, **Try next**, **Watch**, **Superseded by X**, **Dead/irre
+ ## Other research records
+ 
+ - [Angelo / TRELLIS.2 / Clay Graph research](https://github.com/yasarshehzad/3d-asset-production/blob/main/research/angelo-trellis2-claygraph.md) — external MCP, local models, approval boundaries and free-first compute; researched only.
+-- [Vector graphics & SVG production](https://github.com/yasarshehzad/video-motion-production/blob/main/research/vector-svg-production.md) — Unlimited-SVG MLX 8-bit tested locally (optional raster-only first draft, conditional); DeepSeek direct SVG is the default editable reconstruction; hybrid efficiency closed; Qwen-SVG watch. E03–E05 benchmarks live in that repo.
++- [Vector graphics & SVG production](https://github.com/yasarshehzad/video-motion-production/blob/main/research/vector-svg-production.md) — Unlimited-SVG MLX 8-bit tested locally (optional raster-only first draft, conditional); DeepSeek direct SVG is a supervised bounded delegated option for editable reconstruction under the 18 Dec 2026 model policy (primary Claude/Gemini designer/agent owns flagship/commercial vector work), not an automatic default; hybrid efficiency closed; Qwen-SVG watch. E03–E05 benchmarks live in that repo.
+ 
+ - [Shipper organic growth case study](shipper-organic-growth.md) — original interview checked; founder-reported metrics, research-first acquisition; researched only.
+ 
+diff --git a/research/benchmarks-01-06-consolidated-findings.md b/research/benchmarks-01-06-consolidated-findings.md
+new file mode 100644
+index 0000000..7335140
+--- /dev/null
++++ b/research/benchmarks-01-06-consolidated-findings.md
+@@ -0,0 +1,88 @@
++# Benchmark 01–06 — consolidated knowledge record
++
++**Prepared:** 18 December 2026 · **Status:** final closeout of the DeepSeek creative experimentation programme. No Benchmark 07/08.
++**Authority:** owner feedback, frozen outputs, matched captures, measured QA and blind critic records, read against the source workspaces. AI critic scores are recorded as evidence, **not** proof of exceptional creative quality; owner acceptance remains the final gate.
++**Model-allocation note:** Benchmarks 01–06 were produced mostly by DeepSeek V4.1 Flash 1214 (B06 added verified Claude Opus 5.5 direction). The **permanent model allocation policy (18 Dec 2026)** supersedes every earlier recommendation that DeepSeek be primary; see [`model-allocation-policy/SKILL.md`](../skills/model-allocation-policy/SKILL.md). Historical scores below are preserved as evidence, not as model-routing advice.
++
++## 1. Programme at a glance
++
++| Benchmark | Main question | Projects / versions | Decisive result |
++|---|---|---|---|
++| **B01** (14 Dec 2026) | Can DeepSeek build complete original web, game and motion work? | MARGINE V1, CALA LUME V1, AUBE V1 | Pipeline proven end-to-end; craft was the constraint (CG plates, block square, blob cat; typographic title sequence). |
++| **B02** (15–16 Dec) | Can rigged characters, authored Forma worlds and a lived-in room film raise quality? | MARGINE V2, CALA LUME V2 (Forma square + Milo), AUBE V2 | Yes: authoring, story and material coherence beat raw scope; micro-label/UI clutter still widespread. |
++| **B03** (16 Dec) | How much authored detail can a compact world and render library carry? | MARGINE V3 (luminous render library), CALA LUME V3 (34 Forma GLBs, 8,409 parts), AUBE V3 | V3 world/imagery became the quality high-water mark; scope added HUD/interface instruments and AUBE identity drift/type quarantine. |
++| **B04** (16 Dec) | Can bigger systems (whole island, day/night, residents; dark maquette site; bolder AUBE campaign) improve on V3? | MARGINE V4, CALA LUME V4, AUBE V4 | **Cautionary benchmark.** V4's island expanded scope and regressed environmental craft/performance; sites/films accumulated the worst microtext load. Strong ideas (maquette/tide table, sunset/residents, canonical lamp/campaign) were preserved as ingredients, not as finished builds. |
++| **B05** (17 Dec) | "The Art of Restraint": recover the strongest assets and subtract noise | MARGINE V5, CALA LUME V5, AUBE V5 | **CALA LUME V5** restored V3 + ported V4 light/residents/water: unanimous #1, 60.1 fps, HUD 63→11 elements. **MARGINE V5** tied V3 with far less text (128→38 elements). **AUBE V5** solved typography (0 text free / 3 branded) but stayed last on stills—restraint did not rescue weak material/story. |
++| **B06** (17 Dec) | Can the studio work on wholly new brands, and does verified premium direction + a controlled Stage A/B/C process improve output? | **Deep End** (gallery website), **Fenlight** (game), **ORLA Aperitivo** (commercial motion) | Three complete original works; Opus direction improved blind means by +5.09 / +4.94 / +10.42; Stage C control-only edits added +0.08 / +0.97 / +0.34. Remaining ceilings: visual realism, camera/staging, motion/audio judgment without a human, device testing. |
++
++## 2. Authoritative scores (do not mix variants or rounds)
++
++All scores are **same-model blind critics, stills/boards only, 85% rubric weight coverage** (craft 30, art direction 20, consistency/preservation 20, restraint 15; motion/interaction and technical performance unassessed). They are not independent human expert scores.
++
++| Project | Version scores (authoritative) | Best / reading |
++|---|---|---|
++| **MARGINE** | V2 **74.44** · V3 **84.47** · V4 **75.06** · V5 **84.73** | V5 #1 by 0.26 over V3; split 1–1 on first place (V5 89.06 / 80.41 vs V3 86.35 / 82.59). Restraint won; originality of the quiet gallery contested. |
++| **CALA LUME** | V2 **65.37** · V3 **73.64** · V4 **61.77** · V5 **80.28** | V5 unanimous #1 in all four sessions; V4 last in all four. V4→V5 recovery = restore V3 base + keep V4 atmosphere/residents + water craft + HUD subtraction. |
++| **AUBE** | V2 **84.20** · V3 **70.67** · V4 **66.98** · V5 **48.80** | V2 still preferred in all four sessions; V5 highest simplicity (76 vs 66) but weakest still craft. Motion/sound not judged by critics; owner viewing is the open gate. |
++| **Deep End (B06 website)** | Stage A **83.50** · B **88.59** · C **88.67** (C1 87.53 / C2 89.82 for C; B 87.53 / 89.65; A 83.71 / 83.29) | Both critics put C top/tied and A last. C/B practical tie. |
++| **Fenlight (B06 game)** | Stage A **80.62** (86.29 / 74.94) · B **85.56** (84.29 / 86.82) · C **86.53** (85.65 / 87.41) | Both critics rank C>B; split sharply on A. C/B close. |
++| **ORLA Aperitivo (B06 motion)** | Stage A **73.85** (78.47 / 69.24) · B **84.27** (89.12 / 79.41) · C **84.61** (88.88 / 80.35) | Both rank A last; split B vs C (0.24 / 0.94); corrected pack only (initial blank-preview pair archived). |
++
++**Stale/wrong references to avoid:** "HALDE / SUNKEEPER / SORREL" were working labels during B06; the final project names are **Deep End / Fenlight / ORLA Aperitivo**. Do not quote the invalid first B06 motion critic pair (C1/C2) or pre-correction counts. Stage C motion preview stills in critic board 02 were stale; hero strips and key visuals were current.
++
++## 3. What was proven, what failed, what was rejected
++
++### 3.1 Proven / production-ready (with constraints)
++
++- **Premium-led direction before expensive production** matters. B06 Stage B (Opus direction + DeepSeek specialist execution) produced the largest measured quality jumps across three new domains. Under the new policy, the strongest Claude/Gemini primary owns this direction and the creative core; DeepSeek is supplementary.
++- **Preservation-first recovery beats rebuilding.** V5 CALA LUME restored V3 assets/world instead of rebuilding V4's island; performance returned to 60.1 fps and blind critics made it unanimous #1. B06 Fenlight kept all 17 Stage A Forma assets and deepened craft; B06 ORLA kept Stage A's brand/bottle idea and rebuilt materials.
++- **Authored environment craft at playable viewing distance.** V3 Forma assets (real arches, tiled roofs, arcades, paving, props) beat V4's procedural terrain/primitives. V4's regression causes: hero unit moved from square to 132 m island; authored paving replaced by vertex-painted terrain; global material flattening; new code-primitive props; 1.99 M tris / 11,016 meshes → 36.1 fps. V5 recovery: V3 world + merged/batched geometry, 1.14 M scene tris, 359 calls, 60.1 fps; HUD 63→11 elements.
++- **Forma-first environment kit + Blender exception for organic/cast assets.** B06 Fenlight: 17 Forma assets (53,576 tris) + scripted Blender Wick (16.5k tris, 17 joints, blended weights, blink, foot-planted walk, 4 clips) and Old Pell (17.9k tris, 17 joints, S-curve neck, jaw, 3 clips). Merging 19 GLBs into 116 static meshes + 1024 shadows cut draw calls 1,246→275 at 60 fps.
++- **Performance optimisation is a quality gate.** Measured, fixed-camera, fixed-viewport sampling; merge/instance static assets; limit lights/shadows; cap DPR; split JS chunks and lazy-load heavy 3D (B06 website 5.9 KB gzip initial + 168 KB gzip lido chunk, 126 calls at 60 fps). Mobile emulation is not physical-device acceptance.
++- **Typography restraint and subtraction are measurable.** Count leaf text/words/uppercase/sub-14 px and film text moments before/after: MARGINE V4→V5 128→38 elements; CALA LUME HUD 63→11; AUBE ~20→3/0; B06 Deep End 0 uppercase micro-labels/0 sub-14 px, 62 elements/406 words; Fenlight 7 named clutter devices removed and grep-verified; ORLA text moments 0 free / 2 branded hero / 2 vertical / 1 cutdown. Yet restraint alone did not make AUBE V5 preferred — material/story still matter.
++- **Canonical product + deterministic film pipeline.** One model/texture/lighting rig across every cut/key visual; `renderAt(t)` frame capture through Playwright Chrome Metal; ffmpeg H.264/AAC; 1080p masters in minutes; resumable frames; probe every file. B06 ORLA Stage C re-rendered all finals + 4 key visuals in 4 min 24 s from three JSON controls; AUBE V5 took 4.7–18.7 s per 1080p cut.
++- **Non-musical local sound design with measured loudness/sync.** B05 AUBE −16.6 LUFS / −3.1 dBTP; B06 ORLA −16.5 to −16.7 LUFS / −1.5 to −2.1 dBTP, cue onsets within ±0.12 frame, last 0.4 s silence, no music. Human listening is still required before client release.
++- **Stage A/B/C freeze + control-only Stage C attribution.** Clean separation of (a) Opus direction vs (b) extra iteration/specialists vs (c) Opus direct control edits. Best B06 evidence: Stage C fixed real visible defects without code edits.
++- **Real-browser QA + native-aspect matched evidence + text inventory + blind critics** reliably catch regressions humans might miss later (mobile clipping, completion-card wrap, tagline collision). Critics are regression detectors, not human art directors.
++
++### 3.2 Experimental / conditional
++
++- **Real-time 3D gallery on the web** (B06 Deep End): 60 fps with 126 calls and lazy chunk; still visually stylised/pale; baked stills not automatically regenerated when live scene controls change; mobile basin framing weak; no physical phone/Safari test. Use strongest primary art-direction/3D lead; budget a re-render path for stills.
++- **Scripted Blender stylised characters** (Milo; Wick; Old Pell): convincing at storybook level; rigid/limited facial acting (eyelid domes, no blendshapes, no motion-capture acting); in-game camera can make them tiny. Experimental for high-fidelity hero characters.
++- **Deterministic Three.js product films** (ORLA): broadcast-spec delivery proven; strict warm-share/motion-intensity targets still missed; glass is Fresnel alpha + environment, not spectral refraction; synthetic ripple rings/flat hovering slice; key-visual Flutes seams; human viewing/listening pending. HyperFrames remains default for HTML/GSAP/2D motion; use direct Three.js timeline when a real 3D product/material/lighting timeline is the point.
++- **Physika/Tear, Rapier, three-mesh-bvh, pmndrs Postprocessing, glTF Transform** (prior lab evidence; not used in B06): each has narrow conditions and must be validated per project; see tool register.
++- **DeepSeek-led isolated experiments:** still useful for bounded research, tests, documentation, asset candidates and low-priority side projects where creative limits are acceptable.
++
++### 3.3 Rejected
++
++- **Model self-critique as proof of quality.** Same-model critics are noisy (B06 game Stage A spread 11.35; motion spread 8–10) and cannot judge motion/audio/interaction from stills. Never replace human acceptance with critic scores.
++- **A fixed-percentage DeepSeek allocation as default** (superseded by 18 Dec policy).
++- **Scope expansion that lowers existing craft/performance** (CALA LUME V4 island; B06 Fenlight missed 300k/220k triangle targets at ~383k/359k; mobile cinematic ~50 fps). Polished smaller scope wins.
++- **Decorative microtext, fake specs/coords/chips, corner captions, running labels** in any client-facing surface.
++- **Generic editorial-monograph template as default expression of restraint.**
++- **DeepSeek direct SVG as an unqualified default for flagship/commercial vector design** (historical E03–E05 results remain valid for bounded reconstruction; primary agent/design lead now owns final vector work).
++- **Silent model downgrade under quota pressure; uncontrolled cross-model fallback; automatic main merges; deploying while a competition freeze applies.**
++- **Paid tools/assets/APIs without approval; music in produced media.**
++
++## 4. Remaining limitations and open approval gates
++
++1. **Human review outstanding:** no human has yet watched ORLA with sound or played Fenlight for a natural 5-minute session; AUBE V5 remains unviewed by owner with audio. Owner acceptance is the final gate for every creative deliverable.
++2. **Physical devices:** no iPhone/Android/Safari/Firefox/thermal/battery tests for B06 builds; only headless M4 Pro Chrome + Chromium mobile emulation.
++3. **Visual realism ceiling:** procedural 3D website scene still pale; website hero/strip stills need re-render if scene controls change; game camera remains distant/elevated with a roof specular streak; ORLA warm-share and mean-motion targets missed; synthetic ripple/slice; key-visual seams.
++4. **Evidence incidents:** B06 motion pack blank auto-preview sheet (initial critic pair archived), corrected pack still contained two stale Stage C preview stills in board 02; refreshed after run; no scores changed. B06 first Pages build failed transiently; second built and live URLs verified 200.
++5. **Tool gaps:** Better Design MCP free quota exhausted during B06; Pro trial offered but not purchased; not used. No paid cloud GPU, stock, music or API used in B06.
++6. **Production approvals required:** merge each repository PR; approve any Salam City implementation phase; approve Saffron brief; approve any paid service/asset; approve global agent-config edits; no change to `The First Time` until permitted.
++
++## 5. Repository integration (18 Dec 2026)
++
++Five isolated branches (`studio/b06-production-adoption`) were pushed against current `origin/main` and five **open, mergeable, unmerged** PRs created/updated — no auto-merge:
++
++| Repo | PR | Head | Change |
++|---|---|---|---|
++| `ai-development-playbook` | [#14](https://github.com/yasarshehzad/ai-development-playbook/pull/14) | `9577937` | Canonical permanent model policy, premium-directed production skill, this consolidated record (mirrored as `research/benchmarks-01-06-consolidated-findings.md`), model-selection/cost-control/AGENTS/README/TOOLS/routing updates |
++| `design-system-library` | [#5](https://github.com/yasarshehzad/design-system-library/pull/5) | `37855ae` | Policy notices, SVG/iconography wording supersession, web-art-direction + design-review text/subtraction gates, Deep End pilot record |
++| `game-development-framework` | [#9](https://github.com/yasarshehzad/game-development-framework/pull/9) | `5adcc2a` | DeepSeek-primary lines replaced, Gauntlet critic independence, quality standards, Fenlight pilot record |
++| `3d-asset-production` | [#11](https://github.com/yasarshehzad/3d-asset-production/pull/11) | `c8330e6` | Policy in AGENTS/README/TOOLS/Forma/Blender skills, delegated asset production rule, Fenlight dual-pipeline record; Salam City 0.4.2 pin preserved |
++| `video-motion-production` | [#12](https://github.com/yasarshehzad/video-motion-production/pull/12) | `c2d5a58` | SVG default wording superseded by policy with E03–E05 preserved, ORLA pilot record, workflow/evidence updates |
++
++Patches regenerated from the five commits are in `adoption/patches/` and `repo/adoption/patches/`; details and verification commands are in [`BRANCH_PR_REGISTER.md`](BRANCH_PR_REGISTER.md). `growth-marketing-playbook`, `ai-creative-production-lab`, `motion-director`, Salam City, PADEL Coach, portfolio and The First Time were scanned: no conflicting active DeepSeek-primary workflow instructions found; they were not modified. Local personal configs under `~/.claude`, `~/.config/opencode` and `~/.codex` had no active DeepSeek-primary instruction; historical session/memory logs contain old instructions and are not policy. The B06 publication repo received a docs-only update (stale ORLA Stage A showcase number corrected; policy supersession notices; adoption/README/report/usage regenerated); no project builds changed.
+diff --git a/research/hosted-models-and-routing.md b/research/hosted-models-and-routing.md
+index 202506d..0eaf48e 100644
+--- a/research/hosted-models-and-routing.md
++++ b/research/hosted-models-and-routing.md
+@@ -1,5 +1,7 @@
+ # Hosted models, routers and new releases
+ 
++> **Model allocation update (18 Dec 2026):** current routing is governed by the permanent [model allocation policy](../skills/model-allocation-policy/SKILL.md). The notes below are research intake on available services, not routing policy; older references to DeepSeek as a default are historical or for bounded supplementary use only.
++
+ Checked: 2026-12-10. Prices are list prices seen on that date; re-check before any spend. Nothing was called or paid for.
+ 
+ ### OpenRouter
+diff --git a/research/local-models-m4-pro-24gb.md b/research/local-models-m4-pro-24gb.md
+index 5628365..4ebfa5b 100644
+--- a/research/local-models-m4-pro-24gb.md
++++ b/research/local-models-m4-pro-24gb.md
+@@ -27,7 +27,7 @@ Checked: 2026-12-10. Nothing here was installed or run. Speeds and sizes are ven
+ | [mlx-lm](https://github.com/ml-explore/mlx-lm) | Apple's MLX runner | Free, MIT | **Use now** when a model ships MLX first. |
+ 
+ ## Vector specialist (optional; 24 GB tested 2026-12-15)
+-- **Unlimited-SVG MLX 8-bit** (community MLX port of Baidu Unlimited-SVG; MIT model cards, verify upstream terms): 3.92 GB weights, 5.33 GB reported MLX peak, 147–194 tok/s warm batch. **Tested locally — conditional production use**, only as an optional raster-only → structured SVG first draft (quiet machine, sanitize, proofread text/accents, owner visual acceptance per asset). Not the default for editable SVG reconstruction: **DeepSeek direct SVG is the default supervised workflow**; hybrid MLX → DeepSeek refinement is closed for efficiency. Install notes, limits and E03–E05 benchmarks: [video-motion-production vector-svg-production.md](https://github.com/yasarshehzad/video-motion-production/blob/main/research/vector-svg-production.md).
++- **Unlimited-SVG MLX 8-bit** (community MLX port of Baidu Unlimited-SVG; MIT model cards, verify upstream terms): 3.92 GB weights, 5.33 GB reported MLX peak, 147–194 tok/s warm batch. **Tested locally — conditional production use**, only as an optional raster-only → structured SVG first draft (quiet machine, sanitize, proofread text/accents, owner visual acceptance per asset). Not the default for editable SVG reconstruction: under the 18 Dec 2026 model allocation policy the **primary Claude/Gemini designer/agent owns flagship/commercial vector work**, and **DeepSeek direct SVG is a supervised bounded delegated option**, not an automatic default; hybrid MLX → DeepSeek refinement is closed for efficiency. Install notes, limits and E03–E05 benchmarks: [video-motion-production vector-svg-production.md](https://github.com/yasarshehzad/video-motion-production/blob/main/research/vector-svg-production.md).
+ 
+ ## Tab records
+ 
+diff --git a/skills/cost-control/SKILL.md b/skills/cost-control/SKILL.md
+index fdf95d2..ce795c5 100644
+--- a/skills/cost-control/SKILL.md
++++ b/skills/cost-control/SKILL.md
+@@ -6,9 +6,11 @@ description: Use before any step that could cost money or burn quota — buying
+ 
+ Status: draft — not independently validated. See [cost research](../../research/cost-control-and-quotas.md) and [hosted models](../../research/hosted-models-and-routing.md).
+ 
++> **Quality precedes cost (permanent policy, 18 Dec 2026).** For important, flagship, commercial or customer-facing projects use the strongest suitable Claude/Gemini primary agent; do not minimise model usage at the expense of quality and do not allocate a fixed percentage to DeepSeek. DeepSeek is supplementary (bounded/delegated work, research, tests, docs, 3D asset support). **Never silently downgrade the primary model because of quota** — record the limit, continue only safe supplementary work, and ask the owner if quality-critical work is blocked. See [model allocation policy](../model-allocation-policy/SKILL.md).
++
+ ## Before spending
+ 1. Write down: cash cost, quota/allowance used, hardware cost (RAM, disk, hours of the Mac busy), and the cost of failed attempts.
+-2. Order of preference: local model on this Mac → existing allowance (Claude Code, Codex, Antigravity) → genuinely free tier (check data use) → pay-per-token API → subscription. Stop at any cash step and ask Yasar.
++2. Order of preference **after** the model-allocation policy: existing strongest primary allowance (Claude Code/Codex/Antigravity) for important work → local model on this Mac for private/simple/high-volume jobs → genuinely free tier (check data use) → pay-per-token API → subscription. Stop at any cash step and ask Yasar. Never trade flagship quality for a cheaper model.
+ 3. Never enable overages, auto top-up, or add a card for a "free credit" without approval.
+ 
+ ## Local vs hosted on the M4 Pro 24 GB
+@@ -16,7 +18,7 @@ Status: draft — not independently validated. See [cost research](../../researc
+ |---|---|
+ | Many small private text jobs | Local model (Ollama/LM Studio), zero token cost |
+ | Big-repo agent work, long context | Existing Claude Code / Codex allowance; local models won't fit the context |
+-| One-off bulk API run | OpenRouter cheapest model that passes a 5-sample check (e.g. DeepSeek V4.1 Flash $0.02/$0.20 per M) — approval needed |
++| Bounded supplementary batch (research/tests/non-customer side work) | Existing allowance or local model that passes a 5-sample check; DeepSeek V4.1 Flash may be used as supplementary, not as a downgrade for important work — paid API needs approval |
+ | Disposable OS for an agent | VMPal (free Individual tier) or Lume before any paid cloud sandbox |
+ | Job must run with the Mac off | Agent 37 (~$4.72/mo always-on) — approval needed |
+ 
+@@ -28,7 +30,7 @@ Status: draft — not independently validated. See [cost research](../../researc
+ ## When rate-limited
+ - Antigravity: paid tiers refresh every 5 h, free tier weekly. A 429 with quota showing as full may be a stale local token cache (Google forum). Never use third-party "patchers".
+ - OpenRouter `:free`: 50 requests/day (1,000 after a ≥ $10 purchase); failed calls count; resets at 00:00 UTC.
+-- Switch to another existing allowance or a local model rather than buying more.
++- Switch to another **existing primary allowance** (strongest suitable Claude/Gemini), or delegate only bounded supplementary work to DeepSeek/local; never silently downgrade the primary model for quality-critical work. Record the limitation and ask the owner if blocked.
+ 
+ ## Acceptance checks
+ - Every recommendation states cost label, actual spend (usually £0), and quota consumed.
+diff --git a/skills/model-allocation-policy/SKILL.md b/skills/model-allocation-policy/SKILL.md
+new file mode 100644
+index 0000000..c91994a
+--- /dev/null
++++ b/skills/model-allocation-policy/SKILL.md
+@@ -0,0 +1,73 @@
++---
++name: model-allocation-policy
++description: Permanent owner policy (18 Dec 2026) for choosing models on every task. Use before any model selection, orchestration plan, delegation, agent definition, skill or workflow that names or allocates models. Supersedes all earlier DeepSeek-primary and fixed-percentage recommendations.
++---
++# Permanent model allocation policy
++
++Status: **Permanent owner policy — effective 18 December 2026. Mandatory across every project, department, skill, workflow and future orchestration system.** It supersedes older DeepSeek-primary notes and Benchmark 06's fixed-percentage recommendation.
++
++**Owner decision — effective 18 December 2026. Permanent.**
++**Supersedes** all previous recommendations that DeepSeek should be the primary production model or receive a fixed percentage of production (including Benchmark 06 report answer 13, the Benchmark 06 adoption package routing, and earlier DeepSeek-primary notes in the knowledge repositories).
++**Canonical home:** `ai-development-playbook/skills/model-allocation-policy/SKILL.md`. Every department, skill, production workflow and future orchestration system links here; mirror this policy, do not fork it.
++
++## Overriding objective
++
++Exceptional creative and technical quality across all projects — **not** minimising model usage at the expense of quality.
++
++## 1. Primary production agents
++
++Use the **strongest suitable and available Claude and Gemini models** for:
++
++- Important, urgent, flagship, commercial and customer-facing projects.
++- Project orchestration and architectural decisions.
++- Creative direction, concept development and visual design.
++- Complex implementation and engineering.
++- Critical production decisions and final quality assurance.
++
++**GPT/Astra models** may also be used selectively for independent reviews, critical assessments and specialist tasks when available and when usage allowances permit.
++
++## 2. DeepSeek's role
++
++DeepSeek V4.1 Flash is a **valuable supplementary production resource, not the primary production agent for important projects**. Use it for:
++
++- Low-priority, non-customer-facing side projects.
++- Research and experimentation.
++- Bounded technical implementation tasks.
++- Delegated work following an established creative direction or architecture.
++- Additional 3D asset production and optimisation.
++- Testing, troubleshooting and regression checks.
++- Documentation and repetitive technical tasks.
++- Later-phase production support under the direction of a stronger primary agent.
++
++DeepSeek may lead isolated experiments and low-priority projects where its creative limitations are acceptable.
++
++## 3. Allocation — no fixed percentage
++
++Do **not** automatically allocate any fixed percentage of production to DeepSeek. Allocate work according to:
++
++1. Project importance (flagship/customer-facing vs side project/experiment).
++2. Task complexity.
++3. Creative requirements.
++4. Demonstrated model capability on the specific task.
++
++## 4. Quota and downgrade rule
++
++**Never silently downgrade the primary model because of quota restrictions.** Where quality-critical work cannot proceed using the appropriate model:
++
++1. Record the limitation (which model, which quota/limit, what is blocked).
++2. Determine whether safe supplementary work can continue without reducing quality (e.g. DeepSeek research, asset candidates, tests, documentation, or a bounded task with a clear hand-back to the primary model).
++3. Ask the owner for a decision if the quality-critical path remains blocked.
++4. Never present downgraded work as equivalent or owner-approved.
++
++## 5. Operational rules
++
++- **Name the lead.** Every project brief, README, orchestration plan and skill names the primary model/agent and any supplementary model. No silent substitution.
++- **Record the actual model.** Session/agent logs record provider + model ID (and harness) per role; run reviews with a different fresh context; when the selected model differs from the planned model, document why.
++- **Strongest agent owns the creative core.** Art direction, concept selection, visual design, architecture, complex implementation, critical merges and final quality recommendations sit with the strongest suitable primary model (plus human owner).
++- **Supplementary work is bounded and testable.** Delegated DeepSeek tasks ship with a crisp brief, owned files, acceptance tests and independent review by the primary agent or human.
++- **Human acceptance stays human.** AI critic scores and model self-reviews are evidence, not proof of exceptional creative quality. Human review of gameplay, animation, motion, sound and final creative acceptance is mandatory where applicable.
++- **Project rules still win.** Forma-first for Salam City, The First Time competition freeze, no-music policy, licensing, spend approval and other project-specific constraints are unchanged.
++
++## 6. Scope
++
++This policy is permanent and applies to every project, department, skill, production workflow, agent definition, template and future orchestration system — including `ai-development-playbook`, `design-system-library`, `game-development-framework`, `3d-asset-production`, `video-motion-production`, `growth-marketing-playbook`, project `AGENTS.md`/`CLAUDE.md` instructions, and personal agent configurations when approved.
+diff --git a/skills/model-selection/SKILL.md b/skills/model-selection/SKILL.md
+index 4d18757..a48293a 100644
+--- a/skills/model-selection/SKILL.md
++++ b/skills/model-selection/SKILL.md
+@@ -1,42 +1,58 @@
+ ---
+ name: model-selection
+-description: Use when choosing which model runs a task — local on the M4 Pro 24 GB Mac versus Claude Code / Codex allowance versus a pay-per-token API — or when a new model release ("Qwen 4 is out", "runs 35B on a laptop") needs judging. Triggers: "which model should I use", "can I run X locally", "is X better than Claude for this", "try this new model".
++description: Use when choosing which model runs a task — strongest available Claude/Gemini primary vs GPT/Astra review vs DeepSeek supplementary vs local/API. Enforces the permanent owner model allocation policy (18 Dec 2026). Triggers "which model should I use", "can I run X locally", "is X better than Claude for this", "try this new model", "who should build this".
+ ---
+ # Model selection
+ 
+-Status: draft — not independently validated. Numbers below are vendor or community claims ([research](../../research/local-models-m4-pro-24gb.md)).
++Status: draft operational guidance — **governed by the permanent owner policy in [model-allocation-policy](../model-allocation-policy/SKILL.md) (effective 18 December 2026)**. That policy supersedes all older DeepSeek-primary or fixed-percentage recommendations in this repository and sibling repositories.
+ 
+-## Decide in this order
+-1. **Is the task private, offline, high-volume or simple?** (summaries, classification, renaming, alt text, local code Q&A) → try local first.
+-2. **Is it long-horizon agentic coding in a big repo, needs > 32K context, or final production code?** (Salam City systems, app releases) → use existing Claude Code / Codex allowance. Local models on 24 GB can't hold that context.
+-3. **Need a specific hosted model or a cheap bulk run?** → compare on OpenRouter; any credit purchase needs Yasar's approval.
+-4. Never pick by brand or by a launch post. Run the same brief on two candidates and compare outputs.
++## Step 0 — apply the mandatory allocation policy
+ 
+-## Will it fit on 24 GB?
+-- GPU-usable memory is ~16–18 GB by default (`recommendedMaxWorkingSetSize`, printed by llama.cpp on load). Model file + KV cache + everything else open must fit.
+-- Rule of thumb: ≤ 10 GB file = comfortable beside other apps; 13–16 GB = fine with the browser closed; 17–20 GB = tight, short context only; > 20 GB = use hosted.
+-- Prefer MoE with ~2–3B active (A2B/A3B): far faster than dense. Dense 27B ≈ 9 tok/s, too slow for agent loops.
+-- Raising `iogpu.wired_limit_mb` is a system change: ask first, and it resets on reboot.
++| Task / context | Who leads |
++|---|---|
++| Important, urgent, flagship, commercial or customer-facing project; orchestration/architecture; creative direction, concept, visual design; complex implementation; critical production decisions/final QA | **Strongest suitable available Claude or Gemini primary agent** (with human owner). GPT/Astra may provide selective independent review/critical assessment/specialist input when allowances permit. |
++| Low-priority non-customer-facing side project; research/experiment; bounded technical implementation; delegated work following an established direction/architecture; additional 3D asset production/optimisation; testing, troubleshooting, regression checks; documentation/repetitive tasks; later-phase support under a stronger primary | **DeepSeek V4.1 Flash may be used as a supplementary resource** (not the primary for important projects). |
++
++- **No fixed percentage** for DeepSeek. Allocate by project importance, task complexity, creative requirement and demonstrated capability.
++- **Never silently downgrade** the primary model because of quota. Record the limitation, continue only safe supplementary work, and ask the owner if quality-critical work is blocked.
++- Record the actual provider/model ID and harness in the brief/log for every role (no unverified model claims).
++- DeepSeek may lead isolated experiments/low-priority side projects where its creative limitations are acceptable.
++
++## Then choose the concrete engine/model
++
++1. **Private/offline/high-volume simple jobs** → local model on the M4 Pro 24 GB first (summaries, classification, renaming, alt text, local code Q&A).
++2. **Long-horizon agentic coding in a big repo, >32K context, flagship production code** → existing **Claude Code / Codex / Gemini** allowance with the strongest suitable model. Local 24 GB models cannot hold that context; do not silently substitute a cheaper model.
++3. **Specific hosted model or cheap bulk run** → compare on existing allowance first; any OpenRouter/API credit purchase needs Yasar's approval. DeepSeek via OpenCode Go/OpenRouter is a supplementary option for bounded tasks, not a cost-driven default for important work.
++4. Never pick by brand or launch post. Run the same brief on candidates and compare outputs.
+ 
+-## Free-first choice table
+-| Job | First choice | Fallback | Notes |
++## Task routing examples
++
++| Job | Lead | Supplementary allowed | Notes |
+ |---|---|---|---|
+-| Quick local text jobs | Qwen3.5-9B Q4 via Ollama/LM Studio | LFM3-1.7B | ~6 GB |
+-| Local agent / tool calls | LFM2.5-24B-A2B MLX 4-bit (13.6 GB) | Edge0-35B-A3B (SSD streaming, ~3 GB active) | Discovered only |
+-| Local coding agent | Recursive Flint 3-bit (14.6 GB, short ctx) | Qwen4-35B-A3B ~3-bit | Compare against hosted on same task |
+-| Local vision | Gemma 4 26B-A4B QAT (16 GB) | Qwen4-35B-A3B (multimodal) | |
+-| Raster → editable SVG reconstruction | DeepSeek direct SVG on existing allowance (default; supervised, sanitize + proofread + owner visual acceptance per asset) | Unlimited-SVG MLX 8-bit (optional raster-only first draft; conditional; not default) | Hybrid refinement closed for efficiency; VTracer non-editable traces only; canonical [research + E03–E05 benchmarks](https://github.com/yasarshehzad/video-motion-production/blob/main/research/vector-svg-production.md) |
+-| Serious coding | Claude Code / Codex allowance | OpenRouter (approval) | |
+-| Cheap bulk API | DeepSeek V4.1 Flash on OpenRouter | InferX GPT-OSS 20B | Paid: approval first |
+-| Speech / TTS in shipped products | Check licence first | — | Woof is non-commercial |
++| Flagship gallery/portfolio/customer site | Claude/Gemini primary | DeepSeek: 3D asset candidates, test/regression, docs under direction; GPT/Astra independent review | Premium direction + human acceptance; see `premium-directed-production` |
++| Flagship game / Salam City phase | Claude/Gemini primary + human art/tech lead | DeepSeek: Forma assets, bounded implementation, tests, optimisation under direction | Forma-first/project constraints win; no silent downgrade |
++| Commercial product film / app promo | Claude/Gemini primary creative lead | DeepSeek: prototypes/bounded scene support, probes, docs under direction; GPT/Astra review | Human viewing/listening mandatory |
++| Low-priority side project / isolated experiment | DeepSeek permitted | Primary review optional | Accept/record creative limitations |
++| Bounded raster→editable SVG reconstruction | Primary designer/Gemini/Claude for flagship marks | DeepSeek direct SVG is an **option** for delegated reconstruction under supervision | Sanitize, proofread text/accents, owner visual acceptance per asset; E03–E05 DeepSeek evidence remains valid for those bounded runs; hybrid refinement closed on efficiency; Unlimited-SVG MLX 8-bit optional raster-only first draft; VTracer non-editable traces only. Canonical research: video-motion-production `research/vector-svg-production.md` |
++| Serious coding | Claude/Gemini strongest suitable | Codex/GPT-5/6 or DeepSeek for bounded sub-tasks/tests | Existing allowances; no brand-based guessing |
++| Local agent/tool calls | Local models (Qwen/Flint/LFM etc.) | — | Capacity/quant notes in `research/local-models-m4-pro-24gb.md` |
++| Speech/TTS in shipped products | Check licence first | — | Woof non-commercial etc. |
++
++## Will it fit on 24 GB?
++- GPU-usable memory is ~16–18 GB by default (`recommendedMaxWorkingSetSize`, printed by llama.cpp on load). Model file + KV cache + everything else open must fit.
++- Rule of thumb: ≤10 GB file = comfortable beside other apps; 13–16 GB = fine with the browser closed; 17–20 GB = tight, short context only; >20 GB = use hosted.
++- Prefer MoE with ~2–3B active (A2B/A3B): faster than dense. Dense 27B ≈9 tok/s, too slow for agent loops.
++- Raising `iogpu.wired_limit_mb` is a system change: ask first; it resets on reboot.
+ 
+ ## Acceptance checks
+-- Same prompt, same files, same context size for each candidate; record model, quant, file size, runtime, tok/s, peak memory pressure, and output defects in `benchmarks/`.
+-- Local candidate passes only if it completes the task with no more fixes than the hosted baseline needed, at usable speed (≥ ~15 tok/s for interactive work).
++- Same prompt, same files, same context size for each candidate; record model, quant, file size, runtime, tok/s, peak memory pressure and output defects in `benchmarks/`.
++- Local candidate passes only if it completes with no more fixes than the hosted baseline and at usable speed (≥~15 tok/s interactive).
+ - Check licence (commercial use, revenue thresholds, non-commercial clauses) before any output ships.
++- Confirm the permanent policy was followed: strongest suitable primary for important work; no silent downgrade; actual model IDs recorded.
+ 
+ ## Pitfalls
+-- Ollama default tags can pull a bigger quant than fits (Qwen3.6's default is 23–24 GB).
++- Ollama default tags can pull a bigger quant than fits (Qwen3.6 default is 23–24 GB).
+ - "Uncensored" re-uploads and gated community posts: skip; use official weights.
+ - Free hosted models may log or train on prompts: no private code or user data.
+ - Benchmarks on an RTX 5090 or M5 Pro don't transfer to this Mac.
++- Older notes in benchmarks/ research/ that say "primary model: DeepSeek" describe historical runs, not current allocation policy.
+diff --git a/skills/premium-directed-production/SKILL.md b/skills/premium-directed-production/SKILL.md
+new file mode 100644
+index 0000000..edf74c0
+--- /dev/null
++++ b/skills/premium-directed-production/SKILL.md
+@@ -0,0 +1,30 @@
++---
++name: premium-directed-production
++description: Use for flagship, commercial, customer-facing or ambiguous creative projects (websites, games, product films, campaigns). Runs concept/independent draft → premium-model direction → production → control-only premium refinement with frozen outputs, matched evidence and human acceptance. Replaces the DeepSeek-primary hybrid-creative-direction draft from Benchmark 06.
++---
++# Premium-directed production (Stage A → B → C)
++
++Status: **Adopted workflow candidate from Benchmark 06** (evidence-tested across a website, a game and a product film). Governed by the permanent [model allocation policy](../model-allocation-policy/SKILL.md) (18 Dec 2026): the strongest suitable Claude/Gemini primary leads direction, creative core, complex implementation and final QA recommendation; DeepSeek may do supplementary delegated production; GPT/Astra can provide selective independent review. Not owner-validated for client release; human acceptance and device checks remain mandatory.
++
++Source evidence: Benchmark 06 `Deep End` (website), `Fenlight` (game), `ORLA Aperitivo` (motion) — https://github.com/yasarshehzad/benchmark-06-autonomous-creative-studio · `reports/comparison.html`, `reports/critics.html`.
++
++## Procedure
++
++0. **Choose the lead under policy.** Name the primary model/agent and any supplementary agents in the brief. For flagship/commercial/customer-facing work the lead is the strongest suitable Claude or Gemini model. Do not use a fixed percentage for DeepSeek; never silently downgrade the primary if quota is hit — record the limitation and ask the owner if quality-critical work is blocked.
++1. **Stage A — concept / independent draft.** Produce 3 genuinely different concepts or campaign directions plus a representative prototype, asset set or animated film in `projects/<p>/stage-a/`. The strongest primary owns concept and art direction; DeepSeek may be delegated bounded drafting/asset/QA tasks under a crisp brief. Require real captures, report and limitations. Freeze with `freeze_stage.py` (SHA-256).
++2. **Stage B — premium direction (not execution).** The premium director (primary Claude/Gemini lead, optionally an independent Claude Opus/GPT/Astra review) reads the brief, Stage A report and actual captures, then writes one direction document: keep / cut / add; palette hex roles; typography/copy; composition/camera; material/asset priorities; motion beats/timings; 8–12 testable instructions; 2–3 Stage C controls to expose. No production code in the direction pass.
++3. **Stage B — production.** Primary-led specialist builders implement with file ownership (DeepSeek allowed for delegated 3D asset production, bounded implementation, tests, docs, later-phase support). Freeze B; build matched A/B comparisons at native aspect ratio.
++4. **Stage C — limited premium refinement.** Copy B → C; expose exactly three runtime control files (theme/tokens, copy, scene/tuning/timeline). The premium director edits only those controls; builders re-render/capture and run QA; revert any regression; freeze C. Direct control edits give the cleanest attribution.
++5. **Gates.** Counted text inventory (zero decorative microtext; film text budgets, e.g. 0 free / ≤2 hero / ≤2 vertical / 1 cutdown); real-browser QA desktop + 390 px coarse pointer; measured fps/draw calls/triangles; ffprobe + EBU R128 + contact sheets; separate technical QA from human creative acceptance. AI critic scores are evidence, not proof of exceptional quality.
++
++## Evidence to keep
++- Frozen `stage-a/`, `stage-b/`, `stage-c/` with manifests; Opus/premium direction docs; Stage C edit notes.
++- Native-aspect matched sheets (A→B→C, B→C) with labels outside image cells; DOM text inventory; QA/perf JSON; media probes/loudness; contact sheets; working recording.
++- Honest limitations: same-model critics are not human experts; stills cannot judge motion, audio or interaction; physical-device tests and owner viewing remain open.
++
++## Pitfalls
++- Do not claim Stage B gains solely from premium direction: extra time/specialists confound. Stage C control-only edits are the clean attribution.
++- Direction must be specific (values, copy, poses, cuts), not adjectives. Make the director open the actual images.
++- Expose control files **before** Stage C; never have the director edit code.
++- Never use DeepSeek as the silent fallback when the primary model is quota-limited; stop and document.
++- Do not let accounts/self-scores replace owner acceptance.
+-- 
+2.54.0 (Apple Git-157)
+

@@ -1,8 +1,11 @@
-# D · Motion & commercial product film workflow (SORREL-tested)
+# D · Motion & commercial product film workflow (ORLA Aperitivo-tested)
 
 **Use when:** a fictional or real physical product needs a premium campaign film, vertical social cut, short cutdown, key visuals and reusable source.
 **Canonical homes:** `video-motion-production` (`code-based-motion`, `product-explainers`, `video-quality`, `research/code-motion.md`), `design-system-library` (design references / brand), `3d-asset-production` (product model, materials).
-**Evidence:** Project C (SORREL) Stage A/B/C, `evidence/motion/`, `docs/reports/motion.md`.
+**Evidence:** Project C (**ORLA Aperitivo**) Stage A/B/C, `evidence/motion/`, `docs/reports/motion.md`.
+
+> **Dated model-allocation update — 18 December 2026 (supersedes the model routing written on 17 December 2026).** This workflow was piloted in Benchmark 06 under the former experimental split (DeepSeek V4.1 Flash 1214 production; verified Claude Opus 5.5 direction). The owner's **permanent model allocation policy** now governs every project: the strongest suitable available **Claude or Gemini** primary agent leads important, urgent, flagship, commercial and customer-facing work, orchestration/architecture, creative direction, concept and visual design, complex implementation, critical decisions and final QA. **GPT/Astra** may be used selectively for independent review, critical assessment and specialist tasks when allowances permit. **DeepSeek V4.1 Flash is supplementary only** — low-priority/non-customer side projects, research and experimentation, bounded delegated work under established direction/architecture, additional 3D asset production/optimisation, testing/troubleshooting/regression, documentation/repetitive work, later-phase support under a stronger primary, and isolated low-priority experiments where its limits are acceptable. **No fixed percentage.** Never silently downgrade the primary model because of quota pressure: record the blocker, continue only safe supplementary work, and ask the owner if the quality-critical path stays blocked. Canonical policy: `ai-development-playbook/skills/model-allocation-policy/SKILL.md`; premium-directed workflow: `ai-development-playbook/skills/premium-directed-production/SKILL.md`. B06's Stage A/B/C mechanics, gates and measurements remain valid evidence; model names below are updated to the permanent policy.
+
 
 ## D1. Creative campaign development
 

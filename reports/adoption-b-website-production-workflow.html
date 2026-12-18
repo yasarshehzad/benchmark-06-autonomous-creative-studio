@@ -1,16 +1,19 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>B · Website production workflow (HALDE-tested) — Benchmark 06</title>
-<meta name="description" content="B · Website production workflow (HALDE-tested) — Benchmark 06, The Autonomous Creative Studio.">
+<title>B · Website production workflow (Deep End-tested) — Benchmark 06</title>
+<meta name="description" content="B · Website production workflow (Deep End-tested) — Benchmark 06, The Autonomous Creative Studio.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
 <body class="report-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
 <main class="report-wrap" id="main">
-<article class="report-body"><h1>B · Website production workflow (HALDE-tested)</h1>
+<article class="report-body"><h1>B · Website production workflow (Deep End-tested)</h1>
 <p><strong>Use when:</strong> an original brand website, gallery/cultural site, immersive 3D landing page or concept site must feel art-directed rather than templated.
-<strong>Canonical homes:</strong> <code>design-system-library</code> (<code>web-art-direction</code>, <code>design-review</code>, <code>visual-identity</code>), <code>ai-development-playbook</code> (<code>creative-web-production</code>, <code>visual-quality-gate</code>), with hybrid stage gates from this package.
-<strong>Evidence:</strong> Project A (HALDE) Stage A/B/C, <code>evidence/website/</code>, <code>evidence/critics/</code>, <code>docs/reports/website.md</code>.</p>
+<strong>Canonical homes:</strong> <code>design-system-library</code> (<code>web-art-direction</code>, <code>design-review</code>, <code>visual-identity</code>), <code>ai-development-playbook</code> (<code>creative-web-production</code>, <code>visual-quality-gate</code>), with premium-directed Stage A/B/C gates from this package.
+<strong>Evidence:</strong> Project A (<strong>Deep End</strong>) Stage A/B/C, <code>evidence/website/</code>, <code>evidence/critics/</code>, <code>docs/reports/website.md</code>.</p>
+<blockquote>
+<p><strong>Dated model-allocation update — 18 December 2026 (supersedes the model routing written on 17 December 2026).</strong> This workflow was piloted in Benchmark 06 under the former experimental split (DeepSeek V4.1 Flash 1214 production; verified Claude Opus 5.5 direction). The owner&#39;s <strong>permanent model allocation policy</strong> now governs every project: the strongest suitable available <strong>Claude or Gemini</strong> primary agent leads important, urgent, flagship, commercial and customer-facing work, orchestration/architecture, creative direction, concept and visual design, complex implementation, critical decisions and final QA. <strong>GPT/Astra</strong> may be used selectively for independent review, critical assessment and specialist tasks when allowances permit. <strong>DeepSeek V4.1 Flash is supplementary only</strong> — low-priority/non-customer side projects, research and experimentation, bounded delegated work under established direction/architecture, additional 3D asset production/optimisation, testing/troubleshooting/regression, documentation/repetitive work, later-phase support under a stronger primary, and isolated low-priority experiments where its limits are acceptable. <strong>No fixed percentage.</strong> Never silently downgrade the primary model because of quota pressure: record the blocker, continue only safe supplementary work, and ask the owner if the quality-critical path stays blocked. Canonical policy: <code>ai-development-playbook/skills/model-allocation-policy/SKILL.md</code>; premium-directed workflow: <code>ai-development-playbook/skills/premium-directed-production/SKILL.md</code>. B06&#39;s Stage A/B/C mechanics, gates and measurements remain valid evidence; model names below are updated to the permanent policy.</p>
+</blockquote>
 <h2>B1. Reference-led design process</h2>
 <p>References are for <strong>jobs and standards</strong>, never for copied layouts, logos or copy.</p>
 <ol>
@@ -30,32 +33,32 @@
 </tr>
 </thead>
 <tbody><tr>
-<td><strong>A — Independent concept prototypes</strong></td>
-<td>DeepSeek website designer</td>
+<td><strong>A — Concept prototypes</strong></td>
+<td>Primary Claude/Gemini lead (DeepSeek may assist with bounded prototyping/QA under direction)</td>
 <td>3 genuinely different identities/directions as static clickable pages; each with name, idea, type/colour, layout, imagery logic, real copy; selected concept gets a representative working 3D prototype</td>
-<td>Frozen <code>stage-a/</code> + report + real captures at 1440×900 and 390×844; no Opus input</td>
+<td>Frozen <code>stage-a/</code> + report + real captures at 1440×900 and 390×844; no premium Stage B direction input</td>
 </tr>
 <tr>
 <td><strong>B — Premium creative direction</strong></td>
-<td>Claude Opus (verified session) + producer packet</td>
+<td>Strongest Claude/Gemini primary (B06 used verified Claude Opus 5.5; GPT/Astra optional independent review) + producer packet</td>
 <td>Direction doc: keep/cut/add; one-sentence concept + signature moment; palette hex roles; type roles; composition rules; copy (hero/CTA); imagery/light direction; 3D choreography; 8–12 prioritized testable instructions; Stage C focus</td>
-<td>Opus inspected actual Stage A images + report; directions reference concrete files/strings; no code written by Opus</td>
+<td>Director inspected actual Stage A images + report; directions reference concrete files/strings; no code written in the direction pass</td>
 </tr>
 <tr>
 <td><strong>B — Production build</strong></td>
-<td>DeepSeek website + implementation specialist (and architectural visualisation specialist for imagery/3D)</td>
+<td>Primary-led website/implementation specialists (Claude/Gemini lead; DeepSeek bounded delegated implementation, imagery or QA under established direction)</td>
 <td>Complete responsive site, original imagery, live 3D gallery, fallback, loading/perf, QA</td>
 <td>Frozen <code>stage-b/</code> + matched A/B captures + text inventory + QA/perf + honest gaps</td>
 </tr>
 <tr>
 <td><strong>C — Limited refinement</strong></td>
-<td>Claude Opus edits designated controls (<code>theme.css</code>, copy/controls) + DeepSeek rebuild/capture</td>
+<td>Premium director (Claude/Gemini lead) edits designated controls (<code>theme.css</code>, copy/controls) + builders rebuild/capture (DeepSeek may handle delegated re-render/QA)</td>
 <td>≤6 surgical edits; no scope expansion; <code>REFINEMENT.md</code></td>
 <td>Frozen <code>stage-c/</code> + matched B/C captures + regression QA; revert any failing edit with note</td>
 </tr>
 </tbody></table>
-<p><strong>Opus packet contents:</strong> project brief, Stage A report, 3-image labelled contact sheet (hero/full-page/mobile per concept), selected prototype key frames, constraints. Always tell Opus to open the images with Read; ask for specific visual decisions and exact copy, not adjectives.</p>
-<h2>B3. DeepSeek implementation workflow</h2>
+<p><strong>Direction packet contents:</strong> project brief, Stage A report, 3-image labelled contact sheet (hero/full-page/mobile per concept), selected prototype key frames, constraints. Always tell the premium director to open the images with Read; ask for specific visual decisions and exact copy, not adjectives.</p>
+<h2>B3. Implementation workflow (primary-led; DeepSeek bounded delegated support optional)</h2>
 <ol>
 <li><strong>Keep the product&#39;s own design</strong> if one exists; for a new brand, create the identity from the direction (wordmark, type pair, palette roles, grid, imagery rules).</li>
 <li><strong>Typography restraint (hard rules):</strong><ul>
@@ -94,7 +97,7 @@
 <li><input disabled="" type="checkbox"> <strong>Reduced motion:</strong> emulation shows animations/auto camera disabled, content/state intact.</li>
 <li><input disabled="" type="checkbox"> <strong>Performance:</strong> 6 s rAF sample after warm-up on M4 Pro (<code>perf_generic.mjs</code>): fps, p95 frame, renderer tris/calls, initial transfer/image/video bytes; WebGL scene lazy-loads. No physical-phone claim from emulation.</li>
 <li><input disabled="" type="checkbox"> <strong>Matched comparisons:</strong> native-aspect sheets for concept explorations, Stage A vs B, B vs C, desktop + mobile.</li>
-<li><input disabled="" type="checkbox"> <strong>Independent critic + owner gate:</strong> fresh read-only same-model critics on neutral labels (2 if possible); spread reported; owner acceptance recorded separately.</li>
+<li><input disabled="" type="checkbox"> <strong>Independent critic + owner gate:</strong> fresh read-only blind critics on neutral labels (strongest suitable independent model/session where allowances permit; same-model disclosed if not); spread reported; AI scores are evidence only; owner acceptance recorded separately.</li>
 </ul>
 <h2>B6. Common failure modes and fixes</h2>
 <table>
@@ -106,7 +109,7 @@
 </thead>
 <tbody><tr>
 <td>Looks like a generic editorial template</td>
-<td>Force three different concept prototypes; pick a signature architectural/typographic idea; let Opus make concrete composition/type calls; build the 3D scene around one owning image</td>
+<td>Force three different concept prototypes; pick a signature architectural/typographic idea; let the premium director make concrete composition/type calls; build the 3D scene around one owning image</td>
 </tr>
 <tr>
 <td>Micro-label creep</td>

@@ -3,6 +3,8 @@
 **Three original works. One production system.**
 DeepSeek V4.1 Flash 1214 production × verified Claude Opus 5.5 creative direction.
 
+> **Dated model-allocation supersession — 18 Dec 2026.** This repository records Benchmark 06 as run on 17 December 2026 under the former experimental split (DeepSeek production + verified Claude Opus 5.5 direction). The owner's **permanent model allocation policy** now governs all new work: strongest suitable available **Claude or Gemini** primary leads important, flagship, commercial and customer-facing projects, orchestration, creative direction, complex implementation and final QA; GPT/Astra may selectively review; **DeepSeek V4.1 Flash is supplementary only** (bounded/delegated tasks, research, additional 3D assets, tests, docs, later-phase support, low-priority side projects). No fixed percentage; never silently downgrade on quota. Canonical policy lives in `ai-development-playbook/skills/model-allocation-policy/SKILL.md`; premium-directed workflow in `skills/premium-directed-production/SKILL.md`. Report answer 13 is superseded; scores and B06 evidence are unchanged.
+
 **Showcase:** https://yasarshehzad.github.io/benchmark-06-autonomous-creative-studio/
 
 ## What is here
@@ -17,7 +19,7 @@ DeepSeek V4.1 Flash 1214 production × verified Claude Opus 5.5 creative directi
 | [`motion/`](motion/index.html) | **ORLA Aperitivo** campaign page: 28.5 s branded + typography-free hero, 14 s vertical, 6 s cutdown, 4 key visuals, Stage A prototypes (all films in `motion/films/`) |
 | [`evidence/`](evidence/index.html) | Matched comparison sheets, raw QA JSON, media probes, blind critic outputs, freeze manifests |
 | [`reports/`](reports/index.html) | Final report with 13 answers, project/comparison/critic/performance/QA/subtraction/usage/preservation reports, Opus directions, adoption package, stage C refinements |
-| [`adoption/`](adoption/) | Shared studio kit (scripts + prompt templates) and prepared patches for the five knowledge repositories |
+| [`adoption/`](adoption/) | Shared studio kit (scripts + prompt templates), regenerated patches and the five open, unmerged knowledge-repository PRs |
 | [`source/`](source/) | Website/Game/Motion production sources, Forma `.forma`+`.glb`, Blender scripts, stage builder reports |
 
 ## Headline results
@@ -30,11 +32,13 @@ DeepSeek V4.1 Flash 1214 production × verified Claude Opus 5.5 creative directi
 
 \*Two fresh same-model (DeepSeek V4.1 Flash 1214) blind critics per project, neutral shuffled labels, 85% rubric weight coverage (motion/interaction and technical performance unassessed from stills). Not human experts; owner acceptance remains the final gate.
 
-## How it was made
+## How it was made (historical record — former allocation)
 
 - **Stage A — DeepSeek independent:** 3 concepts/directions + representative prototype/films per project, frozen.
 - **Stage B — Opus direction + DeepSeek production:** verified `claude-opus-5-5` read real captures and wrote a specific keep/cut/add direction; DeepSeek specialists built; frozen.
 - **Stage C — Opus control-only refinement:** Opus edited only 3 runtime control files per project (theme/copy/scene|timeline|tuning); DeepSeek re-rendered/re-captured and ran QA; frozen.
+
+*Under the permanent policy (18 Dec 2026), this Stage A/B/C freeze-and-control mechanics transfers to a strongest Claude/Gemini primary with DeepSeek supplementary; the DeepSeek-primary split above is historical evidence only.*
 
 **Costs:** incremental $0.00. Existing OpenCode Go subscription reported $0 per step; existing Claude Code team subscription list-price equivalent $9.05 across 8 calls (2 probes, 3 directions, 3 refinements). See [`reports/usage.html`](reports/usage.html).
 

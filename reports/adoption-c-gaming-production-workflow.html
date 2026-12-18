@@ -1,22 +1,25 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>C · Game production workflow (FENLIGHT-tested) — Benchmark 06</title>
-<meta name="description" content="C · Game production workflow (FENLIGHT-tested) — Benchmark 06, The Autonomous Creative Studio.">
+<title>C · Game production workflow (Fenlight-tested) — Benchmark 06</title>
+<meta name="description" content="C · Game production workflow (Fenlight-tested) — Benchmark 06, The Autonomous Creative Studio.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
 <body class="report-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
 <main class="report-wrap" id="main">
-<article class="report-body"><h1>C · Game production workflow (FENLIGHT-tested)</h1>
+<article class="report-body"><h1>C · Game production workflow (Fenlight-tested)</h1>
 <p><strong>Use when:</strong> a small original browser game / explorable world must be designed, built and finished from scratch with a complete loop, original characters and measured quality.
 <strong>Canonical homes:</strong> <code>game-development-framework</code> (<code>WORKFLOW.md</code>, <code>game-dev-orchestration</code>, <code>graphics-rendering</code>, <code>locomotion-quality</code>, <code>modular-environment-kit</code>, <code>game-ui-ux</code>, <code>game-testing</code>, <code>mobile-performance</code>, <code>visual-quality-gate</code>), <code>3d-asset-production</code> (<code>forma</code>, <code>blender</code>, <code>character-generation</code>, <code>rigging</code>, <code>animation</code>, <code>asset-optimisation</code>), <code>ai-development-playbook</code> (<code>failure-transparency</code>, <code>environmental-qa</code>, <code>character-qa</code>).
-<strong>Evidence:</strong> Project B (FENLIGHT) Stage A/B/C, <code>evidence/game/</code>, <code>evidence/critics/</code>, <code>docs/reports/game.md</code>.</p>
+<strong>Evidence:</strong> Project B (<strong>Fenlight</strong>) Stage A/B/C, <code>evidence/game/</code>, <code>evidence/critics/</code>, <code>docs/reports/game.md</code>.</p>
+<blockquote>
+<p><strong>Dated model-allocation update — 18 December 2026 (supersedes the model routing written on 17 December 2026).</strong> This workflow was piloted in Benchmark 06 under the former experimental split (DeepSeek V4.1 Flash 1214 production; verified Claude Opus 5.5 direction). The owner&#39;s <strong>permanent model allocation policy</strong> now governs every project: the strongest suitable available <strong>Claude or Gemini</strong> primary agent leads important, urgent, flagship, commercial and customer-facing work, orchestration/architecture, creative direction, concept and visual design, complex implementation, critical decisions and final QA. <strong>GPT/Astra</strong> may be used selectively for independent review, critical assessment and specialist tasks when allowances permit. <strong>DeepSeek V4.1 Flash is supplementary only</strong> — low-priority/non-customer side projects, research and experimentation, bounded delegated work under established direction/architecture, additional 3D asset production/optimisation, testing/troubleshooting/regression, documentation/repetitive work, later-phase support under a stronger primary, and isolated low-priority experiments where its limits are acceptable. <strong>No fixed percentage.</strong> Never silently downgrade the primary model because of quota pressure: record the blocker, continue only safe supplementary work, and ask the owner if the quality-critical path stays blocked. Canonical policy: <code>ai-development-playbook/skills/model-allocation-policy/SKILL.md</code>; premium-directed workflow: <code>ai-development-playbook/skills/premium-directed-production/SKILL.md</code>. B06&#39;s Stage A/B/C mechanics, gates and measurements remain valid evidence; model names below are updated to the permanent policy.</p>
+</blockquote>
 <h2>C1. Premise, scope and vertical slice (Stage A → B direction)</h2>
 <ol>
 <li><strong>Original premise first:</strong> one sentence (who you are, where, what you must do before time/light changes), a visual identity that cannot be mistaken for prior work (palette, light, architecture, material language), a clear completion image. Explore 3 concepts before committing; avoid islands/pastel villages/lamps from prior benchmarks.</li>
 <li><strong>Keep the world compact:</strong> target a 5-minute loop in a 40–60 m authored space with 3–4 zones; polished ground-level composition beats a large map. Write explicit non-goals (no inventories, combat, procedural biomes, day-night sliders unless they directly serve the loop).</li>
 <li><strong>Vertical slice first (Stage A):</strong> one controllable character, one supporting character, 3 interactions, a progress state, completion; playable end-to-end before art polish. Freeze with captures, report, <code>.forma</code> sources and metrics.</li>
-<li><strong>Premium direction (Opus):</strong> review actual Stage A overview + ground + gameplay captures; returns keep/cut/add, one-sentence world/character direction, palette/lighting roles, composition fixes, character silhouette/colour notes, gameplay/HUD/camera feel instructions, prioritized testable steps. Do not let direction expand scope beyond the compact loop.</li>
+<li><strong>Premium direction (strongest Claude/Gemini primary; B06 used verified Claude Opus 5.5):</strong> review actual Stage A overview + ground + gameplay captures; return keep/cut/add, one-sentence world/character direction, palette/lighting roles, composition fixes, character silhouette/colour notes, gameplay/HUD/camera feel instructions, prioritized testable steps. Do not let direction expand scope beyond the compact loop.</li>
 </ol>
 <h2>C2. Forma environment asset pipeline (principal authoring tool)</h2>
 <ul>
@@ -59,7 +62,7 @@
 <li><strong>Performance:</strong> 6 s rAF after warm-up at hub/gameplay and completion view; report fps/p95, tris, draw calls, texture/asset bytes; check mobile coarse-pointer profile (no heavy post).</li>
 <li><strong>Recording:</strong> start a local server; drive a scripted real playthrough (keyboard + teleports only for camera pacing where noted; no fake state) and capture frames or Playwright video → ffmpeg H.264 1440×900 24/30 fps with UI visible; sample frames to confirm the recording shows movement, interaction, progress and completion. Note any capture-only camera choices.</li>
 <li><strong>Visual evidence:</strong> native-aspect sheets for overview/hub, ground views, characters (turnaround + in-game), each interaction, completion, mobile; Stage A/B/C matched captures; optional recording.</li>
-<li><strong>Critics/owner:</strong> keep the strongest prior assets; fresh read-only same-model critics on neutral stage labels; report scores + spread + unassessed motion; owner plays the game (final acceptance).</li>
+<li><strong>Critics/owner:</strong> keep the strongest prior assets; fresh read-only blind critics on neutral stage labels (strongest suitable independent model/session where allowances permit; same-model disclosed if not); report scores + spread + unassessed motion. AI critic scores are evidence, not proof of exceptional quality; owner plays the game, reviews animation/audio and gives final acceptance.</li>
 </ul>
 <h2>C7. Common failure modes and fixes</h2>
 <table>

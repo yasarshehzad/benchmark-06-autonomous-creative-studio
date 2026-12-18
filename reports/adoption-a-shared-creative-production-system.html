@@ -1,17 +1,20 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>A · Shared creative production system (v1.0) — Benchmark 06</title>
-<meta name="description" content="A · Shared creative production system (v1.0) — Benchmark 06, The Autonomous Creative Studio.">
+<title>A · Shared creative production system (v1.1 — policy updated 18 Dec 2026) — Benchmark 06</title>
+<meta name="description" content="A · Shared creative production system (v1.1 — policy updated 18 Dec 2026) — Benchmark 06, The Autonomous Creative Studio.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../showcase.css"></head>
 <body class="report-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
 <main class="report-wrap" id="main">
-<article class="report-body"><h1>A · Shared creative production system (v1.0)</h1>
+<article class="report-body"><h1>A · Shared creative production system (v1.1 — policy updated 18 Dec 2026)</h1>
 <p><strong>Status:</strong> adopted for pilot use after Benchmark 06; owner acceptance pending. This is a workflow package, not a new platform. It wires into the existing knowledge repositories (<code>ai-development-playbook</code>, <code>design-system-library</code>, <code>game-development-framework</code>, <code>3d-asset-production</code>, <code>video-motion-production</code>) and the scripts in <code>adoption/shared-kit/</code>.</p>
+<blockquote>
+<p><strong>Dated model-allocation update — 18 December 2026 (supersedes the model routing written on 17 December 2026).</strong> This workflow was piloted in Benchmark 06 under the former experimental split (DeepSeek V4.1 Flash 1214 production; verified Claude Opus 5.5 direction). The owner&#39;s <strong>permanent model allocation policy</strong> now governs every project: the strongest suitable available <strong>Claude or Gemini</strong> primary agent leads important, urgent, flagship, commercial and customer-facing work, orchestration/architecture, creative direction, concept and visual design, complex implementation, critical decisions and final QA. <strong>GPT/Astra</strong> may be used selectively for independent review, critical assessment and specialist tasks when allowances permit. <strong>DeepSeek V4.1 Flash is supplementary only</strong> — low-priority/non-customer side projects, research and experimentation, bounded delegated work under established direction/architecture, additional 3D asset production/optimisation, testing/troubleshooting/regression, documentation/repetitive work, later-phase support under a stronger primary, and isolated low-priority experiments where its limits are acceptable. <strong>No fixed percentage.</strong> Never silently downgrade the primary model because of quota pressure: record the blocker, continue only safe supplementary work, and ask the owner if the quality-critical path stays blocked. Canonical policy: <code>ai-development-playbook/skills/model-allocation-policy/SKILL.md</code>; premium-directed workflow: <code>ai-development-playbook/skills/premium-directed-production/SKILL.md</code>. B06&#39;s Stage A/B/C mechanics, gates and measurements remain valid evidence; model names below are updated to the permanent policy.</p>
+</blockquote>
 <h2>A1. Operating principles</h2>
 <ol>
-<li><strong>Taste is a separate job from production.</strong> DeepSeek V4.1 Flash 1214 is the default production model for concepts, assets, code, motion, QA and critics. Claude Opus is used sparingly as independent creative director (Stage B direction) and final refinement editor (Stage C) — never as a routine coder.</li>
+<li><strong>Premium-led creative core; supplementary support.</strong> Under the permanent policy (18 Dec 2026) the strongest suitable Claude or Gemini primary leads concept, art direction, visual design, architecture, complex implementation, critical decisions and final QA; GPT/Astra may provide selective independent review. DeepSeek V4.1 Flash is supplementary (bounded delegated implementation/asset production/QA/docs under established direction, research, low-priority side projects) — not a fixed-percentage production default. The B06 pilot used DeepSeek-heavy production + Opus direction; that allocation is superseded, while the Stage A/B/C freeze-and-control mechanics remain.</li>
 <li><strong>Freeze before review.</strong> Every stage writes to its own directory and ends with a <code>FREEZE.json</code> hash manifest. Later stages copy; they never overwrite.</li>
 <li><strong>Proof obligations.</strong> Each agent leaves a written report, real captures/logs and an honest limitation list before polish. Claims without evidence are treated as unverified.</li>
 <li><strong>Subtraction is a gate.</strong> Public pages and films pass a counted text inventory (zero decorative microtext; no uppercase styling unless meaningful; no sub-12.5 px text).</li>
@@ -20,89 +23,90 @@
 <li><strong>No production changes by benchmark work.</strong> Integration reaches active projects only through owner-approved isolated branches/PRs and project-specific gates.</li>
 </ol>
 <h2>A2. Studio roles, ownership and routing</h2>
+<p><em>The table states the adopted allocation under the 18 Dec 2026 policy. The 17 Dec B06 evidence runs were produced under the former split (DeepSeek production + verified Opus direction); see the report for what actually ran.</em></p>
 <table>
 <thead>
 <tr>
 <th>Role</th>
-<th>Primary model</th>
+<th>Lead under permanent policy</th>
 <th>Owns</th>
 <th>Core outputs / gate</th>
 <th>Must not</th>
 </tr>
 </thead>
 <tbody><tr>
-<td><strong>Executive producer</strong></td>
-<td>DeepSeek V4.1 Flash 1214</td>
+<td><strong>Executive producer / orchestrator</strong></td>
+<td>Primary Claude/Gemini (DeepSeek may maintain logs, docs and QA evidence under direction)</td>
 <td>Workspace, repo, briefs, logs, preservation, stage freezes, integration review, final verification, usage ledger, publication</td>
 <td>Run plan, prompt files, ownership map, QA evidence, final report, published artifact</td>
-<td>Quietly take over specialist work; alter prior work; claim unverified tools</td>
+<td>Quietly take over specialist work; alter prior work; claim unverified tools; downgrade the primary model silently</td>
 </tr>
 <tr>
 <td><strong>Premium creative director</strong></td>
-<td>Claude Opus (best authorised Opus via subscription session; verified identity in <code>logs/agents/*.meta.json</code>)</td>
-<td>Stage B critique + art direction; Stage C limited refinement edits</td>
+<td>Strongest suitable Claude/Gemini primary (B06 used verified Claude Opus 5.5; GPT/Astra optional independent review)</td>
+<td>Concept selection, Stage B critique + art direction; Stage C limited refinement edits</td>
 <td>Written direction with keep/cut/add, visual decisions, copy, typography, timing, priority order; minimal direct Stage C edits to designated config files</td>
 <td>Write routine code; silently expand scope; act as a blind critic</td>
 </tr>
 <tr>
 <td><strong>Website designer + implementation specialist</strong></td>
-<td>DeepSeek</td>
+<td>Primary Claude/Gemini; DeepSeek bounded delegated tasks under established direction</td>
 <td>Brand/site HTML/CSS/JS, responsive composition, accessibility, copy, 3D integration</td>
 <td>3 concepts + selected build; desktop/mobile captures; text inventory; QA; fallback; perf</td>
 <td>Add decorative labels/chips; ship without real-browser checks</td>
 </tr>
 <tr>
 <td><strong>Architectural visualisation specialist</strong></td>
-<td>DeepSeek</td>
+<td>Primary Claude/Gemini for art direction and high-stakes imagery; DeepSeek may execute delegated scene/asset/QA support</td>
 <td>Gallery/exhibition imagery, lighting, camera stills from the real-time scene or Blender</td>
 <td>Original hero/section renders; matched before/after captures; art-direction notes</td>
 <td>Reuse third-party/stock imagery; present CGI as photography if asked</td>
 </tr>
 <tr>
 <td><strong>Environment artist (Forma)</strong></td>
-<td>DeepSeek</td>
+<td>Primary art direction; DeepSeek may handle additional/delegated Forma asset production and optimisation</td>
 <td><code>.forma</code> sources, <code>.glb</code> exports, 4-view previews, kit manifest, layout support</td>
 <td>Authored architecture/ground/props; tri counts; preview contact sheet; known Forma limits</td>
-<td>Use primitives as a substitute for authored assets; author characters in Forma</td>
+<td>Use primitives as a substitute for authored assets; author characters in Forma; bypass project pin</td>
 </tr>
 <tr>
 <td><strong>Character modelling + rigging specialist (Blender)</strong></td>
-<td>DeepSeek</td>
+<td>Primary Claude/Gemini design/rig lead; DeepSeek may handle delegated scripting, variants and re-import QA</td>
 <td>Scripted Blender model/rig/clips; GLB export; turnaround and clip sheets</td>
 <td>Skinned characters with Idle/Walk/interaction clips, verified GLB round-trip, deformation/ground-contact evidence</td>
-<td>Edit only-source <code>.blend</code>; import third-party meshes</td>
+<td>Edit only-source <code>.blend</code>; import third-party meshes; treat stylised rigs as high-fidelity acting</td>
 </tr>
 <tr>
 <td><strong>Gameplay + animation engineer</strong></td>
-<td>DeepSeek</td>
+<td>Primary Claude/Gemini; DeepSeek bounded delegated implementation and tests under direction</td>
 <td>Three.js game loop, controller, camera, collisions, interactions, NPC state, touch controls, fallback, audio, runtime transition blending</td>
 <td>Playable loop, automated checks, fps/tri/draw stats, desktop + coarse-pointer captures, recording</td>
 <td>Expand map mid-production; hide failed interactions</td>
 </tr>
 <tr>
 <td><strong>Motion designer + 3D product artist</strong></td>
-<td>DeepSeek</td>
+<td>Primary Claude/Gemini; DeepSeek bounded delegated scene/material/prototype support under direction</td>
 <td>Brand/product concept, canonical model, timeline, prototypes, typography, render scripts, templates</td>
 <td>3 prototypes, typography-free + branded masters, vertical + cutdown, key visuals, frame sheets</td>
-<td>Animate with linear default slides; add corner labels/specs; exceed 3 brand text moments</td>
+<td>Animate with linear default slides; add corner labels/specs; exceed agreed brand text budget</td>
 </tr>
 <tr>
 <td><strong>Cinematic rendering specialist</strong></td>
-<td>DeepSeek</td>
+<td>Primary lead; DeepSeek may execute delegated frame rendering, encoding and probes</td>
 <td>Deterministic frame renderer, lighting/grade, H.264/AAC encode, web siblings, media probes</td>
 <td><code>renderAt(t)</code> frame capture, ffprobe/loudness, resumable render logs, contact sheets</td>
 <td>Call a still-critic score a motion/audio verdict</td>
 </tr>
 <tr>
 <td><strong>Independent-context critics</strong></td>
-<td>DeepSeek (same-model; disclosed) or human owner</td>
+<td>Primary Claude/Gemini or GPT/Astra independent session where allowance permits; disclosed same-model DeepSeek session only as supplementary regression check</td>
 <td>Read-only neutral-label blind packs, JSON/MD critique</td>
-<td>Scored rubric, confidence, top fixes; spread reported across critics</td>
-<td>Read mappings/reports; see non-neutral labels; judge motion/audio from stills</td>
+<td>Scored rubric, confidence, top fixes; spread reported across critics; limits stated</td>
+<td>Read mappings/reports; see non-neutral labels; judge motion/audio from stills; present AI scores as proof of exceptional quality</td>
 </tr>
 <tr>
 <td><strong>QA + performance specialist</strong></td>
-<td>DeepSeek</td>
+<td>Primary owns acceptance recommendation; DeepSeek may execute delegated automated QA, probes and docs</td>
 <td>Browser checks, interaction tests, fallback test, text inventory, perf sampling, image/media probes, sensitive-data audit</td>
 <td>Scripted pass/fail logs, screenshots, perf JSON, media probe JSON, publication audit</td>
 <td>Fabricate passes; call emulation physical-device acceptance</td>
@@ -110,21 +114,22 @@
 </tbody></table>
 <p><strong>Model routing guideline</strong></p>
 <ul>
-<li>DeepSeek (85–90% of production): concepts, code, Forma/Blender assets, rendering, QA, critics, docs, integration. Use <code>opencode-go/deepseek-v4.1-flash</code> explicitly; keep logs in <code>logs/agents/&lt;id&gt;.jsonl</code>.</li>
-<li>Opus (~10–15%): one independent Stage B direction per project (and optionally a cross-project art-direction arbitration), one limited Stage C refinement pass. Run through the existing Claude Code subscription session (<code>infra/opus_run.sh</code>), model flag <code>opus</code>; confirm <code>canonical_model</code> in the meta JSON before claiming participation. Typical ceiling: ≤3 working calls per project, ≤12 total, no long agent loops.</li>
-<li>Never substitute silently. If the premium model is unavailable or quota-limited, record it and continue with DeepSeek + owner review; do not claim Opus involvement.</li>
+<li><strong>Primary (important, urgent, flagship, commercial, customer-facing; orchestration/architecture; creative direction/design; complex implementation; final QA):</strong> strongest suitable available Claude or Gemini model. Record actual provider/model ID and harness in logs. No silent substitution.</li>
+<li><strong>Selective independent review:</strong> GPT/Astra when available and allowance permits.</li>
+<li><strong>Supplementary:</strong> DeepSeek V4.1 Flash (<code>opencode-go/deepseek-v4.1-flash</code>) for bounded tasks with crisp briefs, acceptance tests and primary/human review — additional 3D assets, delegated implementation, research/experiments, tests/regression, docs/repetitive work, later-phase support, low-priority side projects. <strong>No fixed percentage.</strong></li>
+<li><strong>Quota pressure:</strong> never silently downgrade the primary model. Record the limitation, continue only safe supplementary work, and ask the owner if quality-critical work is blocked.</li>
 </ul>
-<h2>A3. Hybrid handoff protocol (Stage A → B → C)</h2>
-<h3>Stage A — DeepSeek independent production</h3>
+<h2>A3. Premium-directed handoff protocol (Stage A → B → C)</h2>
+<h3>Stage A — Primary-led concept / independent draft</h3>
 <ul>
-<li>Input: project brief + historical lessons + tool constraints. <strong>No Opus direction.</strong></li>
+<li>Input: project brief + historical lessons + tool constraints. <strong>No Stage B direction input.</strong> The strongest Claude/Gemini primary leads concept and art direction; DeepSeek may be delegated bounded prototyping/assets/QA under a crisp brief. (The 17 Dec B06 pilot ran Stage A with DeepSeek independently, recorded as historical evidence.)</li>
 <li>Work in <code>projects/&lt;project&gt;/stage-a/</code>; produce multiple concepts where required plus a representative working prototype.</li>
 <li><strong>Freeze:</strong> copy/finalise <code>stage-a/</code>, write <code>stage-a/REPORT.md</code>, captures in <code>stage-a/evidence/</code>, record <code>FREEZE.json</code> (sha256 of all files, UTC timestamp, stage, model) and cost/time from logs. Directory becomes read-only to later stages.</li>
 </ul>
 <h3>Stage B — Premium-directed production</h3>
 <ul>
-<li>Executive producer builds a <strong>direction packet</strong> for Opus: crisp project brief, Stage A report, current constraints, neutrally labelled contact sheet(s) of actual Stage A files, and the paths to inspect. Opus uses <code>Read</code> on images and text; never rely on filenames alone.</li>
-<li>Opus returns a compact direction document saved as <code>docs/directions/&lt;project&gt;-stage-b.md</code>:<ol>
+<li>Executive producer builds a <strong>direction packet</strong> for the premium director (strongest Claude/Gemini primary; B06 used verified Claude Opus 5.5): crisp project brief, Stage A report, current constraints, neutrally labelled contact sheet(s) of actual Stage A files, and the paths to inspect. The director uses <code>Read</code> on images and text; never rely on filenames alone.</li>
+<li>The director returns a compact direction document saved as <code>docs/directions/&lt;project&gt;-stage-b.md</code>:<ol>
 <li>What works / what must be kept (assets preserved);</li>
 <li>What must be cut or simplified (specific strings, sections, shots, geometry);</li>
 <li>Art direction: one-sentence concept, palette roles, type roles, composition/layout, imagery, material/light direction;</li>
@@ -132,17 +137,17 @@
 <li>Stage C focus: the two or three details it will refine after seeing Stage B.</li>
 </ol>
 </li>
-<li>DeepSeek implements in <code>projects/&lt;project&gt;/stage-b/</code> (copy from Stage A if continuing), stopping only when all direction items are addressed or a written blocker exists. Stage B must expose the Stage C controls Opus will edit (e.g. <code>stage-c/theme.css</code>, <code>copy</code>, <code>campaign.json</code>, <code>tuning</code>).</li>
+<li>Primary-led specialist builders implement in <code>projects/&lt;project&gt;/stage-b/</code> (copy from Stage A if continuing); DeepSeek may handle bounded delegated pieces under that direction. Stop only when all direction items are addressed or a written blocker exists. Stage B must expose the Stage C controls the director will edit (e.g. <code>stage-c/theme.css</code>, <code>copy</code>, <code>campaign.json</code>, <code>tuning</code>).</li>
 <li><strong>Freeze:</strong> <code>stage-b/</code>, report + matched Stage A/B captures in <code>evidence/compare/</code>, <code>FREEZE.json</code>, cost/time ledger.</li>
 </ul>
 <h3>Stage C — Premium final refinement</h3>
 <ul>
-<li>Executive producer sends Opus the Stage B final captures (matched views/frames) + <code>stage-c</code> control paths + a tight brief: limited refinement, no scope expansion.</li>
-<li>Opus <strong>performs</strong> targeted edits by directly editing designated Stage C control files (allowed tools <code>Read,Edit,Write,Glob,Grep</code>; only files inside <code>projects/&lt;project&gt;/stage-c/</code>), then writes <code>stage-c/REFINEMENT.md</code> (what changed and why, 1–2 lines per edit). If a file edit is risky, Opus writes exact replacement strings; producer applies them verbatim and records the attribution.</li>
-<li>DeepSeek rebuilds from the Stage C controls, re-captures matched views, runs regression/QA, and records pre/post evidence. If an edit regresses a gate, revert that item and record why.</li>
+<li>Executive producer sends the premium director the Stage B final captures (matched views/frames) + <code>stage-c</code> control paths + a tight brief: limited refinement, no scope expansion.</li>
+<li>The director <strong>performs</strong> targeted edits by directly editing designated Stage C control files (allowed tools <code>Read,Edit,Write,Glob,Grep</code>; only files inside <code>projects/&lt;project&gt;/stage-c/</code>), then writes <code>stage-c/REFINEMENT.md</code> (what changed and why, 1–2 lines per edit). If a file edit is risky, the director writes exact replacement strings; the producer applies them verbatim and records the attribution.</li>
+<li>Builders (DeepSeek may handle delegated re-render/QA under direction) rebuild from the Stage C controls, re-capture matched views, run regression/QA, and record pre/post evidence. If an edit regresses a gate, revert that item and record why.</li>
 <li><strong>Freeze:</strong> <code>stage-c/</code>, matched B/C comparisons, <code>FREEZE.json</code>, final report.</li>
 </ul>
-<p><strong>Attribution rule:</strong> never attribute an improvement solely to model choice when extra time, scope or iteration also changed. Report separately: (a) Opus-directed changes vs Stage A; (b) implementation iterations and fixes by DeepSeek in Stage B; (c) Opus direct edits in Stage C.</p>
+<p><strong>Attribution rule:</strong> never attribute an improvement solely to model choice when extra time, scope or iteration also changed. Report separately: (a) premium-director changes vs Stage A; (b) implementation iterations and fixes by specialist builders in Stage B; (c) premium-director direct edits in Stage C.</p>
 <h2>A4. Orchestration scripts (reusable kit)</h2>
 <table>
 <thead>
@@ -154,13 +159,13 @@
 </thead>
 <tbody><tr>
 <td><code>run_agent.sh &lt;id&gt; &lt;title&gt; &lt;prompt&gt; [timeout] [resume-session]</code></td>
-<td>Run a DeepSeek specialist in an isolated OpenCode session pinned to <code>opencode-go/deepseek-v4.1-flash</code>; log JSONL + meta</td>
-<td>Resume with the same session ID on timeout; do not start a duplicate for continuation</td>
+<td>Run a <strong>bounded DeepSeek supplementary</strong> specialist in an isolated OpenCode session pinned to <code>opencode-go/deepseek-v4.1-flash</code>; log JSONL + meta</td>
+<td>Historical B06 runner. Under the 18 Dec policy, important work uses the strongest Claude/Gemini primary via its own harness; use this only for supplementary delegated tasks. Resume with the same session ID on timeout; never silently substitute</td>
 </tr>
 <tr>
 <td><code>opus_run.sh &lt;id&gt; &lt;title&gt; &lt;prompt&gt; [timeout] [tools]</code></td>
-<td>Run the premium director through existing Claude Code session; capture canonical model, tokens, list cost, session id</td>
-<td>No API key; allowed tools constrained per stage</td>
+<td>Run a Claude premium director through the existing Claude Code subscription session; capture canonical model, tokens, list cost, session id</td>
+<td>No API key; allowed tools constrained per stage; B06 verified <code>claude-opus-5-5</code>; Gemini/Claude primaries may use their normal harness with same logging</td>
 </tr>
 <tr>
 <td><code>gpu_queue.sh &lt;name&gt; &lt;cmd...&gt;</code></td>
@@ -174,7 +179,7 @@
 </tr>
 <tr>
 <td><code>text_inventory.mjs &lt;url&gt; &lt;out&gt; [w] [h]</code></td>
-<td>Visible leaf text, words, uppercase-styled, &lt;12.5 px, overflow</td>
+<td>Visible leaf text, words, uppercase-styled, &lt;14 px (B06 gate; 12.5 px older floor), overflow</td>
 <td>Gate every web surface</td>
 </tr>
 <tr>

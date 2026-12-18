@@ -8,7 +8,8 @@
 <header class="page-head"><a class="brand" href="../index.html"><i></i>Benchmark 06</a><nav aria-label="Report navigation"><a href="../index.html">Showcase</a><a href="../website/index.html">Deep End</a><a href="../game/index.html">Fenlight</a><a href="../motion/index.html">ORLA</a><a href="index.html">Reports</a><a href="../evidence/index.html">Evidence</a></nav></header>
 <main class="report-wrap" id="main">
 <article class="report-body"><h1>Model usage, time and cost audit — Benchmark 06</h1>
-<p><strong>Primary model:</strong> <code>opencode-go/deepseek-v4.1-flash</code> — DeepSeek V4.1 Flash 1214 via OpenCode Go.<br><strong>Premium director (verified):</strong> <code>claude-opus-5-5 (resolved by Claude Code from --model opus; firstParty; authorised team subscription)</code><br><strong>Run start (producer):</strong> 2026-12-17T16:47:42Z UTC · <strong>Ledger generated:</strong> 2026-12-17T19:12:41.000706Z<br><strong>Incremental spend:</strong> <strong>$0.00</strong> (existing OpenCode Go + existing Claude Code team subscription only; no API key, cloud render, stock, music, asset or new subscription was purchased).</p>
+<p><strong>B06 production model (historical, 17 Dec 2026):</strong> <code>opencode-go/deepseek-v4.1-flash</code> — DeepSeek V4.1 Flash 1214 via OpenCode Go. This records the former experimental split only: under the permanent model allocation policy (18 Dec 2026) DeepSeek is supplementary and the strongest suitable Claude/Gemini primary leads important, flagship, commercial and customer-facing work (canonical: <code>ai-development-playbook/skills/model-allocation-policy/SKILL.md</code>).<br><strong>Premium director (verified):</strong> <code>claude-opus-5-5 (resolved by Claude Code from --model opus; firstParty; authorised team subscription)</code><br><strong>Run start (producer):</strong> 2026-12-17T16:47:42Z UTC · <strong>Ledger generated:</strong> 2026-12-17T19:12:41.000706Z<br><strong>Incremental spend:</strong> <strong>$0.00</strong> (existing OpenCode Go + existing Claude Code team subscription only; no API key, cloud render, stock, music, asset or new subscription was purchased).</p>
+<p><strong>Session labels retain B06 working names:</strong> HALDE = Deep End (website), SUNKEEPER = Fenlight (game), SORREL = ORLA Aperitivo (motion).</p>
 <h2>1. What is counted and what is not</h2>
 <ul>
 <li><strong>DeepSeek specialist/critic/producer-delegated sessions</strong> are counted from <code>logs/agents/*.jsonl</code> (<code>opencode run --format json</code>, <code>step_finish</code> token usage). OpenCode Go reports per-step cost as <strong>$0.00</strong> under the existing subscription; subscription fees are not incremental and are not allocated here.</li>
@@ -70,7 +71,7 @@
 <td align="right">13.4 min wall / 12.3 min API</td>
 </tr>
 </tbody></table>
-<p><strong>Production split (active session wall-clock, measured):</strong> DeepSeek sessions 349.8 min vs Opus calls 13.4 min → DeepSeek <strong>96.3%</strong>, Opus <strong>3.7%</strong>. The producer’s own orchestration/coding time is excluded from both columns; the target was ~80–90% DeepSeek / 10–20% Opus. All DeepSeek specialist and critic sessions ran in parallel where dependencies allowed; OpenCode child sessions are charged against the existing subscription.</p>
+<p><strong>Production split (active session wall-clock, measured):</strong> DeepSeek sessions 349.8 min vs Opus calls 13.4 min → DeepSeek <strong>96.3%</strong>, Opus <strong>3.7%</strong>. The producer’s own orchestration/coding time is excluded from both columns. This was the B06 former experimental split (target ~80–90% DeepSeek / 10–20% Opus); the permanent policy (18 Dec 2026) uses no fixed percentage and makes DeepSeek supplementary only. All DeepSeek specialist and critic sessions ran in parallel where dependencies allowed; OpenCode child sessions are charged against the existing subscription.</p>
 <h2>3. DeepSeek session ledger</h2>
 <table>
 <thead>
@@ -559,7 +560,7 @@
 <tbody><tr>
 <td>OpenCode CLI + OpenCode Go</td>
 <td>2.6.1</td>
-<td>DeepSeek specialist, critic and orchestration sessions</td>
+<td>DeepSeek specialist/critic sessions (B06 ran production/orchestration on DeepSeek under the former split; now supplementary)</td>
 <td>existing subscription</td>
 </tr>
 <tr>

@@ -10,6 +10,9 @@
 <article class="report-body"><h1>E · Adoption readiness matrix</h1>
 <p><strong>Scale:</strong> Production-ready · Ready with constraints · Experimental · Rejected · Awaiting owner acceptance.
 <strong>Rule:</strong> a technique enters &quot;production-ready&quot; only when reproduced in a real project with evidence and no unresolved blocking limitation. Visual/creative acceptance always remains with the owner; scores and technical passes are not acceptance. <code>B06</code> = this benchmark; prior evidence references <code>ai-development-playbook</code>, <code>game-development-framework</code>, <code>3d-asset-production</code>, <code>video-motion-production</code>, <code>design-system-library</code>.</p>
+<blockquote>
+<p><strong>Dated model-allocation update — 18 December 2026 (supersedes the model routing written on 17 December 2026).</strong> This workflow was piloted in Benchmark 06 under the former experimental split (DeepSeek V4.1 Flash 1214 production; verified Claude Opus 5.5 direction). The owner&#39;s <strong>permanent model allocation policy</strong> now governs every project: the strongest suitable available <strong>Claude or Gemini</strong> primary agent leads important, urgent, flagship, commercial and customer-facing work, orchestration/architecture, creative direction, concept and visual design, complex implementation, critical decisions and final QA. <strong>GPT/Astra</strong> may be used selectively for independent review, critical assessment and specialist tasks when allowances permit. <strong>DeepSeek V4.1 Flash is supplementary only</strong> — low-priority/non-customer side projects, research and experimentation, bounded delegated work under established direction/architecture, additional 3D asset production/optimisation, testing/troubleshooting/regression, documentation/repetitive work, later-phase support under a stronger primary, and isolated low-priority experiments where its limits are acceptable. <strong>No fixed percentage.</strong> Never silently downgrade the primary model because of quota pressure: record the blocker, continue only safe supplementary work, and ask the owner if the quality-critical path stays blocked. Canonical policy: <code>ai-development-playbook/skills/model-allocation-policy/SKILL.md</code>; premium-directed workflow: <code>ai-development-playbook/skills/premium-directed-production/SKILL.md</code>. B06&#39;s Stage A/B/C mechanics, gates and measurements remain valid evidence; model names below are updated to the permanent policy.</p>
+</blockquote>
 <h2>Shared creative production system</h2>
 <table>
 <thead>
@@ -21,16 +24,16 @@
 </tr>
 </thead>
 <tbody><tr>
-<td><strong>Hybrid Stage A/B/C protocol with verified Opus direction</strong></td>
+<td><strong>Premium-directed Stage A/B/C protocol</strong> (B06 pilot used verified Opus 5.5 direction; policy requires strongest Claude/Gemini primary lead)</td>
 <td><strong>Production-ready</strong> (workflow) / creative outcome awaiting owner</td>
-<td>B06: 3 projects, frozen stages, verified <code>claude-opus-5-5</code> sessions, Stage C edits, matched sheets, blind critics</td>
-<td>Adds capture/freeze overhead; requires subscription access; Opus cannot watch video in CLI — use frame sheets + motion notes; direction quality varies by brief</td>
+<td>B06: 3 projects, frozen stages, verified <code>claude-opus-5-5</code> sessions, Stage C control edits, matched sheets, blind critics</td>
+<td>Adds capture/freeze overhead; requires access to strongest primary; Claude cannot watch video natively — use frame sheets + motion notes; direction quality varies by brief</td>
 </tr>
 <tr>
-<td><strong>DeepSeek V4.1 Flash 1214 as primary production model</strong> (concepts, code, assets, motion, QA, critics)</td>
-<td><strong>Production-ready with constraints</strong></td>
-<td>B06 ~85–90% production; prior B02–B05; explicit pin in logs</td>
-<td>Still fills empty space with microtext unless counted/forbidden; needs art direction for websites; code-built organic realism limited; never silently substitute</td>
+<td><strong>Permanent model allocation: strongest Claude/Gemini primary + supplementary DeepSeek</strong></td>
+<td><strong>Adopted owner policy (18 Dec 2026)</strong></td>
+<td>Owner decision; B06 showed premium direction lifts blind means (+5.09 / +4.94 / +10.42) while DeepSeek-heavy production without direction filled space with microtext and weak realism; B02–B05 evidence</td>
+<td><strong>No fixed percentage.</strong> DeepSeek V4.1 Flash is supplementary only (low-priority side projects, research/experiments, bounded delegated work, additional 3D assets, tests/regression, docs, later-phase support). Never silently downgrade on quota; record blocker/ask owner. AI critic scores are not proof of exceptional quality</td>
 </tr>
 <tr>
 <td><strong>Frozen stages + SHA-256 manifests (<code>freeze_stage.py</code>)</strong></td>
@@ -88,26 +91,26 @@
 <tbody><tr>
 <td><strong>3-concept prototypes → select → premium art direction → production</strong></td>
 <td><strong>Ready with constraints</strong> (pilot on B06)</td>
-<td>B06 HALDE 3 concepts, Opus direction, A/B/C matched evidence</td>
+<td>B06 Deep End 3 concepts, Opus direction, A/B/C matched evidence</td>
 <td>Time cost of 3 concepts; concept quality still varies; needs decisive selection criteria</td>
 </tr>
 <tr>
 <td><strong>Live Three.js architectural gallery with curated camera views + drag</strong></td>
 <td><strong>Ready with constraints</strong></td>
-<td>B06 HALDE; B05 CALA; desktop measured</td>
+<td>B06 Deep End; B05 CALA; desktop measured</td>
 <td>Mobile physical-device testing pending; WebGL fallbacks required; scene build is project-specific</td>
 </tr>
 <tr>
 <td><strong>Real scene captures as original site imagery</strong></td>
 <td><strong>Production-ready</strong></td>
-<td>B06 HALDE imagery from own Three.js scene; B03/B05 architectural renders</td>
+<td>B06 Deep End imagery from own Three.js scene; B03/B05 architectural renders</td>
 <td>Need consistent camera/light manifest; still not photoreal unless Blender/Cycles-level work</td>
 </tr>
 <tr>
-<td><strong>Stage C Opus edits to designated CSS/copy controls</strong></td>
+<td><strong>Stage C premium-director edits to designated CSS/copy controls</strong></td>
 <td><strong>Experimental → Ready with constraints</strong></td>
-<td>B06 website Stage C</td>
-<td>Depends on controls being clean; rebuild/capture + revert gate required; no routine coding by Opus</td>
+<td>B06 website Stage C (verified Opus)</td>
+<td>Depends on controls being clean; rebuild/capture + revert gate required; no routine coding by the director; under policy the strongest Claude/Gemini primary owns direction and QA</td>
 </tr>
 <tr>
 <td><strong>Editorial-monograph default (beige paper + serif + small labels)</strong></td>
@@ -176,37 +179,37 @@
 <tbody><tr>
 <td><strong>Deterministic Three.js timeline + Playwright Metal frame capture + ffmpeg H.264/AAC</strong></td>
 <td><strong>Production-ready</strong></td>
-<td>B05 AUBE (4.7–18.7 s capture for 168–468 frames 1080p); B06 SORREL multiple cuts/prototypes</td>
+<td>B05 AUBE (4.7–18.7 s capture for 168–468 frames 1080p); B06 ORLA Aperitivo multiple cuts/prototypes</td>
 <td>Needs warm-up, per-frame resume, art direction; no native motion blur unless post; 1080p masters can be large</td>
 </tr>
 <tr>
 <td><strong>3 animated campaign prototypes before final direction</strong></td>
 <td><strong>Ready with constraints</strong></td>
-<td>B06 SORREL prototypes + motion critique</td>
+<td>B06 ORLA Aperitivo prototypes + motion critique</td>
 <td>Adds render/time cost; still evaluation by frames/kinematics without a human viewer; keep prototypes short</td>
 </tr>
 <tr>
 <td><strong>Canonical scripted product factory shared across cuts/key visuals</strong></td>
 <td><strong>Production-ready</strong></td>
-<td>B06 SORREL canonical bottle model; B04/V4–V5 AUBE <code>createMinuit()</code></td>
+<td>B06 ORLA Aperitivo canonical bottle model; B04/V4–V5 AUBE <code>createMinuit()</code></td>
 <td>No true fluid simulation; complex organic packaging/label warping limited; GLB interop only if authored in Blender</td>
 </tr>
 <tr>
 <td><strong>Typography-free master + ≤3 branded text moments</strong></td>
 <td><strong>Production-ready</strong></td>
-<td>B05 AUBE 0 vs 3; B06 SORREL</td>
+<td>B05 AUBE 0 vs 3; B06 ORLA Aperitivo</td>
 <td>Text must still be checked per frame (canvas/HTML); low text cannot rescue weak material/story; brand readability at phone size needs check</td>
 </tr>
 <tr>
 <td><strong>Local procedural non-musical sound design + EBU R128 probe</strong></td>
 <td><strong>Ready with constraints</strong></td>
-<td>B05 AUBE −16.6 LUFS; B06 SORREL cue-based sound</td>
+<td>B05 AUBE −16.6 LUFS; B06 ORLA Aperitivo cue-based sound</td>
 <td>No human listener yet; synthetic foley quality depends on craft; no music policy</td>
 </tr>
 <tr>
 <td><strong>Vertical 10–15 s + 6 s cutdowns from same canonical product/timeline</strong></td>
 <td><strong>Ready with constraints</strong></td>
-<td>B06 SORREL vertical + cutdown</td>
+<td>B06 ORLA Aperitivo vertical + cutdown</td>
 <td>Vertical must be recomposed (not cropped); cutdown is a separate edit; webpage wrapper still needed</td>
 </tr>
 <tr>
